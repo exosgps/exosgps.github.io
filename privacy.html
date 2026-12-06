@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <!-- Google tag (gtag.js) - Privacy-safe anonymous analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
 
     gtag('config', 'G-HNKE55GVQD', {
@@ -13,9 +14,9 @@
     });
 
     // Auto-track Windows Station and application download clicks
-    document.addEventListener('DOMContentLoaded', function() {
-      document.querySelectorAll('a[href*=".exe"], a[href*="downloads/"]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('a[href*=".exe"], a[href*="downloads/"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
           if (typeof gtag === 'function') {
             gtag('event', 'file_download', {
               'file_name': 'EXOS-GPS-Station-Setup-v0.17.exe',
@@ -36,45 +37,242 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <title>Privacy Policy | EXOS Navigation Systems & RITYM Technologies</title>
-  <meta name="description" content="Official Privacy Policy for EXOS Navigation Systems and RITYM Technologies. Formatted for compliance with Google Play Developer Policies, Wear OS Data Policy, and Microsoft standards.">
+  <title>Privacy Policy | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED</title>
+  <meta name="description" content="Official Privacy Policy for EXOS GPS offline applications operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India). Compliant with Google Play Developer Policies, Wear OS Data Policy, and Microsoft standards.">
   <link rel="icon" type="image/png" href="/assets/exos_logo_dark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
   <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    body { font-family: 'Inter', sans-serif; line-height: 1.75; color: #334155; margin: 0; padding: 0; background-color: #f8fafc; -webkit-font-smoothing: antialiased; }
-    .top-bar { background-color: #0b1120; color: #94a3b8; font-size: 0.8rem; padding: 8px 24px; border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; align-items: center; }
-    .top-bar a { color: #38bdf8; text-decoration: none; font-weight: 500; }
-    .header { background: #0f172a; color: #fff; padding: 18px 24px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .header-container { max-width: 1040px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
-    .header img { height: 52px; width: auto; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35)); }
-    .content-wrap { max-width: 1040px; margin: 40px auto; background: #fff; padding: 56px; border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); }
-    h1 { color: #0f172a; font-size: 2.3rem; margin-bottom: 8px; font-weight: 800; }
-    .meta-badge { color: #64748b; font-size: 0.88rem; margin-bottom: 24px; display: block; font-family: 'JetBrains Mono', monospace; }
-    h2 { color: #0f172a; font-size: 1.35rem; margin-top: 40px; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; }
-    p, li { font-size: 0.96rem; color: #475569; }
-    ul { padding-left: 24px; margin-bottom: 20px; }
-    .guarantee-box { background: #f0fdf4; border: 1px solid #86efac; border-radius: 8px; padding: 20px; margin: 24px 0; color: #166534; font-size: 0.98rem; }
-    .table-wrap { overflow-x: auto; margin: 20px 0; -webkit-overflow-scrolling: touch; }
-    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem; min-width: 620px; }
-    th, td { padding: 12px 16px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
-    th { background: #f8fafc; font-weight: 700; color: #0f172a; }
-    code { font-family: 'JetBrains Mono', monospace; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.88rem; color: #0f172a; }
-    .footer { text-align: center; padding: 40px 20px; font-size: 0.85rem; color: #64748b; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.75;
+      color: #334155;
+      margin: 0;
+      padding: 0;
+      background-color: #f8fafc;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .top-bar {
+      background-color: #0b1120;
+      color: #94a3b8;
+      font-size: 0.8rem;
+      padding: 8px 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .header {
+      background: #0f172a;
+      color: #fff;
+      padding: 18px 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .header-container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header img {
+      height: 52px;
+      width: auto;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+    }
+
+    .content-wrap {
+      max-width: 1040px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 56px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+
+    h1 {
+      color: #0f172a;
+      font-size: 2.3rem;
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .meta-badge {
+      color: #64748b;
+      font-size: 0.88rem;
+      margin-bottom: 24px;
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    h2 {
+      color: #0f172a;
+      font-size: 1.35rem;
+      margin-top: 40px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 8px;
+    }
+
+    p,
+    li {
+      font-size: 0.96rem;
+      color: #475569;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin-bottom: 20px;
+    }
+
+    .guarantee-box {
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 24px 0;
+      color: #166534;
+      font-size: 0.98rem;
+    }
+
+    .time2go-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin: 18px 0 28px;
+      color: #0c4a6e;
+      font-size: 0.94rem;
+    }
+
+    .time2go-box a {
+      color: #0369a1;
+      font-weight: 700;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 20px 0;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+      min-width: 620px;
+    }
+
+    th,
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f8fafc;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      color: #0f172a;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
     @media (max-width: 768px) {
-      .top-bar { flex-direction: column; gap: 4px; text-align: center; }
-      .content-wrap { padding: 24px 16px; margin: 20px 12px; }
-      h1 { font-size: 1.8rem; }
-      .header img { height: 38px; }
+      .top-bar {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+      }
+
+      .content-wrap {
+        padding: 24px 16px;
+        margin: 20px 12px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .header img {
+        height: 38px;
+      }
     }
   </style>
+<!-- EXOS-SEO-START -->
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://exosgps.com/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:url" content="https://exosgps.com/privacy.html">
+  <meta property="og:title" content="Privacy Policy | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:description" content="On-device data sovereignty policy for EXOS Transceiver, Wayfinder, Echo, GPS Station, Watchout, and FM Radio Tuner.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "url": "https://exosgps.com/privacy.html",
+        "name": "Privacy Policy | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED",
+        "dateModified": "2026-12-06",
+        "isPartOf": { "@id": "https://exosgps.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://exosgps.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://exosgps.com/privacy.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+<!-- EXOS-SEO-END -->
 </head>
+
 <body>
   <div class="top-bar">
     <div>
-      <span>Engineered by </span><a href="https://ritym.com" target="_blank">RITYM Technologies</a><span> &bull; Parent Privacy Documentation: </span><a href="https://ritym.com/privacy.html" target="_blank">ritym.com/privacy &rarr;</a>
+      <span>Operated by </span><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS GLOBAL PRIVATE LIMITED</a><span> (CIN: U58200KA2026PTC229298) &bull; Website Cookies: </span><a href="cookie-policy.html">Cookie Policy &rarr;</a>
     </div>
     <div>
       <a href="/">&larr; Back to EXOS Portal</a>
@@ -82,25 +280,42 @@
   </div>
   <header class="header">
     <div class="header-container">
-      <a href="/"><img src="assets/exos_logo_dark.png" alt="EXOS Logo"></a>
-      <a href="/" style="color:#cbd5e1; text-decoration:none; font-size:0.9rem; font-weight:600;">&larr; Back to EXOS Home</a>
+      <a href="/"><img src="assets/exos_logo_dark.png" alt="EXOS Logo" width="851" height="202" decoding="async" fetchpriority="high"></a>
+      <a href="/" style="color:#cbd5e1; text-decoration:none; font-size:0.9rem; font-weight:600;">&larr; Back to EXOS
+        Home</a>
     </div>
   </header>
 
   <div class="content-wrap">
     <h1>Privacy Policy</h1>
-    <span class="meta-badge">Effective Date: November 24, 2026 &bull; Production Revision 2.5 &bull; Compliance Review Standard</span>
+    <span class="meta-badge">Effective Date: December 6, 2026 &bull; Production Revision 2.7 &bull; Compliance Review
+      Standard</span>
 
     <div class="guarantee-box">
-      <strong>Privacy-First On-Device Data Sovereignty Guarantee:</strong><br>
-      RITYM Technologies and EXOS Systems operate strictly around on-device data sovereignty. All satellite location coordinates, sensor telemetry, local broadcast recordings, saved station favorites, and waypoint logs are processed and stored 100% locally on your device. We do not collect, monitor, transmit to EXOS cloud servers, store externally, or monetize any user data. No user account registration is required, and zero third-party advertising or tracking SDKs are embedded in any of our applications.
+      <strong>Privacy-First On-Device Data Sovereignty Guarantee (EXOS Offline Platforms):</strong><br>
+      EXOS GLOBAL PRIVATE LIMITED and EXOS GPS operate our offline GNSS, mapping, mesh radio, desktop telemetry, Wear OS, and
+      FM tuner platforms strictly around on-device data sovereignty. All satellite location coordinates, sensor
+      telemetry, local broadcast recordings, saved station favorites, and waypoint logs are processed and stored 100%
+      locally on your device. We do not collect, monitor, transmit to EXOS cloud servers, store externally, or monetize
+      any user data. No user account registration is required, and zero third-party advertising or tracking SDKs are
+      embedded in any of these applications.
+    </div>
+
+    <div class="time2go-box">
+      <strong>Looking for EXOS TIME2GO (<code>com.exos.time2go</code>)?</strong><br>
+      Because <strong>EXOS TIME2GO</strong> provides optional cloud-backed Live Traffic Checks, Google Play prepaid
+      3-month packs, and a light free-tier banner advertisement (removed for 3 months with any pack), it is governed by
+      its own dedicated Google Play Data Safety policy:<br>
+      &rarr; <a href="time2go/privacy.html">EXOS TIME2GO Privacy Policy</a> &nbsp;&bull;&nbsp;
+      <a href="time2go/terms.html">TIME2GO Terms &amp; Credit Policy</a> &nbsp;&bull;&nbsp;
+      <a href="time2go/delete-account.html">TIME2GO Account &amp; Wallet Deletion</a>
     </div>
 
     <h2>1. Identification of the Data Controller</h2>
     <p>
-      This policy is issued by <strong>RITYM Technologies</strong>, developer and publisher of the EXOS navigation platform.<br>
-      <strong>Compliance Email:</strong> <a href="mailto:support@ritym.com">support@ritym.com</a> &bull; <a href="mailto:support@exosgps.com">support@exosgps.com</a><br>
-      <strong>Official Portals:</strong> <a href="https://exosgps.com">https://exosgps.com</a> and <a href="https://ritym.com">https://ritym.com</a>
+      This policy is issued by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (CIN: <code>U58200KA2026PTC229298</code>, GSTIN: <code>29AAKCE0450D1ZW</code>, Bengaluru, Karnataka, India), operator of <strong>EXOS GPS</strong> / EXOS Navigation Systems (including earlier Google Play package identifiers <code>com.ritym.*</code> and <code>exos.ritym.*</code> originating from founder studio RITYM Technologies).<br>
+      <strong>Compliance &amp; Support Email:</strong> <a href="mailto:support@exosgps.com">support@exosgps.com</a> &bull; <a href="mailto:support@exosglobal.in">support@exosglobal.in</a><br>
+      <strong>Official Portals:</strong> <a href="https://exosgps.com/">https://exosgps.com/</a> and <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">https://exosglobal.in/</a> &bull; <strong>Website Analytics:</strong> <a href="cookie-policy.html">Cookie Policy</a>
     </p>
 
     <h2>2. Applications & Systems Covered Under This Policy</h2>
@@ -118,7 +333,8 @@
           <tr>
             <td><strong>EXOS FM Radio Tuner</strong></td>
             <td><code>com.exos.fmradio</code> (Android)</td>
-            <td>Worldwide live internet radio streaming, on-demand podcasts, local broadcast recording, and optional EXOS USB-C / Bluetooth FM receiver companion.</td>
+            <td>Worldwide live internet radio streaming, on-demand podcasts, local broadcast recording, and optional
+              EXOS USB-C / Bluetooth FM receiver companion.</td>
           </tr>
           <tr>
             <td><strong>EXOS GPS Transceiver</strong></td>
@@ -132,7 +348,7 @@
           </tr>
           <tr>
             <td><strong>EXOS Echo</strong></td>
-            <td><code>exos.echo.mesh</code> (Android)</td>
+            <td><code>com.exos.mesh</code> (Android)</td>
             <td>Peer-to-peer Wi-Fi Direct and BLE audio walkie-talkie & offline mesh chat.</td>
           </tr>
           <tr>
@@ -160,7 +376,9 @@
     </div>
 
     <h2>3. Granular Permissions Disclosure & Technical Necessity</h2>
-    <p>In accordance with Google Play Developer Program Policies and Microsoft Store Application Verification standards, the following table details every runtime permission requested, the technical purpose for which it is used, and how data is handled:</p>
+    <p>In accordance with Google Play Developer Program Policies and Microsoft Store Application Verification standards,
+      the following table details every runtime permission requested, the technical purpose for which it is used, and
+      how data is handled:</p>
 
     <div class="table-wrap">
       <table>
@@ -176,43 +394,61 @@
           <tr>
             <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code></td>
             <td>Transceiver,<br>Wayfinder,<br>Watchout</td>
-            <td>Required to read on-device GNSS satellite fixes (latitude, longitude, altitude, speed, and heading) for NMEA sentence generation and topographic map plotting.</td>
-            <td>Processed strictly in RAM in real-time. Never logged to cloud servers; never shared with third parties. Waypoints are stored only in local on-device SQLite databases.</td>
+            <td>Required to read on-device GNSS satellite fixes (latitude, longitude, altitude, speed, and heading) for
+              NMEA sentence generation and topographic map plotting.</td>
+            <td>Processed strictly in RAM in real-time. Never logged to cloud servers; never shared with third parties.
+              Waypoints are stored only in local on-device SQLite databases.</td>
           </tr>
           <tr>
             <td><code>ACCESS_MOCK_LOCATION</code></td>
             <td>Transceiver</td>
-            <td>Enables Receiver Mode to inject high-precision satellite coordinates received from external GNSS hardware directly into Android's system location provider.</td>
-            <td>Injected solely into the local Android OS location subsystem so user-installed mapping apps (ATAK, Google Maps, OpenCPN) can read external fixes. Zero cloud transmission.</td>
+            <td>Enables Receiver Mode to inject high-precision satellite coordinates received from external GNSS
+              hardware directly into Android's system location provider.</td>
+            <td>Injected solely into the local Android OS location subsystem so user-installed mapping apps (ATAK,
+              Google Maps, OpenCPN) can read external fixes. Zero cloud transmission.</td>
           </tr>
           <tr>
             <td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td>
             <td>EXOS FM Radio Tuner</td>
-            <td>Connects directly from your device to public third-party live radio streams, podcast RSS feeds, station artwork URLs, the open-source Radio-Browser directory, and Google Play In-App Updates.</td>
-            <td>Audio streams and station logos are fetched directly between your device and the selected public broadcaster (which receives standard network connection metadata such as IP address). EXOS does not proxy, log, or track your listening history.</td>
+            <td>Connects directly from your device to public third-party live radio streams, podcast RSS feeds, station
+              artwork URLs, the open-source Radio-Browser directory, and Google Play In-App Updates.</td>
+            <td>Audio streams and station logos are fetched directly between your device and the selected public
+              broadcaster (which receives standard network connection metadata such as IP address). EXOS does not proxy,
+              log, or track your listening history.</td>
           </tr>
           <tr>
-            <td><code>BLUETOOTH</code><br><code>BLUETOOTH_CONNECT</code><br><code>BLUETOOTH_SCAN</code><br><code>BLUETOOTH_ADVERTISE</code></td>
+            <td>
+              <code>BLUETOOTH</code><br><code>BLUETOOTH_CONNECT</code><br><code>BLUETOOTH_SCAN</code><br><code>BLUETOOTH_ADVERTISE</code>
+            </td>
             <td>Transceiver,<br>Wayfinder,<br>ECHO,<br>EXOS FM Radio Tuner</td>
-            <td>Establishes local point-to-point RFCOMM/SPP and BLE bridges with paired external GNSS hardware receivers, EXOS FM receiver hardware (requested only when pairing), marine plotters, PC COM ports, and peer radar beacons. On Android 12+, <code>BLUETOOTH_SCAN</code> in EXOS FM Radio Tuner declares <code>neverForLocation</code>.</td>
-            <td>All data packets remain on local short-range radio connections. No data is stored externally or routed across internet infrastructure.</td>
+            <td>Establishes local point-to-point RFCOMM/SPP and BLE bridges with paired external GNSS hardware
+              receivers, EXOS FM receiver hardware (requested only when pairing), marine plotters, PC COM ports, and
+              peer radar beacons. On Android 12+, <code>BLUETOOTH_SCAN</code> in EXOS FM Radio Tuner declares
+              <code>neverForLocation</code>.</td>
+            <td>All data packets remain on local short-range radio connections. No data is stored externally or routed
+              across internet infrastructure.</td>
           </tr>
           <tr>
             <td><code>RECORD_AUDIO</code></td>
             <td>ECHO <em>(NOT requested by EXOS FM Radio Tuner)</em></td>
-            <td>Captures half-duplex digital voice only when the user actively presses and holds the Push-to-Talk (PTT) interface.</td>
-            <td>Audio frames are encoded locally into real-time packets and streamed peer-to-peer over Wi-Fi Direct/BLE mesh. Audio is never recorded to disk, never transcribed, and never sent to any server.</td>
+            <td>Captures half-duplex digital voice only when the user actively presses and holds the Push-to-Talk (PTT)
+              interface.</td>
+            <td>Audio frames are encoded locally into real-time packets and streamed peer-to-peer over Wi-Fi Direct/BLE
+              mesh. Audio is never recorded to disk, never transcribed, and never sent to any server.</td>
           </tr>
           <tr>
             <td><code>BODY_SENSORS</code></td>
             <td>Watchout (Wear OS)</td>
-            <td>Accesses the smartwatch photoplethysmogram (PPG) sensor to display current beats-per-minute (BPM) on the 3 o'clock subdial of the watch face.</td>
-            <td>Processed ephemerally in watch memory. Sensor data is never saved to flash memory, never transferred to companion phones, and never transmitted remotely.</td>
+            <td>Accesses the smartwatch photoplethysmogram (PPG) sensor to display current beats-per-minute (BPM) on the
+              3 o'clock subdial of the watch face.</td>
+            <td>Processed ephemerally in watch memory. Sensor data is never saved to flash memory, never transferred to
+              companion phones, and never transmitted remotely.</td>
           </tr>
           <tr>
             <td><code>FOREGROUND_SERVICE</code></td>
             <td>Transceiver,<br>Wayfinder,<br>ECHO</td>
-            <td>Maintains continuous satellite streaming, trail breadcrumb recording, or mesh radio listening when the app is minimized, accompanied by a persistent notification in the Android status bar.</td>
+            <td>Maintains continuous satellite streaming, trail breadcrumb recording, or mesh radio listening when the
+              app is minimized, accompanied by a persistent notification in the Android status bar.</td>
             <td>Executed purely to prevent Android OS process death during active outdoor navigation sessions.</td>
           </tr>
         </tbody>
@@ -222,66 +458,97 @@
     <h2>4. EXOS FM Radio Tuner (<code>com.exos.fmradio</code>) Streaming, Recording &amp; Support Logs</h2>
     <p>For <strong>EXOS FM Radio Tuner</strong> (<code>com.exos.fmradio</code>):</p>
     <ul>
-      <li><strong>No Account &amp; No Tracking:</strong> EXOS FM Radio Tuner requires no sign-in and collects zero personal information, listening history, or analytics.</li>
-      <li><strong>Third-Party Public Streams:</strong> When you play a live internet radio station or podcast, your device connects directly to the third-party broadcaster's public stream server, RSS feed, or the open-source Radio-Browser directory. Those third-party endpoints operate under their own privacy policies and receive standard network headers (such as IP address) solely to deliver audio.</li>
-      <li><strong>Local Recordings &amp; No Microphone Access:</strong> EXOS FM Radio Tuner does <strong>not</strong> request microphone (<code>RECORD_AUDIO</code>) permission. Any broadcasts you choose to record are captured directly from the active audio stream and saved exclusively to local storage on your device, where you can play, share, or delete them at any time.</li>
-      <li><strong>Optional Hardware &amp; Permissions:</strong> Bluetooth and USB-C permissions are requested strictly on demand when you choose to connect an optional EXOS FM receiver. No location data is collected.</li>
-      <li><strong>Voluntary Diagnostic Support Logs:</strong> Local diagnostic logs remain on your device and are only shared if you explicitly tap <em>Send Logs</em> in Settings, which opens your own email client addressed to <a href="mailto:assist@ritym.com">assist@ritym.com</a>.</li>
-      <li><strong>In-App Updates:</strong> Uses the official Google Play In-App Updates API solely to check whether a newer app version is available on Google Play.</li>
+      <li><strong>No Account &amp; No Tracking:</strong> EXOS FM Radio Tuner requires no sign-in and collects zero
+        personal information, listening history, or analytics.</li>
+      <li><strong>Third-Party Public Streams:</strong> When you play a live internet radio station or podcast, your
+        device connects directly to the third-party broadcaster's public stream server, RSS feed, or the open-source
+        Radio-Browser directory. Those third-party endpoints operate under their own privacy policies and receive
+        standard network headers (such as IP address) solely to deliver audio.</li>
+      <li><strong>Local Recordings &amp; No Microphone Access:</strong> EXOS FM Radio Tuner does <strong>not</strong>
+        request microphone (<code>RECORD_AUDIO</code>) permission. Any broadcasts you choose to record are captured
+        directly from the active audio stream and saved exclusively to local storage on your device, where you can play,
+        share, or delete them at any time.</li>
+      <li><strong>Optional Hardware &amp; Permissions:</strong> Bluetooth and USB-C permissions are requested strictly
+        on demand when you choose to connect an optional EXOS FM receiver. No location data is collected.</li>
+      <li><strong>Voluntary Diagnostic Support Logs:</strong> Local diagnostic logs remain on your device and are only
+        shared if you explicitly tap <em>Send Logs</em> in Settings, which opens your own email client addressed to <a
+          href="mailto:assist@ritym.com">assist@ritym.com</a>.</li>
+      <li><strong>In-App Updates:</strong> Uses the official Google Play In-App Updates API solely to check whether a
+        newer app version is available on Google Play.</li>
     </ul>
 
     <h2>5. Wear OS Health &amp; Sensor Data Compliance</h2>
     <p>For EXOS Watchout (<code>exos.ritym.watchout.watchface</code> and <code>exos.ritym.watchout</code>):</p>
     <ul>
-      <li>Heart rate telemetry collected via <code>BODY_SENSORS</code> is strictly utilized for immediate visual rendering on the active dial complication.</li>
-      <li>EXOS Watchout does <strong>not</strong> maintain a historical health database, does not sync biometric data to Google Fit or Health Connect, and does not transmit biometric telemetry over any network interface.</li>
-      <li>Ambient Always-On Display (AOD) adheres strictly to Google's Watch Face Format (WFF v1) specifications, maintaining an On-Pixel Ratio (OPR) below 2.5% with zero background battery drain.</li>
+      <li>Heart rate telemetry collected via <code>BODY_SENSORS</code> is strictly utilized for immediate visual
+        rendering on the active dial complication.</li>
+      <li>EXOS Watchout does <strong>not</strong> maintain a historical health database, does not sync biometric data to
+        Google Fit or Health Connect, and does not transmit biometric telemetry over any network interface.</li>
+      <li>Ambient Always-On Display (AOD) adheres strictly to Google's Watch Face Format (WFF v1) specifications,
+        maintaining an On-Pixel Ratio (OPR) below 2.5% with zero background battery drain.</li>
     </ul>
 
     <h2>6. Microsoft Windows Desktop &amp; Serial Bridge Policy</h2>
     <p>For the EXOS GPS Windows Client and Virtual COM Sensor Provider:</p>
     <ul>
-      <li>The Windows desktop client operates purely as a local communications bridge between Bluetooth serial COM ports and the Windows Location Sensor Provider API.</li>
+      <li>The Windows desktop client operates purely as a local communications bridge between Bluetooth serial COM ports
+        and the Windows Location Sensor Provider API.</li>
       <li>The desktop software does not collect diagnostic crash logs, telemetry metrics, or machine identifiers.</li>
       <li>Zero network sockets are opened to external internet hosts.</li>
     </ul>
 
     <h2>7. Financial Transactions &amp; In-App Purchases</h2>
-    <p>All software license upgrades (such as Pro Lifetime unlocks) are managed exclusively through official <strong>Google Play In-App Billing</strong>. RITYM Technologies does not process, handle, view, or store payment card numbers, banking details, or billing addresses. All billing records are maintained securely by Google LLC.</p>
+    <p>All software license upgrades (such as Pro Lifetime unlocks) are managed exclusively through official
+      <strong>Google Play In-App Billing</strong>. EXOS GLOBAL PRIVATE LIMITED does not process, handle, view, or store payment
+      card numbers, banking details, or billing addresses. All billing records are maintained securely by Google LLC.
+    </p>
 
     <h2>8. Zero Third-Party Analytics, Advertising &amp; Data Brokers</h2>
     <p>Our applications contain:</p>
     <ul>
-      <li><strong>ZERO Advertising Networks:</strong> We do not integrate Google AdMob, Unity Ads, AppLovin, or any commercial ad network.</li>
-      <li><strong>ZERO Analytics Trackers:</strong> We do not bundle Google Analytics for Firebase, Mixpanel, AppsFlyer, Facebook SDK, or Flurry.</li>
-      <li><strong>ZERO Data Monetization:</strong> We do not sell, rent, license, or trade user location data, device identifiers, or sensor telemetry to data brokers or commercial entities under any circumstances.</li>
+      <li><strong>ZERO Advertising Networks:</strong> We do not integrate Google AdMob, Unity Ads, AppLovin, or any
+        commercial ad network.</li>
+      <li><strong>ZERO In-App Analytics Trackers (Offline Apps):</strong> We do not bundle Google Analytics for Firebase, Mixpanel, AppsFlyer,
+        Facebook SDK, or Flurry inside Platforms 1&ndash;6. <em>(Separately, browsing the informational website <code>exosgps.com</code> uses privacy-configured Google Analytics 4 with IP anonymization — see our <a href="cookie-policy.html">Cookie &amp; Website Analytics Policy</a>.)</em></li>
+      <li><strong>ZERO Data Monetization:</strong> We do not sell, rent, license, or trade user location data, device
+        identifiers, or sensor telemetry to data brokers or commercial entities under any circumstances.</li>
     </ul>
 
     <h2>9. User Rights, Data Retention &amp; Deletion Instructions</h2>
-    <p>Because all data generated by our applications (such as saved waypoint markers, station favorites, local broadcast recordings, and trail backtrack history) resides exclusively in local on-device storage, you maintain complete data autonomy:</p>
+    <p>Because all data generated by our applications (such as saved waypoint markers, station favorites, local
+      broadcast recordings, and trail backtrack history) resides exclusively in local on-device storage, you maintain
+      complete data autonomy:</p>
     <ul>
-      <li><strong>Immediate Data Deletion:</strong> You can delete saved recordings, station favorites, diagnostic logs, or local databases at any time directly inside each application's settings or library.</li>
-      <li><strong>Application Uninstall:</strong> Uninstalling the application immediately and permanently removes all application databases and configuration files stored in Android private app storage.</li>
-      <li><strong>No Account Deletion Delay:</strong> Because our applications require no user account registration, no remote personal records exist on any cloud server to request deletion for.</li>
+      <li><strong>Immediate Data Deletion:</strong> You can delete saved recordings, station favorites, diagnostic logs,
+        or local databases at any time directly inside each application's settings or library.</li>
+      <li><strong>Application Uninstall:</strong> Uninstalling the application immediately and permanently removes all
+        application databases and configuration files stored in Android private app storage.</li>
+      <li><strong>No Account Deletion Delay:</strong> Because our applications require no user account registration, no
+        remote personal records exist on any cloud server to request deletion for.</li>
     </ul>
 
     <h2>10. Child Safety &amp; COPPA / GDPR-K Compliance</h2>
-    <p>Our applications are designed for general audiences (13+), outdoor exploration, navigational assistance, and radio listening. We do not knowingly collect, solicit, or maintain personal information from children under the age of 13 (or under 16 in the European Union), in full compliance with COPPA and GDPR-K regulations.</p>
+    <p>Our applications are designed for general audiences (13+), outdoor exploration, navigational assistance, and
+      radio listening. We do not knowingly collect, solicit, or maintain personal information from children under the
+      age of 13 (or under 16 in the European Union), in full compliance with COPPA and GDPR-K regulations.</p>
 
     <h2>11. Inquiries &amp; Legal Point of Contact</h2>
-    <p>For questions, formal compliance verifications, or technical inquiries regarding this Privacy Policy, please contact our engineering and legal compliance team:</p>
+    <p>For questions, formal compliance verifications, or technical inquiries regarding this Privacy Policy, please
+      contact our engineering and legal compliance team:</p>
     <div style="background:#f1f5f9; padding:20px; border-radius:8px; border:1px solid #cbd5e1; margin-top:12px;">
-      <p style="margin:0 0 6px 0;"><strong>EXOS Navigation Systems &bull; RITYM Technologies</strong></p>
-      <p style="margin:0 0 6px 0;"><strong>Customer Helpline:</strong> <a href="tel:+917996753319" style="color:#0284c7; font-weight:600;">+91 7996753319</a></p>
-      <p style="margin:0 0 6px 0;"><strong>Assistance & Billing Email:</strong> <a href="mailto:assist@ritym.com" style="color:#0284c7; font-weight:600;">assist@ritym.com</a></p>
-      <p style="margin:0 0 6px 0;"><strong>Technical Support:</strong> <a href="mailto:support@exosgps.com" style="color:#0284c7; font-weight:600;">support@exosgps.com</a></p>
-      <p style="margin:0 0 6px 0;"><strong>Operating Hours:</strong> Monday – Saturday, 9:00 AM – 6:00 PM IST</p>
-      <p style="margin:0;"><strong>Location:</strong> Bengaluru, Karnataka, India</p>
+      <p style="margin:0 0 6px 0;"><strong>EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS</strong> (CIN: <code>U58200KA2026PTC229298</code>)</p>
+      <p style="margin:0 0 6px 0;"><strong>Grievance Officer:</strong> Sinu Thomas Chacko (Director &amp; Compliance Lead)</p>
+      <p style="margin:0 0 6px 0;"><strong>Customer Helpline:</strong> <a href="tel:+917996753319" style="color:#0284c7; font-weight:600;">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST)</p>
+      <p style="margin:0 0 6px 0;"><strong>Support &amp; Compliance Email:</strong> <a href="mailto:support@exosgps.com" style="color:#0284c7; font-weight:600;">support@exosgps.com</a> &bull; <a href="mailto:support@exosglobal.in" style="color:#0284c7; font-weight:600;">support@exosglobal.in</a></p>
+      <p style="margin:0 0 6px 0;"><strong>Legacy In-App Diagnostic Alias:</strong> <a href="mailto:assist@ritym.com" style="color:#0284c7; font-weight:600;">assist@ritym.com</a></p>
+      <p style="margin:0;"><strong>Registered Office:</strong> K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India</p>
     </div>
   </div>
 
   <footer class="footer">
-    &copy; 2026 RITYM Technologies &bull; EXOS Navigation Systems. All rights reserved.
+    &copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS. All rights reserved. &bull;
+    <a href="/">Home</a> &bull; <a href="about.html">About</a> &bull; <a href="cookie-policy.html">Cookie Policy</a> &bull; <a href="terms.html">Terms</a> &bull; <a href="security.html">Security</a> &bull; <a href="contact.html">Contact</a>
   </footer>
 </body>
+
 </html>

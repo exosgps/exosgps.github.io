@@ -1,0 +1,69 @@
+# EXOS GPS — Complete Public Reference (llms-full.txt)
+
+Last Updated: 2026-12-06
+Primary Portal: https://exosgps.com/
+Corporate & Hardware Portal: https://exosglobal.in/
+
+---
+
+## 1. Identity & Legal Ownership
+- **Brand:** EXOS GPS (EXOS Navigation Systems)
+- **Operating Company:** EXOS GLOBAL PRIVATE LIMITED (Private Limited Company, Companies Act 2013, India; incorporated October 6, 2026)
+- **CIN:** U58200KA2026PTC229298 (verifiable on mca.gov.in)
+- **GSTIN:** 29AAKCE0450D1ZW (Regular, Karnataka; verifiable on gst.gov.in)
+- **Directors:** Sinu Thomas Chacko (Director & Grievance Redressal Officer), Anju Alex (Director)
+- **Registered Office:** K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru – 560048, Karnataka, India
+- **Official Support Channels:** support@exosgps.com | support@exosglobal.in | +91 79967 53319 (Mon–Sat, 10:00 AM – 6:00 PM IST)
+- **Legacy Developer Namespace Note:** Early Google Play packages (`com.ritym.exosgps`, `exos.ritym.watchout`, `exos.ritym.watchout.watchface`) retain their original Android application IDs from founder studio RITYM Technologies for update continuity while governed and supported under EXOS GLOBAL PRIVATE LIMITED.
+
+## 2. Software Ecosystem (7 Production Platforms)
+
+### Platform 1: EXOS GPS Transceiver (`com.ritym.exosgps` — Android 8.0+)
+- **Function:** Dual Transmitter/Receiver Bluetooth GNSS bridge streaming standard NMEA 0183 sentences ($GPRMC, $GPGGA, $GPVTG, $GPHDT) over Bluetooth Classic SPP (RFCOMM) and BLE NUS, plus Smart Guided Android Mock Location injection for Google Maps, OsmAnd, Waze, ATAK, and Windows COM GIS tools (OpenCPN, QGIS, ArcGIS).
+- **Pricing:** 5-hour free operational field trial; optional one-time lifetime Pro unlock ($7.99 USD / INR 699 via Google Play Billing). Zero recurring subscriptions.
+- **Privacy:** 100% offline, zero accounts, zero ad/analytics SDKs.
+- **Play Store:** https://play.google.com/store/apps/details?id=com.ritym.exosgps
+- **Manual:** https://exosgps.com/transceiver-guide.html
+
+### Platform 2: EXOS Wayfinder (`com.exos.wayfinder` — Android 8.0+, v1.2.9)
+- **Function:** Standalone offline topographic vector mapping (MapLibre), MGRS/UTM/Decimal/DMS coordinates, SQLite trail breadcrumb recording, reverse backtrack steering, Cockpit HUD, and BLE Peer Radar.
+- **Privacy:** 100% offline, local SQLite storage only, zero ads/trackers.
+- **Play Store:** https://play.google.com/store/apps/details?id=com.exos.wayfinder
+- **Manual:** https://exosgps.com/wayfinder-guide.html
+
+### Platform 3: EXOS Echo (`com.exos.mesh` — Android 8.0+)
+- **Function:** Off-grid digital walkie-talkie over Wi-Fi Direct and BLE mesh with sub-100ms Push-to-Talk voice (Opus), AES-256 encrypted P2P text chat (PBKDF2 key derivation), and emergency SOS distress beacon.
+- **Planned Hardware Companions:** EXOS LINK S1 (2.4 GHz) and EXOS LINK L1 (866 MHz) radio expanders ("Coming shortly").
+- **Privacy:** Peer-to-peer local radio only; audio never saved to disk or cloud.
+- **Play Store:** https://play.google.com/store/apps/details?id=com.exos.mesh
+- **Manual:** https://exosgps.com/echo-guide.html
+
+### Platform 4: EXOS GPS Station (`v0.17` — Windows 10/11 x64)
+- **Function:** Native C# Windows Location Sensor API driver bridge, Bluetooth SPP/COM/TCP receiver, 3D compass horizon, offline Natural Earth vector map, and NMEA 0183 diagnostic console.
+- **Installer:** https://exosgps.com/downloads/EXOS-GPS-Station-Setup-v0.17.exe (18,030,539 bytes / 17.2 MB)
+- **Verified SHA-256:** `A0CD1FA3DC804909BBBC03547445FCD97E91F0BF5809333FF7434702855B9450`
+- **Privacy:** 100% local serial bridge; zero cloud telemetry.
+- **Manual:** https://exosgps.com/station-guide.html
+
+### Platform 5: EXOS Watchout (`exos.ritym.watchout.watchface` & `exos.ritym.watchout` — Wear OS 4/5)
+- **Function:** Official Google Watch Face Format (WFF v1) analog chronograph dial (Obsidian Teal & Heritage Orange themes, <2.5% ambient OPR) paired with a 50Hz sensor-fused 3D tilt-compensated compass companion.
+- **Privacy:** Ephemeral in-memory PPG heart-rate display; zero cloud sync or health database.
+- **Play Store:** https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface
+
+### Platform 6: EXOS FM Radio Tuner (`com.exos.fmradio` — Android 8.0+, v1.1.1)
+- **Function:** 200+ curated live stations across 38 countries, 80+ global news channels, free podcasts, 1-tap direct stream recording (zero microphone / RECORD_AUDIO permission), live text size scaling (88%–130%), 5 console skins, and optional USB-C / Bluetooth EXOS FM Receiver for offline 87.5–108.0 MHz FM reception.
+- **Privacy:** Zero account sign-in, zero ads, zero listening-history tracking.
+- **Play Store:** https://play.google.com/store/apps/details?id=com.exos.fmradio
+- **Manual:** https://exosgps.com/fmradio-guide.html
+
+### Platform 7: EXOS TIME2GO (`com.exos.time2go` — Android 8.0+, v1.0.3)
+- **Function:** Commute departure decision engine comparing live traffic bottlenecks against desired commute duration, with anti-flapping GO NOW alerts (4-second chime), 30-day travel calendar, Arrival Deadline Planner, and one-tap Google Maps handoff.
+- **Allowances & Pricing:** 50 free Live Traffic checks in Month 1, 30 free checks per rolling 30-day cycle thereafter, unlimited free Smart Traffic planning, and optional one-time 3-month (90-day) Ad-Free prepaid top-up packs via Google Play Billing (Starter 50, Commuter 120, Frequent Traveller 300, Power User 500) with Earliest-Expiry-First (FEFO) consumption. Zero recurring subscriptions.
+- **Privacy & Deletion:** Saved commutes and 30-day history stay strictly on-device; live route lookups are transient in memory; free tier displays a light AdMob banner (disabled for 90 days with any pack). Dedicated policies: https://exosgps.com/time2go/privacy.html | https://exosgps.com/time2go/terms.html | https://exosgps.com/time2go/delete-account.html.
+- **Play Store:** https://play.google.com/store/apps/details?id=com.exos.time2go
+- **Manual:** https://exosgps.com/time2go-guide.html
+
+## 3. Website Privacy, Security & Support
+- **Website Analytics:** `exosgps.com` uses privacy-configured Google Analytics 4 (`G-HNKE55GVQD`, `anonymize_ip: true`) for aggregate traffic and installer download metrics (disclosed at https://exosgps.com/cookie-policy.html). `exosglobal.in` uses zero analytics or cookies.
+- **Security Contact:** support@exosgps.com | support@exosglobal.in | https://exosgps.com/.well-known/security.txt
+- **Refund Policy:** https://exosgps.com/refund.html

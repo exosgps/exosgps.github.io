@@ -1,114 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) - Privacy-safe anonymous analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
-    gtag('config', 'G-HNKE55GVQD', {
-      'anonymize_ip': true
-    });
-
-    // Auto-track Windows Station and application download clicks
-    document.addEventListener('DOMContentLoaded', function() {
-      document.querySelectorAll('a[href*=".exe"], a[href*="downloads/"]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'file_download', {
-              'file_name': 'EXOS-GPS-Station-Setup-v0.17.exe',
-              'file_extension': 'exe',
-              'link_text': (btn.innerText || '').trim(),
-              'link_url': btn.getAttribute('href')
-            });
-            gtag('event', 'download_windows_station', {
-              'event_category': 'Software Download',
-              'event_label': 'EXOS GPS Station Windows Setup',
-              'value': 1
-            });
-          }
-        });
-      });
-    });
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
   </script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <title>Refund & Cancellation Policy | EXOS Navigation Systems</title>
+  <title>Refund &amp; Cancellation Policy | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED</title>
+  <meta name="description" content="Official Refund, Cancellation, and Digital Fulfillment Policy for EXOS GPS Google Play in-app purchases operated by EXOS GLOBAL PRIVATE LIMITED.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://exosgps.com/refund.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:url" content="https://exosgps.com/refund.html">
+  <meta property="og:title" content="Refund &amp; Cancellation Policy | EXOS GPS">
+  <meta property="og:description" content="5-hour free evaluation window, zero recurring subscriptions, 48-hour Google Play refund, and direct merchant refund assistance.">
+
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', sans-serif; line-height: 1.7; color: #334155; margin: 0; padding: 0; background-color: #f8fafc; }
-    .header { background: #0f172a; color: #fff; padding: 18px 24px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .header-container { max-width: 1000px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
-    .header img { height: 50px; width: auto; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.35)); }
-    .content-wrap { max-width: 1000px; margin: 40px auto; background: #fff; padding: 48px; border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); }
-    h1 { color: #0f172a; font-size: 2.2rem; margin-bottom: 8px; font-weight: 800; }
-    h2 { color: #0f172a; font-size: 1.35rem; margin-top: 36px; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; }
-    p, li { font-size: 0.96rem; color: #475569; }
-    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-top: 14px; }
-    .badge { display: inline-block; background: #0284c7; color: #fff; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
-    .footer { text-align: center; padding: 40px 20px; font-size: 0.85rem; color: #64748b; }
-    .footer a { color: #64748b; margin: 0 10px; text-decoration: none; }
-    .footer a:hover { color: #0f172a; }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/trust-pages.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "url": "https://exosgps.com/refund.html",
+        "name": "Refund & Cancellation Policy | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED",
+        "dateModified": "2026-12-06",
+        "isPartOf": { "@id": "https://exosgps.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://exosgps.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Refund & Cancellation Policy", "item": "https://exosgps.com/refund.html" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="header">
-    <div class="header-container">
-      <a href="/"><img src="assets/exos_logo_dark.png" alt="EXOS Logo"></a>
-      <a href="/" style="color:#cbd5e1; text-decoration:none; font-size:0.9rem; font-weight:600;">&larr; Back to EXOS Home</a>
-    </div>
-  </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <div class="content-wrap">
-    <span class="badge">Billing & Consumer Protection</span>
-    <h1>Refund & Cancellation Policy</h1>
-    <p>Last updated: September 2026</p>
-    <p>This Refund & Cancellation Policy governs in-app purchases and digital software licensing for the <strong>EXOS Navigation Systems</strong> ecosystem published by <strong>RITYM Technologies</strong>.</p>
-
-    <h2>1. Free Trial & Evaluation Window</h2>
-    <p>We believe in 100% transparent software evaluation. EXOS GPS Transceiver includes a <strong>generous 5-hour free operational field trial</strong> with full transmitter/receiver telemetry, NMEA streaming, and mock location bridging before requiring any upgrade. This allows every user to verify device compatibility with zero financial commitment.</p>
-
-    <h2>2. One-Time Lifetime License & Cancellation</h2>
-    <div class="card">
-      <p style="margin:0 0 6px 0;"><strong>No Recurring Subscriptions:</strong> The EXOS GPS Pro upgrade ($7.99 USD / &#8377;699 INR) is a <strong>one-time lifetime purchase</strong>.</p>
-      <p style="margin:0;"><strong>Cancellation:</strong> Because there are no recurring subscription fees, no cancellation action is required by the user. Once purchased, the license remains permanently associated with your Google account.</p>
-    </div>
-
-    <h2>3. Refund Terms for Google Play In-App Purchases</h2>
-    <p>For purchases processed through Google Play:</p>
-    <ul>
-      <li><strong>Standard 48-Hour Google Window:</strong> Users can request an immediate, automated refund directly through Google Play Order History within 48 hours of purchase.</li>
-      <li><strong>Direct Merchant Refund Guarantee:</strong> If you face hardware sensor incompatibility, connectivity issues, or are not completely satisfied, RITYM Technologies offers direct refund support. Simply email our billing desk at <a href="mailto:assist@ritym.com" style="color:#0284c7; font-weight:600;">assist@ritym.com</a> or call our helpline at <a href="tel:+917996753319" style="color:#0284c7; font-weight:600;">+91 7996753319</a> with your Google Play Order Number (<code>GPA.xxxx-xxxx-xxxx-xxxxx</code>).</li>
-      <li><strong>Processing Time:</strong> Direct merchant refund requests are acknowledged and processed within <strong>24 to 48 business hours</strong>. Approved refunds are credited directly back to the user's original payment method via Google Play Billing.</li>
-    </ul>
-
-    <h2>4. Digital Fulfillment & Delivery Policy</h2>
-    <p>All in-app purchases are fulfilled digitally and activated instantly inside the app upon transaction authorization by Google Play. No physical shipment is required.</p>
-
-    <h2>5. Contact Us Regarding Refunds</h2>
-    <div class="card">
-      <p style="margin:0 0 6px 0;"><strong>Dedicated Support Email:</strong> <a href="mailto:assist@ritym.com" style="color:#0284c7; font-weight:600;">assist@ritym.com</a></p>
-      <p style="margin:0 0 6px 0;"><strong>Helpline Phone:</strong> <a href="tel:+917996753319" style="color:#0284c7; font-weight:600;">+91 7996753319</a></p>
-      <p style="margin:0 0 6px 0;"><strong>Operating Hours:</strong> Monday &ndash; Saturday, 9:00 AM &ndash; 6:00 PM IST</p>
-      <p style="margin:0;"><strong>Operating Entity:</strong> RITYM Technologies, Bengaluru, Karnataka, India</p>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
     </div>
   </div>
 
-  <footer class="footer">
-    <p>&copy; 2026 RITYM Technologies &bull; EXOS Navigation Systems. All rights reserved.</p>
-    <p>
-      <a href="/">Home</a> &bull;
-      <a href="privacy.html">Privacy Policy</a> &bull;
-      <a href="terms.html">Terms of Service</a> &bull;
-      <a href="refund.html">Refund Policy</a> &bull;
-      <a href="support.html">Customer Support</a>
-    </p>
+  <header class="header">
+    <div class="header-container">
+      <a href="/"><img src="assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" decoding="async"></a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="docs.html">Docs &amp; Manuals</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <span aria-current="page">Refund &amp; Cancellation Policy</span></nav>
+      <span class="eyebrow">Billing &amp; Consumer Protection</span>
+      <h1>Refund &amp; Cancellation Policy</h1>
+      <div class="meta-strip">
+        <span>Last Updated: December 6, 2026</span>
+        <span>EXOS GLOBAL PRIVATE LIMITED</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <p>This Refund &amp; Cancellation Policy governs Google Play in-app purchases and digital software licensing for the <strong>EXOS GPS</strong> software ecosystem operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, India). For physical computing hardware (OCuLink kits), see <a href="https://exosglobal.in/shipping-returns.html" target="_blank" rel="noopener noreferrer">exosglobal.in/shipping-returns.html</a>.</p>
+
+    <h2>1. Free Evaluation Before Purchase</h2>
+    <p>EXOS GPS Transceiver includes a <strong>5-hour free operational field trial</strong> with full transmitter/receiver telemetry, NMEA streaming, and mock location bridging before requiring any upgrade, allowing users to verify device compatibility with zero financial commitment. EXOS TIME2GO provides 50 complimentary Live Traffic checks in Month 1 and 30 free checks every rolling 30-day cycle thereafter.</p>
+
+    <h2>2. One-Time Purchases &amp; Zero Recurring Subscriptions</h2>
+    <div class="card">
+      <p><strong>No Recurring Subscriptions:</strong> Both the EXOS GPS Transceiver Pro Lifetime unlock ($7.99 USD / &#8377;699 INR) and EXOS TIME2GO prepaid 3-month Live Traffic top-up packs are <strong>one-time purchases</strong> through Google Play Billing.</p>
+      <p><strong>Cancellation:</strong> Because there are no auto-renewing subscriptions, no recurring billing cancellation is required.</p>
+    </div>
+
+    <h2>3. Refund Terms for Google Play In-App Purchases</h2>
+    <ul>
+      <li><strong>Standard 48-Hour Google Play Window:</strong> Request an automated refund directly through Google Play Order History within 48 hours of purchase.</li>
+      <li><strong>Direct Merchant Refund Assistance:</strong> If you experience hardware sensor incompatibility or connectivity issues, email <a href="mailto:support@exosgps.com">support@exosgps.com</a> (or <a href="mailto:support@exosglobal.in">support@exosglobal.in</a>) or call <a href="tel:+917996753319">+91 79967 53319</a> with your Google Play Order Number (<code>GPA.xxxx-xxxx-xxxx-xxxxx</code>).</li>
+      <li><strong>Processing Time:</strong> Direct refund inquiries are reviewed and processed within <strong>24 to 48 business hours</strong>. Approved refunds are credited back to your original payment method via Google Play Billing.</li>
+      <li><strong>TIME2GO Credit Revocation Rule:</strong> If a TIME2GO prepaid pack is refunded via Google Play, the corresponding credit bucket and associated 90-day Ad-Free validity are revoked automatically (see <a href="time2go/terms.html">TIME2GO Credit Policy</a>).</li>
+    </ul>
+
+    <h2>4. Digital Fulfillment &amp; Delivery</h2>
+    <p>All EXOS GPS software upgrades are fulfilled digitally and activated immediately inside the app upon payment authorization by Google Play. No physical shipment is required for software licenses.</p>
+
+    <h2>5. Billing &amp; Refund Contact</h2>
+    <div class="card">
+      <p><strong>Support Email:</strong> <a href="mailto:support@exosgps.com">support@exosgps.com</a> &bull; <a href="mailto:support@exosglobal.in">support@exosglobal.in</a></p>
+      <p><strong>Helpline Phone:</strong> <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST)</p>
+      <p><strong>Operating Entity:</strong> EXOS GLOBAL PRIVATE LIMITED (CIN: <code>U58200KA2026PTC229298</code>), K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/exos_logo_dark.png" alt="EXOS GPS" style="height:36px;width:auto;margin-bottom:12px;" width="851" height="202" loading="lazy" decoding="async">
+          <p style="margin:0;">EXOS GPS is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, India).<br><span class="mono" style="font-size:0.74rem;color:#64748b;">CIN: U58200KA2026PTC229298 &bull; GSTIN: 29AAKCE0450D1ZW</span></p>
+        </div>
+        <div>
+          <h4>Company &amp; Docs</h4>
+          <ul>
+            <li><a href="/">EXOS GPS Home</a></li>
+            <li><a href="about.html">About EXOS GPS</a></li>
+            <li><a href="docs.html">Documentation &amp; Manuals</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Corporate &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trust &amp; Policies</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy (Offline Apps)</a></li>
+            <li><a href="time2go/privacy.html">TIME2GO Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
+            <li><a href="cookie-policy.html">Cookie &amp; Analytics Policy</a></li>
+            <li><a href="security.html">Security &amp; Disclosure</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact &amp; Support</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="support.html">Helpdesk &amp; Grievance Officer</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+            <li><a href="mailto:support@exosglobal.in">support@exosglobal.in</a></li>
+            <li><a href="tel:+917996753319">+91 79967 53319</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS. All rights reserved.</span>
+        <span class="mono">exosgps.com &bull; exosglobal.in</span>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

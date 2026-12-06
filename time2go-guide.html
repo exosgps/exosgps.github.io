@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS TIME2GO | User Guide, Commute Engine &amp; Live Traffic Wallet</title>
+  <meta name="description" content="Official user guide for EXOS TIME2GO on Android. Learn how to set desired commute goals, monitor live traffic bottlenecks, explore 30-day travel calendars, and use the Live Traffic Wallet with 3-month Ad-Free packs.">
+  <link rel="icon" type="image/png" href="assets/time2go_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #090e1a; color: #cbd5e1; line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    a { color: #34d399; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .header { background: #0f172a; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 14px 20px; position: sticky; top: 0; z-index: 100; }
+    .header-inner { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .header img { height: 42px; width: auto; display: block; }
+    .back-link { font-size: 0.88rem; font-weight: 600; color: #e2e8f0; white-space: nowrap; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 48px 20px 72px; }
+    .hero-head { display: flex; align-items: center; gap: 18px; margin-bottom: 16px; flex-wrap: wrap; }
+    .app-icon { width: 64px; height: 64px; border-radius: 16px; border: 1px solid rgba(52,211,153,0.4); box-shadow: 0 8px 24px rgba(0,0,0,0.45); flex-shrink: 0; }
+    .eyebrow { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6ee7b7; background: rgba(16,185,129,0.14); border: 1px solid rgba(16,185,129,0.35); padding: 5px 12px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.75rem); color: #f8fafc; font-weight: 800; line-height: 1.18; letter-spacing: -0.025em; margin-bottom: 14px; }
+    .lead { font-size: 1.04rem; color: #94a3b8; max-width: 800px; margin-bottom: 28px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 44px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; text-decoration: none !important; transition: transform 0.15s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-emerald { background: #059669; color: #fff; }
+    .btn-emerald:hover { background: #047857; }
+    .btn-outline { background: rgba(255,255,255,0.06); color: #f1f5f9; border: 1px solid rgba(148,163,184,0.3); }
+    .card { background: #111827; border: 1px solid #1f2b3f; border-radius: 16px; padding: 28px; margin-bottom: 28px; }
+    .card h2 { font-size: 1.35rem; color: #f8fafc; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+    .card p { margin-bottom: 12px; font-size: 0.95rem; }
+    .card ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 0.94rem; }
+    .card li strong { color: #f8fafc; }
+    .shots-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+    .shot-box { background: #0b1120; border: 1px solid #24324a; border-radius: 14px; padding: 10px; text-align: center; }
+    .shot-box img { width: 100%; height: auto; border-radius: 10px; display: block; }
+    .shot-box span { display: block; margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #94a3b8; }
+    .wallet-box { border-color: rgba(16,185,129,0.45); background: linear-gradient(135deg, #0d1624 0%, #10202e 100%); }
+    .table-wrap { overflow-x: auto; margin: 18px 0; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 560px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid rgba(148,163,184,0.18); }
+    th { color: #6ee7b7; font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.05em; background: rgba(15,23,42,0.7); }
+    td { color: #e2e8f0; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: rgba(16,185,129,0.18); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.35); }
+    code { font-family: 'JetBrains Mono', monospace; background: rgba(148,163,184,0.15); color: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-size: 0.84rem; }
+    footer { text-align: center; padding: 32px 20px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.84rem; color: #64748b; }
+    footer a { color: #94a3b8; margin: 0 8px; }
+    footer a:hover { color: #f8fafc; }
+    @media (max-width: 860px) {
+      .shots-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    }
+    @media (max-width: 720px) {
+      .wrap { padding: 32px 16px 56px; }
+      .card { padding: 20px 16px; }
+      .cta-row .btn { width: 100%; }
+    }
+  </style>
+<!-- EXOS-SEO-START -->
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://exosgps.com/time2go-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:url" content="https://exosgps.com/time2go-guide.html">
+  <meta property="og:title" content="EXOS TIME2GO User Guide, Commute Engine & Live Traffic Wallet Manual">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS TIME2GO User Guide, Commute Engine & Live Traffic Wallet Manual">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "EXOS TIME2GO User Guide, Commute Engine & Live Traffic Wallet Manual",
+        "url": "https://exosgps.com/time2go-guide.html",
+        "dateModified": "2026-12-06",
+        "author": {
+          "@type": "Organization",
+          "name": "EXOS GLOBAL PRIVATE LIMITED",
+          "url": "https://exosglobal.in/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "EXOS GLOBAL PRIVATE LIMITED",
+          "url": "https://exosgps.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://exosgps.com/assets/exos_logo_dark.png"
+          }
+        },
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "EXOS TIME2GO",
+          "operatingSystem": "Android 8.0+",
+          "identifier": "com.exos.time2go"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://exosgps.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Documentation & Manuals", "item": "https://exosgps.com/docs.html" },
+          { "@type": "ListItem", "position": 3, "name": "EXOS TIME2GO Guide", "item": "https://exosgps.com/time2go-guide.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+<!-- EXOS-SEO-END -->
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/"><picture><source srcset="assets/webp/exos_logo_dark.webp" type="image/webp"><img src="assets/exos_logo_dark.png" alt="EXOS Logo" width="851" height="202" decoding="async"></picture></a>
+      <a href="/#time2go" class="back-link">&larr; Back to EXOS Portal</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero-head">
+      <picture><source srcset="assets/webp/time2go_icon.webp" type="image/webp"><img src="assets/time2go_icon.png" alt="EXOS TIME2GO App Icon" class="app-icon" width="512" height="512" decoding="async" fetchpriority="high"></picture>
+      <div>
+        <span class="eyebrow">EXOS TIME2GO &bull; v1.0.3 User Guide</span>
+        <div style="font-family:'JetBrains Mono', monospace; font-size:0.8rem; color:#94a3b8;">com.exos.time2go &bull; &ldquo;Leave at the right time.&rdquo;</div>
+      </div>
+    </div>
+    <h1>Commute Departure Engine &amp; Live Traffic Wallet Manual</h1>
+    <p class="lead">
+      TIME2GO is not just another map viewer &mdash; it is an intelligent departure decision engine built to answer one everyday question: <strong>&ldquo;Should I leave now?&rdquo;</strong> Set your origin, destination, and desired commute time, and let TIME2GO watch traffic bottlenecks and alert you the moment conditions hit your target.
+    </p>
+
+    <div class="cta-row">
+      <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">Get on Google Play &rarr;</a>
+      <a href="#wallet" class="btn btn-outline">Live Traffic Wallet &amp; Packs &darr;</a>
+      <a href="time2go/privacy.html" class="btn btn-outline">TIME2GO Privacy Policy</a>
+      <a href="time2go/terms.html" class="btn btn-outline">Terms &amp; Credit Rules</a>
+    </div>
+
+    <section class="card">
+      <h2>1. Quick Setup &amp; The &ldquo;Go&rdquo; Commute HUD</h2>
+      <p>Start checking your trip in seconds from the <strong>Go</strong> tab:</p>
+      <ul>
+        <li><strong>Starting Point &amp; Destination:</strong> Search offices, tech parks, roads, or landmarks with instant local proximity ranking, distance tags, and category labels; tap <em>Current Location</em> for GPS auto-fill; or fine-tune your destination directly on the map using <strong>Move Pin B</strong>.</li>
+        <li><strong>Desired Commute Time:</strong> Choose the maximum travel duration you want (for example, <em>25 min</em>). TIME2GO compares live travel duration against your threshold in real time.</li>
+        <li><strong>Live Traffic Gauge:</strong> Displays your live ETA, normal free-flow duration, current delay in minutes, and an instant color-coded verdict: <strong>GO NOW</strong> (at or below target), <strong>WAIT</strong> (above target, keep monitoring), or <strong>LEAVE SOON</strong> (approaching your deadline).</li>
+      </ul>
+      <div class="shots-row">
+        <div class="shot-box">
+          <picture><source srcset="assets/webp/time2go_go_live.webp" type="image/webp"><img src="assets/time2go_go_live.png" alt="TIME2GO Go Tab Trip Setup and Live Traffic Balance" loading="lazy" width="1080" height="2085" decoding="async"></picture>
+          <span>Go Tab &amp; Trip Setup</span>
+        </div>
+        <div class="shot-box">
+          <picture><source srcset="assets/webp/time2go_go_gauge.webp" type="image/webp"><img src="assets/time2go_go_gauge.png" alt="TIME2GO Live Traffic Gauge and Delay Metrics" loading="lazy" width="1080" height="2085" decoding="async"></picture>
+          <span>Traffic Gauge &amp; ETA</span>
+        </div>
+        <div class="shot-box">
+          <picture><source srcset="assets/webp/time2go_live_map.webp" type="image/webp"><img src="assets/time2go_live_map.png" alt="TIME2GO Interactive Route Map and Bottlenecks" loading="lazy" width="1080" height="2085" decoding="async"></picture>
+          <span>Interactive Route Map</span>
+        </div>
+        <div class="shot-box">
+          <picture><source srcset="assets/webp/time2go_wallet.webp" type="image/webp"><img src="assets/time2go_wallet.png" alt="TIME2GO Live Traffic Wallet and 3-Month Ad-Free Packs" loading="lazy" width="1080" height="2085" decoding="async"></picture>
+          <span>Live Traffic Wallet</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Route Bottlenecks Map &amp; One-Tap Navigation Handoff</h2>
+      <ul>
+        <li><strong>Visual Traffic Bottlenecks:</strong> View your full route geometry with color-coded congestion segments (clear green, moderate amber, heavy red) so you immediately see <em>where</em> delays are building.</li>
+        <li><strong>Alternative Routes Comparison:</strong> Compare alternate corridors returned in the same Live Traffic check &mdash; viewing alternatives never uses extra credits.</li>
+        <li><strong>One-Tap Google Maps Launch:</strong> Once TIME2GO signals <strong>GO NOW</strong>, tap <strong>Start Navigation in Google Maps</strong> to hand off your exact route for turn-by-turn voice guidance.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Background Monitoring, Anti-Flapping &amp; 4-Second Signature Beep</h2>
+      <ul>
+        <li><strong>Adaptive Polling Engine:</strong> Choose <em>Responsive</em> (2 min), <em>Balanced</em> (4 min, accelerating to 2 min near threshold &mdash; default), or <em>Economical</em> (7 min, accelerating to 3 min) to conserve battery and Live Traffic checks.</li>
+        <li><strong>Anti-Flapping Stability Filter:</strong> TIME2GO never false-alarms on a single noisy traffic dip. It verifies sustained favorable conditions (2 consecutive qualifying observations or a 3-minute sustained favorable window) with a 15-minute cooldown between alerts.</li>
+        <li><strong>4-Second Signature Beep &amp; Persistent Notification:</strong> When your commute drops to or below your desired time, TIME2GO plays its clear 4-second departure chime and posts a high-priority notification so you never miss the ideal departure window.</li>
+        <li><strong>Android 13/14/15 Tip:</strong> Allow <em>Notifications</em> when prompted and exempt TIME2GO from aggressive OEM battery killers for uninterrupted background departure monitoring.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. 30-Day Monthly Travel Calendar, Arrival Planner &amp; Saved Commutes</h2>
+      <ul>
+        <li><strong>30-Day Monthly Travel Calendar:</strong> Inspect daily travel time history and forecasted commute times across every day of the month to spot your smoothest and busiest commute days.</li>
+        <li><strong>Smart Arrival Deadline Planner:</strong> Need to arrive by 9:30 AM? Enter your target arrival time and let TIME2GO calculate the optimal departure window factoring in expected congestion.</li>
+        <li><strong>Saved Commutes &amp; On-Device Privacy:</strong> Save recurring routes (Home &rarr; Office, Airport, School Run) with daily schedules. Your saved routes, custom labels, and 30-day history stay strictly on your device in private local storage.</li>
+        <li><strong>Automatic Play Store Update Alerts:</strong> TIME2GO checks Google Play for new releases via the official Google Play In-App Updates API and displays a one-tap update banner whenever a newer version is available.</li>
+      </ul>
+    </section>
+
+    <section class="card wallet-box" id="wallet">
+      <h2>5. Live Traffic Wallet &amp; Prepaid 3-Month Ad-Free Packs</h2>
+      <p>
+        TIME2GO is free to download and always usable &mdash; with generous complimentary real-time traffic checks every month and optional one-time prepaid packs (<strong>zero recurring subscriptions</strong>).
+      </p>
+      <ul>
+        <li><strong>Complimentary Monthly Live Checks:</strong> Every new account starts with <strong>50 free Live Traffic Checks in Month 1</strong> (30 monthly checks + 20 welcome bonus checks), followed by <strong>30 free Live Traffic Checks</strong> every rolling 30-day cycle.</li>
+        <li><strong>Unlimited TIME2GO Smart Traffic:</strong> Even if your Live Traffic balance reaches zero, you can continue planning routes, inspecting maps, using the Arrival Planner, and viewing 30-day travel forecasts at no cost with Smart Traffic.</li>
+        <li><strong>Localized Pricing in 170+ Countries:</strong> Pack prices are displayed automatically in your local currency by <strong>Google Play Billing</strong> prior to checkout.</li>
+        <li><strong>Fair Earliest-Expiry-First (FEFO) Consumption:</strong> Credits are always deducted from whichever active bucket (free or purchased) expires earliest, and failed network checks never consume a credit.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Top-Up Pack</th>
+              <th>Live Traffic Checks</th>
+              <th>Validity Window</th>
+              <th>Ad-Free Experience</th>
+              <th>Billing Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Starter</strong></td>
+              <td>50 Checks</td>
+              <td>3 Months (90 Days)</td>
+              <td><span class="pill">Ad-Free for 3 Months</span></td>
+              <td>One-Time (Google Play)</td>
+            </tr>
+            <tr>
+              <td><strong>Commuter</strong></td>
+              <td>120 Checks</td>
+              <td>3 Months (90 Days)</td>
+              <td><span class="pill">Ad-Free for 3 Months</span></td>
+              <td>One-Time (Google Play)</td>
+            </tr>
+            <tr>
+              <td><strong>Frequent Traveller</strong></td>
+              <td>300 Checks</td>
+              <td>3 Months (90 Days)</td>
+              <td><span class="pill">Ad-Free for 3 Months</span></td>
+              <td>One-Time (Google Play)</td>
+            </tr>
+            <tr>
+              <td><strong>Power User</strong></td>
+              <td>500 Checks</td>
+              <td>3 Months (90 Days)</td>
+              <td><span class="pill">Ad-Free for 3 Months</span></td>
+              <td>One-Time (Google Play)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="font-size:0.88rem; color:#94a3b8;">
+        <strong>Ad-Free Promise:</strong> Buying any pack removes all banner advertisements for the <strong>full 3-month (90-day) validity</strong> of that pack &mdash; even if you use all included checks sooner. Each pack maintains its own independent 90-day validity bucket.
+      </p>
+
+      <div class="cta-row" style="margin-top:20px; margin-bottom:0;">
+        <a href="time2go/terms.html" class="btn btn-emerald">Read Full Credit &amp; Pack Rules &rarr;</a>
+        <a href="time2go/privacy.html" class="btn btn-outline">TIME2GO Privacy Policy</a>
+        <a href="time2go/delete-account.html" class="btn btn-outline">Account &amp; Wallet Deletion</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 EXOS GLOBAL PRIVATE LIMITED (CIN: U58200KA2026PTC229298) &bull; <a href="about.html">About</a> &bull; <a href="docs.html">Docs</a> &bull; <a href="faq.html">FAQ</a> &bull;
+    <a href="time2go/privacy.html">TIME2GO Privacy</a> &bull;
+    <a href="time2go/terms.html">TIME2GO Terms</a> &bull;
+    <a href="time2go/delete-account.html">Delete Account</a> &bull;
+    Support: <a href="mailto:support@exosgps.com">support@exosgps.com</a>
+  </footer>
+</body>
+</html>

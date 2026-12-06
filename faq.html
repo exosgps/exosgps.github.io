@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Frequently Asked Questions (FAQ) | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED</title>
+  <meta name="description" content="Official FAQ for EXOS GPS (exosgps.com): company ownership, offline privacy architecture, Android Mock Location, Windows COM GPS bridge, EXOS Wayfinder, EXOS Echo, EXOS FM Radio, EXOS TIME2GO, and refunds.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://exosgps.com/faq.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:url" content="https://exosgps.com/faq.html">
+  <meta property="og:title" content="Frequently Asked Questions | EXOS GPS">
+  <meta property="og:description" content="Answers to technical, privacy, licensing, and corporate verification questions about the EXOS GPS ecosystem.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/trust-pages.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who owns and operates EXOS GPS (exosgps.com)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EXOS GPS (exosgps.com) is owned and operated by EXOS GLOBAL PRIVATE LIMITED, a registered Indian private limited company incorporated on October 6, 2026 in Bengaluru, Karnataka (CIN: U58200KA2026PTC229298, GSTIN: 29AAKCE0450D1ZW). Our corporate and computing hardware portal is exosglobal.in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some EXOS Android apps show ritym in their Google Play package ID?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Early EXOS apps (such as com.ritym.exosgps and exos.ritym.watchout.watchface) originated from the founder's engineering studio, RITYM Technologies. Android package IDs cannot be renamed after Google Play release without breaking updates for existing users, so the package IDs remain unchanged while operations and support are unified under EXOS GLOBAL PRIVATE LIMITED."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do EXOS offline navigation apps track my GPS location or upload data to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Platforms 1 through 6 (EXOS Transceiver, EXOS Wayfinder, EXOS Echo, EXOS GPS Station, EXOS Watchout, and EXOS FM Radio Tuner) require no account login, include zero advertising or analytics SDKs, and process GNSS coordinates, waypoints, voice packets, and recordings strictly on-device. EXOS TIME2GO (Platform 7) keeps saved commutes on-device while processing live traffic route queries transiently over HTTPS, disclosed in its dedicated privacy policy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I enable Android Mock Location for EXOS GPS Transceiver?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open Android Settings > About Phone, tap Build Number 7 times to enable Developer Options, go to Settings > System > Developer Options > Select mock location app, and choose EXOS GPS. Then switch EXOS Transceiver to Receiver Mode and pair with your transmitter phone or external Bluetooth GNSS receiver."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I stream smartphone GPS to a Windows 10 or Windows 11 PC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run EXOS Transceiver in Transmitter Mode on your Android phone, pair it via Bluetooth with your Windows PC, and run EXOS GPS Station for Windows (or bind the incoming Bluetooth COM port at 9600/38400 baud in OpenCPN, QGIS, or ArcGIS). EXOS GPS Station also injects live fixes into the native Windows Location Sensor API."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I verify that the EXOS GPS Station Windows installer (.exe) is genuine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Download only from https://exosgps.com/downloads/EXOS-GPS-Station-Setup-v0.17.exe and verify its SHA-256 checksum published on https://exosgps.com/security.html using PowerShell Get-FileHash before running the installer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does EXOS Echo work without mobile network or internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EXOS Echo forms a direct peer-to-peer radio mesh between nearby Android smartphones using Wi-Fi Direct and Bluetooth Low Energy (BLE), delivering sub-100ms half-duplex Push-to-Talk digital voice, encrypted local text chat (AES-256 via PBKDF2), and emergency SOS coordinate broadcasts completely offline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does EXOS TIME2GO require a recurring subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. EXOS TIME2GO has zero recurring subscriptions. Every new user receives 50 free Live Traffic Checks in Month 1 and 30 free checks per rolling 30-day cycle thereafter, plus unlimited free Smart Traffic planning. Optional prepaid top-up packs (Starter 50, Commuter 120, Frequent Traveller 300, Power User 500) are one-time Google Play purchases that also disable banner ads for a full 90 days."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do refunds work for EXOS Google Play in-app purchases?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EXOS Transceiver includes a 5-hour free field trial before requiring the one-time lifetime Pro unlock ($7.99 USD / INR 699). For any Google Play purchase, automated refunds are available via Google Play within 48 hours, and EXOS GLOBAL PRIVATE LIMITED also assists directly within 24–48 business hours when you email support@exosgps.com with your Google Play Order ID (GPA.xxxx)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does EXOS GLOBAL PRIVATE LIMITED also sell computer hardware?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Our hardware division at exosglobal.in supplies precision PCIe 4.0 OCuLink expansion hardware including the EXOS-25L29-T1 OCuLink SFF-8611/8612 to PCIe 4.0 x16 eGPU Riser Kit with Indian GST invoicing and Bengaluru technical support."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://exosgps.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Frequently Asked Questions", "item": "https://exosgps.com/faq.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="header-container">
+      <a href="/"><img src="assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" decoding="async"></a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="docs.html">Docs &amp; Manuals</a></li>
+          <li><a href="faq.html" class="active">FAQ</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global &nearr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <span aria-current="page">FAQ</span></nav>
+      <span class="eyebrow">Knowledge Base</span>
+      <h1>Frequently Asked Questions</h1>
+      <p>Clear, factual answers about EXOS GPS ownership, offline privacy, Bluetooth GNSS setup, Windows desktop bridging, TIME2GO packs, and support.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Who owns and operates EXOS GPS (exosgps.com)?</summary>
+        <div class="faq-body">
+          <p><strong>EXOS GPS</strong> (<code>exosgps.com</code>) is owned and operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, a registered Indian private limited company incorporated on October 6, 2026 in Bengaluru, Karnataka (CIN: <code>U58200KA2026PTC229298</code>, GSTIN: <code>29AAKCE0450D1ZW</code>). Our corporate and computing hardware portal is <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">exosglobal.in</a>. See our <a href="about.html">About page</a> for independent registry lookup links.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Why do some EXOS Android apps show &ldquo;ritym&rdquo; in their Google Play package ID?</summary>
+        <div class="faq-body">
+          <p>Early EXOS apps (such as <code>com.ritym.exosgps</code> and <code>exos.ritym.watchout.watchface</code>) originated from the founder's engineering studio, RITYM Technologies. Android package IDs cannot be renamed after Google Play release without breaking updates for existing users, so the package IDs remain unchanged while operations and support are unified under <strong>EXOS GLOBAL PRIVATE LIMITED</strong>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do EXOS offline navigation apps track my GPS location or upload data to the cloud?</summary>
+        <div class="faq-body">
+          <p>No. Platforms 1 through 6 (EXOS Transceiver, EXOS Wayfinder, EXOS Echo, EXOS GPS Station, EXOS Watchout, and EXOS FM Radio Tuner) require no account login, include zero advertising or analytics SDKs, and process GNSS coordinates, waypoints, voice packets, and recordings strictly on-device. <a href="time2go/privacy.html">EXOS TIME2GO (Platform 7)</a> keeps saved commutes on-device while processing live traffic route queries transiently over HTTPS, disclosed in its dedicated privacy policy.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I enable Android Mock Location for EXOS GPS Transceiver?</summary>
+        <div class="faq-body">
+          <p>Open Android <strong>Settings &rarr; About Phone</strong>, tap <strong>Build Number</strong> 7 times to enable Developer Options, go to <strong>Settings &rarr; System &rarr; Developer Options &rarr; Select mock location app</strong>, and choose <code>EXOS GPS</code>. Then switch EXOS Transceiver to <em>Receiver Mode</em> and pair with your transmitter phone or external Bluetooth GNSS receiver. See the <a href="transceiver-guide.html">EXOS Transceiver User Guide</a> for screenshots.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I stream smartphone GPS to a Windows 10 or Windows 11 PC?</summary>
+        <div class="faq-body">
+          <p>Run EXOS Transceiver in <em>Transmitter Mode</em> on your Android phone, pair it via Bluetooth with your Windows PC, and run <a href="station-guide.html">EXOS GPS Station for Windows</a> (or bind the incoming Bluetooth COM port at <code>9600</code>/<code>38400</code> baud in OpenCPN, QGIS, or ArcGIS). EXOS GPS Station also injects live fixes into the native Windows Location Sensor API.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How can I verify that the EXOS GPS Station Windows installer (.exe) is genuine?</summary>
+        <div class="faq-body">
+          <p>Download only from <code>https://exosgps.com/downloads/EXOS-GPS-Station-Setup-v0.17.exe</code> and verify its official SHA-256 checksum published on our <a href="security.html">Security &amp; Verification page</a> using PowerShell <code>Get-FileHash</code> before running the installer.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How does EXOS Echo work without mobile network or internet?</summary>
+        <div class="faq-body">
+          <p>EXOS Echo forms a direct peer-to-peer radio mesh between nearby Android smartphones using <strong>Wi-Fi Direct</strong> and <strong>Bluetooth Low Energy (BLE)</strong>, delivering sub-100ms half-duplex Push-to-Talk digital voice, encrypted local text chat (AES-256 via PBKDF2), and emergency SOS coordinate broadcasts completely offline. Read the <a href="echo-guide.html">EXOS Echo Field Manual</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Does EXOS TIME2GO require a recurring subscription?</summary>
+        <div class="faq-body">
+          <p>No. EXOS TIME2GO has <strong>zero recurring subscriptions</strong>. Every new user receives 50 free Live Traffic Checks in Month 1 and 30 free checks per rolling 30-day cycle thereafter, plus unlimited free Smart Traffic planning. Optional prepaid top-up packs (Starter 50, Commuter 120, Frequent Traveller 300, Power User 500) are one-time Google Play purchases that also disable banner ads for a full 90 days. See <a href="time2go/terms.html">TIME2GO Terms &amp; Credit Rules</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do refunds work for EXOS Google Play in-app purchases?</summary>
+        <div class="faq-body">
+          <p>EXOS Transceiver includes a 5-hour free field trial before requiring the one-time lifetime Pro unlock ($7.99 USD / &#8377;699 INR). For any Google Play purchase, automated refunds are available via Google Play within 48 hours, and EXOS GLOBAL PRIVATE LIMITED also assists directly within 24&ndash;48 business hours when you email <a href="mailto:support@exosgps.com">support@exosgps.com</a> with your Google Play Order ID (<code>GPA.xxxx</code>). Review our <a href="refund.html">Refund &amp; Cancellation Policy</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Does EXOS GLOBAL PRIVATE LIMITED also sell computer hardware?</summary>
+        <div class="faq-body">
+          <p>Yes. Our hardware division at <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">exosglobal.in</a> supplies precision PCIe 4.0 OCuLink expansion hardware including the <a href="https://exosglobal.in/products/oculink-pcie-riser.html" target="_blank" rel="noopener noreferrer">EXOS-25L29-T1 OCuLink SFF-8611/8612 to PCIe 4.0 x16 eGPU Riser Kit</a> with Indian GST invoicing and Bengaluru technical support.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="callout-blue" style="margin-top:28px;">
+      <strong>Need help with a specific device or workflow?</strong> Visit our <a href="docs.html">Documentation &amp; Field Manuals Hub</a> or contact our engineers on the <a href="contact.html">Contact Us</a> page.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/exos_logo_dark.png" alt="EXOS GPS" style="height:36px;width:auto;margin-bottom:12px;" width="851" height="202" loading="lazy" decoding="async">
+          <p style="margin:0;">EXOS GPS is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, India).<br><span class="mono" style="font-size:0.74rem;color:#64748b;">CIN: U58200KA2026PTC229298 &bull; GSTIN: 29AAKCE0450D1ZW</span></p>
+        </div>
+        <div>
+          <h4>Company &amp; Docs</h4>
+          <ul>
+            <li><a href="/">EXOS GPS Home</a></li>
+            <li><a href="about.html">About EXOS GPS</a></li>
+            <li><a href="docs.html">Documentation &amp; Manuals</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Corporate &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trust &amp; Policies</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy (Offline Apps)</a></li>
+            <li><a href="time2go/privacy.html">TIME2GO Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
+            <li><a href="cookie-policy.html">Cookie &amp; Analytics Policy</a></li>
+            <li><a href="security.html">Security &amp; Disclosure</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact &amp; Support</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="support.html">Helpdesk &amp; Grievance Officer</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+            <li><a href="mailto:support@exosglobal.in">support@exosglobal.in</a></li>
+            <li><a href="tel:+917996753319">+91 79967 53319</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS. All rights reserved.</span>
+        <span class="mono">exosgps.com &bull; exosglobal.in</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

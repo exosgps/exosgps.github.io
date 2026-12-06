@@ -1,0 +1,39 @@
+# EXOS GPS (EXOS Navigation Systems)
+
+> Official product portal of EXOS GPS, owned and operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, Karnataka, India — CIN: U58200KA2026PTC229298, GSTIN: 29AAKCE0450D1ZW). Develops seven precision Android, Wear OS, and Windows software platforms for offline GNSS bridging, backcountry navigation, peer-to-peer mesh radio, worldwide/offline FM radio, and commute departure timing.
+
+## Ownership & Verification
+- Brand: EXOS GPS / EXOS Navigation Systems (https://exosgps.com/)
+- Operating Company: EXOS GLOBAL PRIVATE LIMITED (https://exosglobal.in/)
+- CIN: U58200KA2026PTC229298 | GSTIN: 29AAKCE0450D1ZW
+- Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru – 560048, Karnataka, India
+- Support Emails: support@exosgps.com | support@exosglobal.in
+- Telephone Helpline: +91 79967 53319 (Mon–Sat, 10:00 AM – 6:00 PM IST)
+
+## Software Platforms & Field Manuals
+- [EXOS GPS Transceiver Guide](https://exosgps.com/transceiver-guide.html): Android (`com.ritym.exosgps`) Bluetooth SPP/BLE NMEA 0183 GNSS bridge & Mock Location provider.
+- [EXOS Wayfinder Guide](https://exosgps.com/wayfinder-guide.html): Android (`com.exos.wayfinder`, v1.2.9) offline vector topographic navigation, MGRS/UTM grids & reverse backtrack.
+- [EXOS Echo Guide](https://exosgps.com/echo-guide.html): Android (`com.exos.mesh`) off-grid Wi-Fi Direct & BLE mesh digital walkie-talkie with AES-256 encrypted chat & SOS beacon.
+- [EXOS GPS Station (Windows) Guide](https://exosgps.com/station-guide.html): Windows 10/11 x64 (`v0.17`) native C# Location Sensor API bridge, 3D compass & NMEA terminal.
+- [EXOS Watchout Overview](https://exosgps.com/#watchout): Wear OS WFF v1 chronograph watch face (`exos.ritym.watchout.watchface`) & 3D compass companion (`exos.ritym.watchout`).
+- [EXOS FM Radio Tuner Guide](https://exosgps.com/fmradio-guide.html): Android (`com.exos.fmradio`, v1.1.1) 200+ world live stations, 80+ news channels, free podcasts, 1-tap recording & optional USB-C/BT FM unit.
+- [EXOS TIME2GO Guide](https://exosgps.com/time2go-guide.html): Android (`com.exos.time2go`, v1.0.3) smart commute departure engine with live traffic bottleneck alerts, 30-day calendar & prepaid 3-month Ad-Free packs.
+
+## Company, Support & Policies
+- [About EXOS GPS & EXOS GLOBAL PRIVATE LIMITED](https://exosgps.com/about.html)
+- [Documentation & Downloads Hub](https://exosgps.com/docs.html)
+- [Frequently Asked Questions](https://exosgps.com/faq.html)
+- [Contact Us](https://exosgps.com/contact.html)
+- [Customer Support & Grievance Officer](https://exosgps.com/support.html)
+- [Privacy Policy (Offline Apps)](https://exosgps.com/privacy.html)
+- [TIME2GO Privacy Policy](https://exosgps.com/time2go/privacy.html)
+- [TIME2GO Terms & Credit Policy](https://exosgps.com/time2go/terms.html)
+- [TIME2GO Account Deletion](https://exosgps.com/time2go/delete-account.html)
+- [Terms of Service](https://exosgps.com/terms.html)
+- [Refund & Cancellation Policy](https://exosgps.com/refund.html)
+- [Cookie & Website Analytics Policy](https://exosgps.com/cookie-policy.html)
+- [Security Architecture & SHA-256 Checksums](https://exosgps.com/security.html)
+
+## Extended Reference
+- [Complete Machine-Readable Reference](https://exosgps.com/llms-full.txt)
+- [Corporate & Hardware Portal (exosglobal.in)](https://exosglobal.in/llms.txt)
