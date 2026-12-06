@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS GPS Transceiver — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS GPS Transceiver (com.ritym.exosgps): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/transceiver/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/transceiver/">
+  <meta property="og:title" content="EXOS GPS Transceiver — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS GPS Transceiver (com.ritym.exosgps): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS GPS Transceiver — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS GPS Transceiver (com.ritym.exosgps): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/transceiver/#webpage",
+      "url": "https://exosgps.com/docs/transceiver/",
+      "name": "EXOS GPS Transceiver \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS GPS Transceiver (com.ritym.exosgps): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://exosgps.com/docs/transceiver/#software",
+      "name": "EXOS GPS Transceiver",
+      "operatingSystem": "Android 7.0+ (minSdk 24, targetSdk 36)",
+      "applicationCategory": "NavigationApplication",
+      "softwareVersion": "v1.2.0",
+      "identifier": "com.ritym.exosgps",
+      "url": "https://exosgps.com/docs/transceiver/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.ritym.exosgps",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Bluetooth SPP/BLE NMEA 0183 GNSS Bridge & Mock Location Provider"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does Receiver Mode require Android's Mock Location setting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android restricts apps from supplying external GPS coordinates to other apps (like Google Maps or ATAK) unless explicitly authorized under Developer Options &rarr; Select mock location app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does EXOS Transceiver work with Wi-Fi-only Android tablets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pair a phone running Transmitter Mode (or an external Bluetooth GNSS receiver) with your Wi-Fi-only tablet running Receiver Mode to provide live GPS positioning to navigation apps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it stream GPS to a Windows 10/11 laptop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pair your Android phone with your Windows PC over Bluetooth and install EXOS GPS Station to bridge live NMEA coordinates into Windows Location and GIS tools."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS GPS Transceiver",
+          "item": "https://exosgps.com/docs/transceiver/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS GPS Transceiver</span></nav>
+      <span class="eyebrow">Platform 01 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS GPS Transceiver</h1>
+      <p>Bluetooth SPP/BLE NMEA 0183 GNSS Bridge & Mock Location Provider &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: com.ritym.exosgps</span>
+        <span>Version: v1.2.0</span>
+        <span>OS: Android 7.0+ (minSdk 24, targetSdk 36)</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available on Google Play</span>
+      <span class="badge badge-offline">Offline-First GNSS • Local Bluetooth</span>
+      <span class="badge badge-legacy">v1.2.0</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="https://play.google.com/store/apps/details?id=com.ritym.exosgps" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Google Play ↗</a>
+      <a href="../../transceiver-guide.html" class="btn btn-secondary">Open Illustrated Field Manual →</a>
+      <a href="../../privacy/transceiver/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS GPS Transceiver turns any Android smartphone or tablet into a dual-role Bluetooth GNSS Transmitter and Receiver Bridge—streaming standard NMEA 0183 sentences over Bluetooth Classic (SPP/RFCOMM) or Bluetooth Low Energy (BLE) and injecting external receiver fixes directly into Android's system Location Manager via Mock Location.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Many Wi-Fi-only Android tablets, Windows laptops, marine chartplotters, and field devices lack reliable internal GNSS receivers or sit inside shielded vehicles and aircraft cabins where satellite reception degrades. Standard Android devices do not natively broadcast NMEA 0183 over Bluetooth or consume external BLE/SPP GNSS feeds system-wide.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>Field GIS surveyors, marine and aviation navigators, overland drivers using Wi-Fi tablets, search-and-rescue operators running ATAK/OpenCPN, and engineers bridging external GNSS receivers into Android or Windows.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Dual-Mode Transmitter &amp; Receiver Engine:</strong> Broadcast your phone's GNSS fix to Windows PCs/tablets, or receive external Bluetooth GNSS streams and inject them into Android via Mock Location.</li>
+      <li><strong>Standard NMEA 0183 Sentence Streaming:</strong> Generates and parses standard <code>$GPGGA</code>, <code>$GPRMC</code>, <code>$GPGSV</code>, and <code>$GPGSA</code> telemetry sentences with satellite fix quality and DOP metrics.</li>
+      <li><strong>Bluetooth Classic SPP &amp; BLE Support:</strong> Connects to paired Android devices, external Bluetooth GPS/GNSS hardware receivers, and EXOS GPS Station on Windows.</li>
+      <li><strong>Foreground Background Continuity:</strong> Persistent foreground service keeps GNSS streaming active while Google Maps, ATAK, OsmAnd, or GIS software runs in front.</li>
+      <li><strong>Transparent Trial &amp; One-Time Unlock:</strong> Includes a 5-hour full-feature evaluation period; optional license unlock via Google Play Billing with encrypted Blockstore restore.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Package Identifier</th><td><code>com.ritym.exosgps</code> (Legacy RITYM namespace preserved for continuous updates)</td></tr>
+          <tr><th style='width:30%;'>Operating System</th><td>Android 7.0 (API 24) through Android 16 (targetSdk 36)</td></tr>
+          <tr><th style='width:30%;'>Current Version</th><td>v1.2.0</td></tr>
+          <tr><th style='width:30%;'>Protocols &amp; Standards</th><td>NMEA 0183 (GGA, RMC, GSV, GSA), Bluetooth Classic RFCOMM/SPP, Bluetooth Low Energy (BLE)</td></tr>
+          <tr><th style='width:30%;'>Android Location Output</th><td>System-wide Mock Location Provider (Android Developer Options)</td></tr>
+          <tr><th style='width:30%;'>Interoperability</th><td>Windows EXOS GPS Station, Google Maps, OsmAnd, ATAK, OpenCPN, QField, Locus Map</td></tr>
+          <tr><th style='width:30%;'>Privacy &amp; Billing</th><td>On-device GNSS &amp; local Bluetooth only; Google Play Billing 8.0.0 &amp; Blockstore; Zero Ads / Zero Firebase</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Requires Android 7.0+ with Bluetooth Classic or BLE hardware. For Receiver Mode system-wide injection, enable Android Developer Options and select EXOS GPS Transceiver as the Mock Location app. Pairs natively with external Bluetooth SPP/BLE GNSS receivers and Windows 10/11 PCs running EXOS GPS Station.</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p>In <strong>Transmitter Mode</strong>, EXOS Transceiver reads raw satellite fixes from Android's LocationManager, formats NMEA 0183 sentences locally in RAM, and streams them over a paired Bluetooth SPP/BLE link to a receiving Android device or Windows PC running EXOS GPS Station. In <strong>Receiver Mode</strong>, incoming Bluetooth NMEA sentences are parsed locally and injected into Android's Mock Location provider so third-party navigation apps receive accurate external fixes with zero cloud relay.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/transceiver_tx_full.webp" alt="EXOS GPS Transceiver — Transmitter Mode — Live NMEA & Satellite Lock" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Transmitter Mode — Live NMEA & Satellite Lock</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/transceiver_rx_clean.webp" alt="EXOS GPS Transceiver — Receiver Mode — External Bluetooth Mock Location Bridge" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Receiver Mode — External Bluetooth Mock Location Bridge</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> All GNSS coordinates and NMEA streams remain strictly in local device memory and paired short-range Bluetooth connections. Zero EXOS cloud location servers, zero advertising SDKs, and zero Firebase analytics. Internet permission is used solely for optional Google Play Billing and Blockstore license restoration.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/transceiver/" class="btn btn-primary btn-sm">Read Full EXOS GPS Transceiver Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Install <strong>EXOS GPS Transceiver</strong> from Google Play (<code>com.ritym.exosgps</code>).</li>
+      <li>Grant Precise Location and Nearby Bluetooth permissions when prompted.</li>
+      <li><strong>For Transmitter Mode:</strong> Pair your receiving Windows PC or Android tablet via Bluetooth, open Transmitter Mode, and tap Start Broadcasting.</li>
+      <li><strong>For Receiver Mode:</strong> Enable Developer Options on Android, set <em>Select mock location app</em> to EXOS GPS Transceiver, select your paired external GPS receiver or transmitting phone, and tap Connect.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Why does Receiver Mode require Android's Mock Location setting?</summary>
+        <div class="faq-body"><p>Android restricts apps from supplying external GPS coordinates to other apps (like Google Maps or ATAK) unless explicitly authorized under Developer Options &rarr; Select mock location app.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does EXOS Transceiver work with Wi-Fi-only Android tablets?</summary>
+        <div class="faq-body"><p>Yes. Pair a phone running Transmitter Mode (or an external Bluetooth GNSS receiver) with your Wi-Fi-only tablet running Receiver Mode to provide live GPS positioning to navigation apps.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can it stream GPS to a Windows 10/11 laptop?</summary>
+        <div class="faq-body"><p>Yes. Pair your Android phone with your Windows PC over Bluetooth and install <a href='../gps-station/'>EXOS GPS Station</a> to bridge live NMEA coordinates into Windows Location and GIS tools.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>Other navigation apps do not see the external GPS fix</th><td>Confirm Developer Options &rarr; <em>Select mock location app</em> is set to EXOS GPS Transceiver and that Receiver Mode displays an active fix.</td></tr>
+          <tr><th style='width:34%;'>Bluetooth disconnects when the screen turns off</th><td>Disable aggressive OEM battery optimization for EXOS Transceiver in Android Settings &rarr; Apps &rarr; Battery &rarr; Unrestricted and keep foreground notifications enabled.</td></tr>
+          <tr><th style='width:34%;'>No satellites in Transmitter Mode</th><td>Move outdoors with a clear sky view for initial cold-start GNSS acquisition; indoor roofs block L1/L5 satellite signals.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>v1.2.0 (Current):</strong> Updated targetSdk 36 compatibility, Google Play Billing 8.0.0 integration, encrypted Google Blockstore entitlement restore, and refined Bluetooth SPP/BLE reconnection handling.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>

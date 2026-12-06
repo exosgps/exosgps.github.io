@@ -1,39 +1,35 @@
-# EXOS GPS (EXOS Navigation Systems)
+# EXOS GPS (https://exosgps.com/)
 
-> Official product portal of EXOS GPS, owned and operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, Karnataka, India — CIN: U58200KA2026PTC229298, GSTIN: 29AAKCE0450D1ZW). Develops seven precision Android, Wear OS, and Windows software platforms for offline GNSS bridging, backcountry navigation, peer-to-peer mesh radio, worldwide/offline FM radio, and commute departure timing.
+> Official technology and product portal of **EXOS GPS** (Technology Division: **EXOS SYSTEMS**), operated by **EXOS GLOBAL PRIVATE LIMITED** (Bengaluru, Karnataka, India — CIN: U58200KA2026PTC229298, GSTIN: 29AAKCE0450D1ZW). Corporate & PCIe hardware portal: https://exosglobal.in/.
 
-## Ownership & Verification
-- Brand: EXOS GPS / EXOS Navigation Systems (https://exosgps.com/)
-- Operating Company: EXOS GLOBAL PRIVATE LIMITED (https://exosglobal.in/)
-- CIN: U58200KA2026PTC229298 | GSTIN: 29AAKCE0450D1ZW
-- Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru – 560048, Karnataka, India
-- Support Emails: support@exosgps.com | support@exosglobal.in
-- Telephone Helpline: +91 79967 53319 (Mon–Sat, 10:00 AM – 6:00 PM IST)
+## Corporate & Brand Architecture
+- Legal Operating Entity: EXOS GLOBAL PRIVATE LIMITED (Private Limited Company, Companies Act 2013, incorporated 2026-10-06)
+- Primary Product Brand: EXOS GPS (https://exosgps.com/)
+- Technology Division: EXOS SYSTEMS
+- Corporate & Hardware Portal: EXOS GLOBAL (https://exosglobal.in/) — shipping Model EXOS-X16OCLM2 OCuLink PCIe 4.0 x16 eGPU Riser Kit
+- Legacy Engineering Identity: RITYM TECHNOLOGIES (preserved strictly on early Google Play package identifiers `com.ritym.exosgps`, `exos.ritym.watchout`, `exos.ritym.watchout.watchface` and Windows v0.17 installer metadata; NOT a separate current operating company)
+- Support Contacts: support@exosgps.com | support@exosglobal.in | +91 79967 53319 (Mon–Sat, 10:00–18:00 IST)
+- Grievance Officer: Sinu Thomas Chacko (https://exosgps.com/grievance.html)
 
-## Software Platforms & Field Manuals
-- [EXOS GPS Transceiver Guide](https://exosgps.com/transceiver-guide.html): Android (`com.ritym.exosgps`) Bluetooth SPP/BLE NMEA 0183 GNSS bridge & Mock Location provider.
-- [EXOS Wayfinder Guide](https://exosgps.com/wayfinder-guide.html): Android (`com.exos.wayfinder`, v1.2.9) offline vector topographic navigation, MGRS/UTM grids & reverse backtrack.
-- [EXOS Echo Guide](https://exosgps.com/echo-guide.html): Android (`com.exos.mesh`) off-grid Wi-Fi Direct & BLE mesh digital walkie-talkie with AES-256 encrypted chat & SOS beacon.
-- [EXOS GPS Station (Windows) Guide](https://exosgps.com/station-guide.html): Windows 10/11 x64 (`v0.17`) native C# Location Sensor API bridge, 3D compass & NMEA terminal.
-- [EXOS Watchout Overview](https://exosgps.com/#watchout): Wear OS WFF v1 chronograph watch face (`exos.ritym.watchout.watchface`) & 3D compass companion (`exos.ritym.watchout`).
-- [EXOS FM Radio Tuner Guide](https://exosgps.com/fmradio-guide.html): Android (`com.exos.fmradio`, v1.1.1) 200+ world live stations, 80+ news channels, free podcasts, 1-tap recording & optional USB-C/BT FM unit.
-- [EXOS TIME2GO Guide](https://exosgps.com/time2go-guide.html): Android (`com.exos.time2go`, v1.0.3) smart commute departure engine with live traffic bottleneck alerts, 30-day calendar & prepaid 3-month Ad-Free packs.
+## Seven Software Platforms (Canonical Product Documentation)
+- [Knowledge Centre (Searchable)](https://exosgps.com/docs/)
+- [1. EXOS GPS Transceiver (`com.ritym.exosgps`, v1.2.0, Android 7.0+)](https://exosgps.com/docs/transceiver/): Bluetooth SPP/BLE NMEA 0183 GNSS transmitter, receiver bridge, and Android Mock Location provider (offline-first GNSS + local Bluetooth; Play Billing/Blockstore).
+- [2. EXOS Wayfinder (`com.exos.wayfinder`, v1.2.9, Android 8.0+)](https://exosgps.com/docs/wayfinder/): Standalone offline backcountry navigation, magnetic/true-north compass, MGRS/UTM grids, trail breadcrumbs, and reverse backtrack.
+- [3. EXOS Echo (`com.exos.mesh`, v1.2.3, Android 8.0+)](https://exosgps.com/docs/echo/): Off-grid 2.4 GHz Wi-Fi Direct peer-to-peer walkie-talkie and multi-hop mesh radio (16 kHz IMA-ADPCM PTT, AES-256-GCM encryption, free-forever CH 01 & SOS).
+- [4. EXOS GPS Station (Windows 10/11 x64, v0.17)](https://exosgps.com/docs/gps-station/): Desktop GNSS telemetry receiver (Python + C# Windows Location Sensor helper) for Bluetooth SPP/BLE/COM NMEA 0183 streams.
+- [5. EXOS Watchout (`exos.ritym.watchout.watchface` v1.0.0 & `exos.ritym.watchout` v1.1.0, Wear OS 4/5)](https://exosgps.com/docs/watchout/): Declarative Wear OS Watch Face Format (WFF v1) chronograph (<2.5% OPR AOD) paired with a 50 Hz tilt-compensated tactical compass & bearing-lock HUD.
+- [6. EXOS FM Radio (`com.exos.fmradio`, v1.1.5, Android 8.0+)](https://exosgps.com/docs/exos-fm/): Worldwide internet radio streaming & podcasts (Media3 ExoPlayer + Radio Browser directory), bedside OLED alarm clock with fail-safe chime, local recording, plus optional offline USB-C/BLE FM hardware receiver support.
+- [7. EXOS TIME2GO (`com.exos.time2go`, v1.0.3, Android 8.0+)](https://exosgps.com/docs/time2go/): Cloud-assisted commute departure engine using Google Maps Platform Routes API transiently via EXOS Gateway, local saved commutes, Live Traffic credit wallet, Google Play Billing 3-month prepaid Ad-Free packs, and free-tier AdMob/UMP.
 
-## Company, Support & Policies
-- [About EXOS GPS & EXOS GLOBAL PRIVATE LIMITED](https://exosgps.com/about.html)
-- [Documentation & Downloads Hub](https://exosgps.com/docs.html)
-- [Frequently Asked Questions](https://exosgps.com/faq.html)
-- [Contact Us](https://exosgps.com/contact.html)
-- [Customer Support & Grievance Officer](https://exosgps.com/support.html)
-- [Privacy Policy (Offline Apps)](https://exosgps.com/privacy.html)
-- [TIME2GO Privacy Policy](https://exosgps.com/time2go/privacy.html)
-- [TIME2GO Terms & Credit Policy](https://exosgps.com/time2go/terms.html)
-- [TIME2GO Account Deletion](https://exosgps.com/time2go/delete-account.html)
-- [Terms of Service](https://exosgps.com/terms.html)
-- [Refund & Cancellation Policy](https://exosgps.com/refund.html)
-- [Cookie & Website Analytics Policy](https://exosgps.com/cookie-policy.html)
-- [Security Architecture & SHA-256 Checksums](https://exosgps.com/security.html)
+## Privacy Centre (Source-Code-Verified Per-App Policies)
+- [EXOS GPS Privacy Centre Overview](https://exosgps.com/privacy/)
+- [Transceiver Privacy](https://exosgps.com/privacy/transceiver/) | [Wayfinder Privacy](https://exosgps.com/privacy/wayfinder/) | [Echo Privacy](https://exosgps.com/privacy/echo/) | [GPS Station Privacy](https://exosgps.com/privacy/gps-station/) | [Watchout Privacy](https://exosgps.com/privacy/watchout/) | [EXOS FM Radio Privacy](https://exosgps.com/privacy/exos-fm/) | [EXOS TIME2GO Privacy](https://exosgps.com/privacy/time2go/)
+- [Website Cookie & Analytics Policy](https://exosgps.com/cookie-policy.html) | [TIME2GO Account Deletion](https://exosgps.com/time2go/delete-account.html)
 
-## Extended Reference
-- [Complete Machine-Readable Reference](https://exosgps.com/llms-full.txt)
-- [Corporate & Hardware Portal (exosglobal.in)](https://exosglobal.in/llms.txt)
+## Verification, Trust & Hardware
+- [About EXOS GPS & Company](https://exosgps.com/about.html)
+- [Official Downloads & SHA-256 Verification](https://exosgps.com/downloads.html)
+- [Hardware Roadmap (Upcoming EXOS LINK S1/L1 & FM Receiver)](https://exosgps.com/hardware/)
+- [Customer Support & Feedback](https://exosgps.com/support.html) | [Contact Us](https://exosgps.com/contact.html) | [Grievance Redressal](https://exosgps.com/grievance.html)
+- [Security & Responsible Disclosure](https://exosgps.com/security.html) | [Warranty Policy](https://exosgps.com/warranty.html) | [Refund Policy](https://exosgps.com/refund.html) | [Terms](https://exosgps.com/terms.html) | [FAQ](https://exosgps.com/faq.html)
+- [Extended Reference (llms-full.txt)](https://exosgps.com/llms-full.txt)

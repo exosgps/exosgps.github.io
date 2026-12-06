@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS TIME2GO — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS TIME2GO (com.exos.time2go): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/time2go/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/time2go/">
+  <meta property="og:title" content="EXOS TIME2GO — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS TIME2GO (com.exos.time2go): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS TIME2GO — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS TIME2GO (com.exos.time2go): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/time2go/#webpage",
+      "url": "https://exosgps.com/docs/time2go/",
+      "name": "EXOS TIME2GO \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS TIME2GO (com.exos.time2go): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://exosgps.com/docs/time2go/#software",
+      "name": "EXOS TIME2GO",
+      "operatingSystem": "Android 8.0+ (minSdk 26, targetSdk 36)",
+      "applicationCategory": "TravelApplication",
+      "softwareVersion": "v1.0.3 (Gateway v2.0)",
+      "identifier": "com.exos.time2go",
+      "url": "https://exosgps.com/docs/time2go/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.time2go",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Live-Traffic Commute Departure Decision Engine & Bottleneck Monitor"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is EXOS TIME2GO an offline app like EXOS Wayfinder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Real-time road congestion requires live internet queries to Google Maps Platform Routes API (or OSRM/Photon in Smart Traffic fallback mode). Only your saved routes, thresholds, and 30-day commute history stay stored locally on-device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do TIME2GO 3-month packs auto-renew?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All Live Traffic Top-Up Packs are one-time prepaid Google Play purchases valid for 90 days (3 months) with zero automatic recurring charges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I delete my TIME2GO cloud account and wallet data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Delete your account anytime inside the app (Settings &rarr; Account &rarr; Delete Account) or submit a deletion request on our TIME2GO Account Deletion page."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS TIME2GO",
+          "item": "https://exosgps.com/docs/time2go/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS TIME2GO</span></nav>
+      <span class="eyebrow">Platform 07 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS TIME2GO</h1>
+      <p>Live-Traffic Commute Departure Decision Engine & Bottleneck Monitor &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: com.exos.time2go</span>
+        <span>Version: v1.0.3 (Gateway v2.0)</span>
+        <span>OS: Android 8.0+ (minSdk 26, targetSdk 36)</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available on Google Play</span>
+      <span class="badge badge-cloud">Cloud-Assisted Live Traffic • Local Routes</span>
+      <span class="badge badge-legacy">v1.0.3 (Gateway v2.0)</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Google Play ↗</a>
+      <a href="../../time2go-guide.html" class="btn btn-secondary">Open TIME2GO Illustrated Guide →</a>
+      <a href="../../privacy/time2go/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS TIME2GO is a cloud-assisted commute departure decision engine that tells you <em>when to leave</em> rather than merely routing you after you are already stuck in gridlock. Set your target commute duration threshold, monitor live traffic bottlenecks across route alternatives, and receive an immediate <strong>GO NOW</strong> departure alert the moment road travel time drops into your target window.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Standard map apps require you to manually re-check traffic every few minutes before leaving home or the office, and do not track whether waiting 15 minutes saves significant commute time across a 30-day schedule.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>Daily urban commuters, airport/station travelers, school-run parents, and field drivers who want objective departure timing without constant manual map checks.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Threshold-Based Departure Monitoring &amp; GO NOW Alerts:</strong> Set your desired target duration (e.g., 35 min) and let the foreground monitor poll live road conditions until conditions clear, firing a sound/vibration GO NOW notification.</li>
+      <li><strong>Real-Time Traffic &amp; Route Alternatives (Google Routes API):</strong> Live Traffic Checks query Google Maps Platform Routes API via the EXOS TIME2GO Gateway to evaluate live traffic duration, bottleneck segments, and alternative corridors.</li>
+      <li><strong>Smart Traffic Free Fallback Mode:</strong> When Live Traffic credits are zero or unused, TIME2GO remains usable with Smart Traffic estimates backed by OpenStreetMap / OSRM routing and Photon place search.</li>
+      <li><strong>Transparent Live Traffic Wallet &amp; Credit Buckets:</strong> Includes complimentary monthly Live Traffic checks (50 checks in Month 1, 30 checks per rolling 30-day cycle) plus optional one-time 3-month (90-day) prepaid Top-Up Packs via Google Play Billing—zero auto-renewing subscriptions.</li>
+      <li><strong>On-Device 30-Day Commute Calendar &amp; Ad-Free Pack Benefit:</strong> Saved routes and 30-day travel history stay strictly on-device. The free tier shows a light Google AdMob banner; activating any 3-month Top-Up Pack disables all ads for the full 90-day pack period.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Package Identifier</th><td><code>com.exos.time2go</code></td></tr>
+          <tr><th style='width:30%;'>Operating System</th><td>Android 8.0 (API 26) through Android 16 (targetSdk 36)</td></tr>
+          <tr><th style='width:30%;'>Current Version</th><td>v1.0.3 (Gateway Service v2.0)</td></tr>
+          <tr><th style='width:30%;'>Cloud Routing &amp; Maps</th><td>Google Maps Platform Routes API, Places API &amp; Maps SDK via EXOS TIME2GO Gateway; Smart Traffic fallback via OSMDroid / OSRM / Photon / Nominatim</td></tr>
+          <tr><th style='width:30%;'>Wallet &amp; Billing</th><td>Complimentary monthly allowance + optional one-time 3-month (90-day) prepaid packs via Google Play Billing 8.3.0 (no auto-renewal)</td></tr>
+          <tr><th style='width:30%;'>Advertising &amp; Consent</th><td>Free tier: Google AdMob banner + Google UMP consent SDK; <strong>Zero ads</strong> while any 3-month pack is active</td></tr>
+          <tr><th style='width:30%;'>Account &amp; Privacy</th><td>Saved commutes local (Room DB/DataStore); transient HTTPS routing; pseudonymous wallet ledger; full <a href='../../time2go/delete-account.html'>Account Deletion</a> supported</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Requires Android 8.0+ with active internet connectivity (Wi-Fi or mobile data) for live traffic checks, place search, wallet sync, and Google Play Billing. Optional GPS permission enables one-tap 'Use Current Location'.</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p><strong>Important Architectural Distinction:</strong> Unlike EXOS's offline GNSS and radio tools, EXOS TIME2GO relies on live cloud traffic APIs. Saved commutes, target thresholds, and 30-day commute history stay in sandboxed Room/DataStore storage on your Android phone. When you run a Live Traffic Check, your trip's origin and destination coordinates travel securely over HTTPS to the EXOS TIME2GO Gateway (Node.js atomic credit ledger), which queries Google Maps Platform Routes API transiently in memory without logging trip coordinates to the billing database.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/time2go_go_gauge.webp" alt="EXOS TIME2GO — Departure Threshold Gauge & Target Time" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Departure Threshold Gauge & Target Time</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/time2go_go_live.webp" alt="EXOS TIME2GO — Live Monitoring & GO NOW Alert State" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Live Monitoring & GO NOW Alert State</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/time2go_live_map.webp" alt="EXOS TIME2GO — Live Traffic Route & Bottleneck Overlay" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Live Traffic Route & Bottleneck Overlay</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/time2go_wallet.webp" alt="EXOS TIME2GO — Live Traffic Wallet, Monthly Allowance & 3-Month Packs" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Live Traffic Wallet, Monthly Allowance & 3-Month Packs</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> Saved commutes and 30-day history stay strictly on-device. Live Traffic checks transmit trip origin/destination transiently over HTTPS to Google Routes API via the EXOS Gateway (not stored in the billing ledger). Wallet balances use a pseudonymous UID; free tier uses Google AdMob + UMP consent. Full disclosures at <a href='../../privacy/time2go/'>/privacy/time2go/</a>.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/time2go/" class="btn btn-primary btn-sm">Read Full EXOS TIME2GO Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Install <strong>EXOS TIME2GO</strong> from Google Play (<code>com.exos.time2go</code>).</li>
+      <li>Add your regular commute (Origin &rarr; Destination) and set your desired target commute duration threshold.</li>
+      <li>Tap <strong>Check Live Traffic</strong> or start active departure-window monitoring (grant Notification permission so GO NOW alerts sound reliably).</li>
+      <li>Track complimentary monthly Live Traffic checks inside the Wallet tab, or activate an optional 3-month prepaid Top-Up Pack for extra checks and 90 days Ad-Free.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Is EXOS TIME2GO an offline app like EXOS Wayfinder?</summary>
+        <div class="faq-body"><p>No. Real-time road congestion requires live internet queries to Google Maps Platform Routes API (or OSRM/Photon in Smart Traffic fallback mode). Only your saved routes, thresholds, and 30-day commute history stay stored locally on-device.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do TIME2GO 3-month packs auto-renew?</summary>
+        <div class="faq-body"><p>No. All Live Traffic Top-Up Packs are one-time prepaid Google Play purchases valid for 90 days (3 months) with zero automatic recurring charges.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I delete my TIME2GO cloud account and wallet data?</summary>
+        <div class="faq-body"><p>Delete your account anytime inside the app (<strong>Settings &rarr; Account &rarr; Delete Account</strong>) or submit a deletion request on our <a href='../../time2go/delete-account.html'>TIME2GO Account Deletion</a> page.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>Departure GO NOW alert did not ring while screen was locked</th><td>Allow Notifications for EXOS TIME2GO and set Android Battery optimization to <em>Unrestricted</em> while active departure monitoring is running.</td></tr>
+          <tr><th style='width:34%;'>Live Traffic credit balance did not update immediately after purchase</th><td>Wait 10–15 seconds on a stable internet connection and tap Refresh Wallet so Google Play Billing verification completes with the EXOS Gateway.</td></tr>
+          <tr><th style='width:34%;'>Current location button cannot acquire start point</th><td>Grant Location permission in Android Settings and ensure system GPS / Location Services is turned ON.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>v1.0.3 &amp; Gateway v2.0 (Current):</strong> Atomic Live Traffic credit wallet (50 Month-1 / 30 rolling 30-day complimentary checks), Google Routes API live bottleneck monitoring, 3-month prepaid Ad-Free packs (Billing 8.3.0), Google UMP consent, and self-service account deletion.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>

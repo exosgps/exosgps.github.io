@@ -1,89 +1,80 @@
 # robots.txt for https://exosgps.com/
 # Operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India)
-# Policy updated: 2026-12-06
+# Technology Division: EXOS SYSTEMS
 
-# ---------------------------------------------------------------------------
-# 1. Standard Search Engine Crawlers (Allowed)
-# ---------------------------------------------------------------------------
+User-agent: *
+Allow: /
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
+
+# Major Search Engine Crawlers
 User-agent: Googlebot
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
 User-agent: Bingbot
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
-User-agent: Applebot
-Allow: /
-Disallow: /assets/guides/*.xml
-
-User-agent: DuckDuckBot
-Allow: /
-Disallow: /assets/guides/*.xml
-
-# ---------------------------------------------------------------------------
-# 2. AI Search & Real-Time Retrieval Bots (Allowed for Accurate Citations)
-# ---------------------------------------------------------------------------
+# AI Search & Real-Time Citation Crawlers (Allowed for accurate public answers)
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /assets/guides/*.xml
-
-User-agent: Perplexity-User
-Allow: /
-Disallow: /assets/guides/*.xml
-
-User-agent: Claude-SearchBot
-Allow: /
-Disallow: /assets/guides/*.xml
-
-User-agent: Claude-User
-Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
-# ---------------------------------------------------------------------------
-# 3. AI Model-Training Crawlers (Explicitly Separated — Owner-Configurable)
-# Currently allowed for accurate public brand/product understanding; change
-# to "Disallow: /" if EXOS GLOBAL PRIVATE LIMITED prefers search-only access.
-# ---------------------------------------------------------------------------
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
+
+User-agent: Applebot
+Allow: /
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
+
+# AI Model Training Crawlers (Owner-configurable — currently permitted for public docs)
 User-agent: GPTBot
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /assets/guides/*.xml
+Disallow: /docs/website-audit/
+Disallow: /docs/website-transformation/
 
-# ---------------------------------------------------------------------------
-# 4. Bulk Non-Search Scrapers (Disallowed)
-# ---------------------------------------------------------------------------
+# High-noise Bulk Scrapers Blocked
 User-agent: CCBot
 Disallow: /
 
 User-agent: Bytespider
 Disallow: /
-
-# ---------------------------------------------------------------------------
-# 5. Default Policy
-# ---------------------------------------------------------------------------
-User-agent: *
-Allow: /
-Disallow: /.git/
-Disallow: /assets/guides/*.xml
 
 Sitemap: https://exosgps.com/sitemap.xml

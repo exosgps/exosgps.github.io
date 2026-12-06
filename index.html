@@ -36,8 +36,8 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <title>EXOS GPS | Offline GNSS Telemetry, Mapping, Radio Mesh, FM Radio &amp; TIME2GO — EXOS GLOBAL</title>
-  <meta name="description" content="Official portal of EXOS GPS operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India). Seven precision software platforms: EXOS Transceiver, Wayfinder, Echo, GPS Station, Watchout, FM Radio Tuner, and EXOS TIME2GO.">
+  <title>EXOS GPS | Engineering Intelligent Navigation, Positioning &amp; Connected Technologies — EXOS GLOBAL</title>
+  <meta name="description" content="Official portal of EXOS GPS (Technology Division: EXOS SYSTEMS), operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India). Seven connected software platforms: EXOS Transceiver, Wayfinder, Echo, GPS Station, Watchout, FM Radio, and EXOS TIME2GO.">
   <link rel="icon" type="image/png" href="assets/icon.png">
 
   <!-- Enterprise Human-Aesthetic Typography -->
@@ -1404,24 +1404,40 @@
       border-radius: 12px;
       background: #000;
     }
+  
+    .skip-link { position: absolute; left: -9999px; top: 0; background: #0284c7; color: #fff; padding: 10px 16px; font-weight: 700; z-index: 2000; }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+    .status-pill { display:inline-block; font-family:var(--font-mono); font-size:0.70rem; font-weight:700; padding:3px 8px; border-radius:999px; margin-bottom:8px; }
+    .status-pill.live { background:#dcfce7; color:#166534; }
+    .status-pill.cloud { background:#e0f2fe; color:#075985; }
+    .status-pill.hybrid { background:#ffedd5; color:#9a3412; }
+    .philosophy-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:24px; margin-top:28px; }
+    .trust-strip-grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; margin-top:24px; }
+    .trust-mini-card { background:#ffffff; border:1px solid var(--border-light); border-top:3px solid var(--primary); border-radius:10px; padding:20px; box-shadow:var(--shadow-sm); }
+    .trust-mini-card h3 { font-size:1.02rem; font-weight:700; color:var(--text-heading); margin-bottom:6px; }
+    .trust-mini-card p { font-size:0.86rem; color:var(--text-muted); margin-bottom:12px; line-height:1.55; }
+    .trust-mini-card a { font-size:0.84rem; font-weight:700; color:var(--primary-dark); }
+    @media (max-width: 960px) { .philosophy-grid, .trust-strip-grid { grid-template-columns: 1fr; } }
   </style>
   <link rel="stylesheet" href="css/exos-link.css">
 <!-- EXOS-SEO-START -->
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <link rel="canonical" href="https://exosgps.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://exosgps.com/">
-  <meta property="og:title" content="EXOS GPS | Offline GNSS Telemetry, Mapping, Radio Mesh, FM Radio &amp; TIME2GO">
-  <meta property="og:description" content="Operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India — CIN U58200KA2026PTC229298). Offline-first GNSS navigation, Bluetooth NMEA bridging, Wi-Fi Direct walkie-talkie, Windows telemetry station, Wear OS compass, FM radio, and commute timing.">
+  <meta property="og:title" content="EXOS GPS | Engineering Intelligent Navigation, Positioning &amp; Connected Technologies">
+  <meta property="og:description" content="Operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India — CIN U58200KA2026PTC229298). Technology Division: EXOS SYSTEMS. Seven software platforms across Android, Wear OS, and Windows.">
   <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
-  <meta property="og:image:alt" content="EXOS GPS Navigation, Telemetry, Radio and Mobility Suite">
+  <meta property="og:image:alt" content="EXOS GPS Navigation, Positioning, Radio and Commute Technology Ecosystem">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
-  <meta name="twitter:description" content="Seven precision navigation, radio, GNSS bridging, and commute-timing platforms operated by EXOS GLOBAL PRIVATE LIMITED.">
+  <meta name="twitter:description" content="Seven software platforms for GNSS positioning, offline navigation, off-grid mesh radio, Windows telemetry, Wear OS instrumentation, FM/internet radio, and traffic-aware commute timing.">
   <meta name="twitter:image" content="https://exosgps.com/assets/feature_graphic.png">
   <script type="application/ld+json">
   {
@@ -1432,7 +1448,7 @@
         "@id": "https://exosgps.com/#organization",
         "name": "EXOS GLOBAL PRIVATE LIMITED",
         "legalName": "EXOS GLOBAL PRIVATE LIMITED",
-        "alternateName": ["EXOS GPS", "EXOS Navigation Systems", "EXOS GLOBAL"],
+        "alternateName": ["EXOS GPS", "EXOS SYSTEMS", "EXOS Navigation Systems", "EXOS GLOBAL"],
         "url": "https://exosgps.com/",
         "logo": {
           "@type": "ImageObject",
@@ -1441,7 +1457,7 @@
           "height": 202
         },
         "foundingDate": "2026-10-06",
-        "description": "Registered Indian technology company in Bengaluru operating EXOS GPS (navigation, GNSS telemetry, off-grid mesh radio, Windows bridge, Wear OS compass, FM radio, and TIME2GO) and EXOS GLOBAL Computing Hardware.",
+        "description": "Registered Indian technology company in Bengaluru operating EXOS GPS (Technology Division: EXOS SYSTEMS) and EXOS GLOBAL Computing Hardware (exosglobal.in).",
         "identifier": [
           { "@type": "PropertyValue", "propertyID": "CIN", "name": "Corporate Identity Number (MCA India)", "value": "U58200KA2026PTC229298" },
           { "@type": "PropertyValue", "propertyID": "GSTIN", "name": "Goods and Services Tax Identification Number", "value": "29AAKCE0450D1ZW" }
@@ -1472,6 +1488,7 @@
         ],
         "brand": [
           { "@type": "Brand", "name": "EXOS GPS", "url": "https://exosgps.com/" },
+          { "@type": "Brand", "name": "EXOS SYSTEMS", "url": "https://exosgps.com/docs/" },
           { "@type": "Brand", "name": "EXOS GLOBAL", "url": "https://exosglobal.in/" }
         ],
         "sameAs": [
@@ -1490,7 +1507,7 @@
         "@type": "WebPage",
         "@id": "https://exosgps.com/#webpage",
         "url": "https://exosgps.com/",
-        "name": "EXOS GPS | Offline GNSS Telemetry, Mapping, Radio Mesh, FM Radio & TIME2GO",
+        "name": "EXOS GPS | Engineering Intelligent Navigation, Positioning & Connected Technologies",
         "isPartOf": { "@id": "https://exosgps.com/#website" },
         "about": { "@id": "https://exosgps.com/#organization" },
         "dateModified": "2026-12-06",
@@ -1498,7 +1515,7 @@
       },
       {
         "@type": "ItemList",
-        "name": "EXOS GPS Software Platform Suite",
+        "name": "EXOS GPS Software Platform Ecosystem",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -1506,13 +1523,14 @@
             "item": {
               "@type": "MobileApplication",
               "name": "EXOS GPS Transceiver",
-              "operatingSystem": "Android 8.0+",
+              "operatingSystem": "Android 7.0+",
               "applicationCategory": "NavigationApplication",
-              "url": "https://exosgps.com/transceiver-guide.html",
+              "softwareVersion": "1.2.0",
+              "url": "https://exosgps.com/docs/transceiver/",
               "downloadUrl": "https://play.google.com/store/apps/details?id=com.ritym.exosgps",
               "identifier": "com.ritym.exosgps",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Bluetooth SPP/BLE NMEA 0183 GNSS transmitter, receiver bridge, and Android Mock Location provider with 5-hour free trial."
+              "description": "Bluetooth SPP/BLE NMEA 0183 GNSS transmitter, receiver bridge, and Android Mock Location provider."
             }
           },
           {
@@ -1524,11 +1542,11 @@
               "operatingSystem": "Android 8.0+",
               "applicationCategory": "NavigationApplication",
               "softwareVersion": "1.2.9",
-              "url": "https://exosgps.com/wayfinder-guide.html",
+              "url": "https://exosgps.com/docs/wayfinder/",
               "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.wayfinder",
               "identifier": "com.exos.wayfinder",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Standalone offline topographic vector navigation with MGRS/UTM grids, trail breadcrumbs, and reverse backtrack."
+              "description": "Standalone offline topographic navigation with magnetic/true-north compass, MGRS/UTM grids, trail breadcrumbs, and reverse backtrack."
             }
           },
           {
@@ -1539,11 +1557,12 @@
               "name": "EXOS Echo",
               "operatingSystem": "Android 8.0+",
               "applicationCategory": "CommunicationApplication",
-              "url": "https://exosgps.com/echo-guide.html",
+              "softwareVersion": "1.2.3",
+              "url": "https://exosgps.com/docs/echo/",
               "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.mesh",
               "identifier": "com.exos.mesh",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Off-grid Wi-Fi Direct and BLE mesh digital walkie-talkie with sub-100ms PTT voice, encrypted P2P text chat, and SOS beacon."
+              "description": "Off-grid 2.4 GHz Wi-Fi Direct peer-to-peer walkie-talkie and multi-hop mesh radio with 16 kHz IMA-ADPCM PTT voice, AES-256-GCM encryption, and SOS beacon."
             }
           },
           {
@@ -1555,10 +1574,10 @@
               "operatingSystem": "Windows 10, Windows 11 (x64)",
               "applicationCategory": "UtilitiesApplication",
               "softwareVersion": "0.17",
-              "url": "https://exosgps.com/station-guide.html",
+              "url": "https://exosgps.com/docs/gps-station/",
               "downloadUrl": "https://exosgps.com/downloads/EXOS-GPS-Station-Setup-v0.17.exe",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Windows telemetry command center and native C# Windows Location Sensor API bridge with 3D compass and NMEA diagnostics."
+              "description": "Windows desktop GNSS telemetry receiver (Python + C# Windows Location Sensor helper) for Bluetooth SPP/BLE/COM NMEA 0183 streams."
             }
           },
           {
@@ -1567,13 +1586,14 @@
             "item": {
               "@type": "MobileApplication",
               "name": "EXOS Watchout",
-              "operatingSystem": "Wear OS 4, Wear OS 5",
+              "operatingSystem": "Wear OS 4, Wear OS 5, Android 8.0+",
               "applicationCategory": "NavigationApplication",
-              "url": "https://exosgps.com/#watchout",
+              "softwareVersion": "1.0.0 / 1.1.0",
+              "url": "https://exosgps.com/docs/watchout/",
               "downloadUrl": "https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface",
               "identifier": "exos.ritym.watchout.watchface",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Wear OS Watch Face Format (WFF v1) chronograph dial paired with a 50Hz tilt-compensated 3D compass companion."
+              "description": "Wear OS Watch Face Format (WFF v1) analog chronograph dial paired with a standalone 50 Hz tilt-compensated tactical compass and bearing-lock HUD."
             }
           },
           {
@@ -1581,15 +1601,15 @@
             "position": 6,
             "item": {
               "@type": "MobileApplication",
-              "name": "EXOS FM Radio Tuner",
+              "name": "EXOS FM Radio",
               "operatingSystem": "Android 8.0+",
               "applicationCategory": "MultimediaApplication",
-              "softwareVersion": "1.1.1",
-              "url": "https://exosgps.com/fmradio-guide.html",
+              "softwareVersion": "1.1.5",
+              "url": "https://exosgps.com/docs/exos-fm/",
               "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.fmradio",
               "identifier": "com.exos.fmradio",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Worldwide live radio streaming (200+ stations, 80+ news channels), free podcasts, 1-tap local recording, and optional USB-C/BT offline FM receiver support."
+              "description": "Worldwide internet radio streaming (Media3 ExoPlayer & Radio Browser directory), podcasts, bedside OLED clock, dual-source wake alarm, local recording, and optional external USB-C/BLE offline FM receiver support."
             }
           },
           {
@@ -1601,11 +1621,11 @@
               "operatingSystem": "Android 8.0+",
               "applicationCategory": "TravelApplication",
               "softwareVersion": "1.0.3",
-              "url": "https://exosgps.com/time2go-guide.html",
+              "url": "https://exosgps.com/docs/time2go/",
               "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.time2go",
               "identifier": "com.exos.time2go",
               "publisher": { "@id": "https://exosgps.com/#organization" },
-              "description": "Smart commute departure engine monitoring live traffic bottlenecks against target commute duration with 30-day travel calendars and prepaid 3-month Ad-Free packs."
+              "description": "Cloud-assisted commute departure engine monitoring live Google Routes traffic bottlenecks against target travel thresholds with a Live Traffic credit wallet and prepaid 3-month Ad-Free packs."
             }
           }
         ]
@@ -1616,18 +1636,20 @@
 <!-- EXOS-SEO-END -->
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Top Corporate Identity Bar -->
   <div class="top-corp-bar">
     <div>
       <span>Operated by </span>
       <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS GLOBAL PRIVATE LIMITED</a>
-      <span> &bull; CIN: U58200KA2026PTC229298 &bull; Bengaluru, India</span>
+      <span> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: U58200KA2026PTC229298 &bull; Bengaluru, India</span>
     </div>
     <div style="display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
       <a href="about.html">About Company</a>
-      <a href="docs.html">Docs &amp; Manuals</a>
-      <a href="contact.html">Contact Support</a>
+      <a href="docs/">Knowledge Centre</a>
+      <a href="downloads.html">Downloads &amp; SHA-256</a>
+      <a href="privacy/">Privacy Centre</a>
       <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Hardware Portal: exosglobal.in &nearr;</a>
     </div>
   </div>
@@ -1649,7 +1671,7 @@
           <li><a href="#fmradio" class="nav-link" style="color:#fdba74; font-weight:600;">6. FM Radio</a></li>
           <li><a href="#time2go" class="nav-link" style="color:#6ee7b7; font-weight:600;">7. TIME2GO</a></li>
           <li><a href="#specifications" class="nav-link">Specs</a></li>
-          <li><a href="docs.html" class="nav-link">Docs</a></li>
+          <li><a href="docs/" class="nav-link">Docs</a></li><li><a href="downloads.html" class="nav-link">Downloads</a></li><li><a href="privacy/" class="nav-link">Privacy</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -1672,13 +1694,16 @@
     <a href="#time2go" class="mobile-quick-pill" style="color:#6ee7b7; border-color:rgba(52, 211, 153, 0.45); background:rgba(16, 185, 129, 0.12);">7. TIME2GO</a>
     <a href="#exos-link" class="mobile-quick-pill">EXOS LINK</a>
     <a href="#specifications" class="mobile-quick-pill">Specs</a>
-    <a href="docs.html" class="mobile-quick-pill">Docs</a>
+    <a href="docs/" class="mobile-quick-pill">Docs</a>
+    <a href="downloads.html" class="mobile-quick-pill">Downloads</a>
+    <a href="hardware/" class="mobile-quick-pill">Hardware</a>
     <a href="about.html" class="mobile-quick-pill">About</a>
     <a href="faq.html" class="mobile-quick-pill">FAQ</a>
     <a href="contact.html" class="mobile-quick-pill">Contact</a>
-    <a href="#privacy" class="mobile-quick-pill privacy-pill">&#x1F6E1;&#xFE0F; Privacy</a>
+    <a href="privacy/" class="mobile-quick-pill privacy-pill">&#x1F6E1;&#xFE0F; Privacy Centre</a>
   </div>
 
+  <main id="main-content">
   <!-- ========================================================================= -->
   <!-- HERO SECTION                                                              -->
   <!-- ========================================================================= -->
@@ -1687,36 +1712,36 @@
       <div class="hero-grid">
         <div>
           <div class="hero-badge">
-            <span>EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS DIVISION</span>
+            <span>EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS &bull; EXOS SYSTEMS</span>
           </div>
           <h1 class="hero-title">
-            High-Precision <span>GNSS Telemetry</span>, Offline Navigation, Radio &amp; Smart Commute
+            Engineering Intelligent <span>Navigation, Positioning</span> &amp; Connected Technologies.
           </h1>
           <p class="hero-subtitle">
-            Operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India) for reliability anywhere. A complete hardware-integrated software ecosystem featuring Bluetooth GNSS Bridges, Offline Backcountry Topographic Mapping, Peer-to-Peer Mesh Walkie-Talkies, Wear OS Chronographs, Worldwide &amp; Offline FM Radio, and Live-Traffic Commute Timing with EXOS TIME2GO.
+            Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, India). Explore a growing ecosystem of seven software platforms and companion hardware engineered for GNSS positioning, offline navigation, off-grid mesh communication, broadcast audio, and traffic-aware commute mobility.
           </p>
 
           <div class="hero-actions">
-            <a href="#getting-started" class="btn btn-primary">Download on Google Play</a>
-            <a href="#platforms" class="btn btn-secondary">Explore 7 Platforms</a>
-            <a href="#time2go" class="btn btn-dark" style="border: 1px solid rgba(52,211,153,0.45); color:#6ee7b7;">EXOS TIME2GO &rarr;</a>
-            <a href="#fmradio" class="btn btn-dark" style="border: 1px solid rgba(251,146,60,0.45); color:#fdba74;">EXOS FM Radio &rarr;</a>
+            <a href="#platforms" class="btn btn-primary">Explore 7 Platforms</a>
+            <a href="docs/" class="btn btn-secondary">Knowledge Centre &amp; Docs</a>
+            <a href="downloads.html" class="btn btn-dark" style="border: 1px solid rgba(56,189,248,0.45); color:#38bdf8;">Downloads &amp; SHA-256 &rarr;</a>
+            <a href="privacy/" class="btn btn-dark" style="border: 1px solid rgba(52,211,153,0.45); color:#6ee7b7;">Privacy Centre &rarr;</a>
           </div>
 
-          <a href="#exos-link" class="link-hero-teaser"><strong>EXOS LINK S1 + L1</strong><span>Coming shortly &rarr;</span></a>
+          <a href="hardware/" class="link-hero-teaser"><strong>EXOS LINK S1 + L1 &amp; FM Receiver</strong><span>Hardware Roadmap (In Development) &rarr;</span></a>
 
           <div class="hero-metrics">
             <div>
-              <div class="hero-metric-val">Privacy-First</div>
-              <div class="hero-metric-lbl">On-Device Control</div>
-            </div>
-            <div>
               <div class="hero-metric-val">7 Platforms</div>
-              <div class="hero-metric-lbl">Phone, Tablet, Watch &amp; PC</div>
+              <div class="hero-metric-lbl">Android, Wear OS &amp; Windows</div>
             </div>
             <div>
-              <div class="hero-metric-val">RF &amp; GNSS</div>
-              <div class="hero-metric-lbl">Companion Hardware</div>
+              <div class="hero-metric-val">Per-App Privacy</div>
+              <div class="hero-metric-lbl">Source-Audited Policies</div>
+            </div>
+            <div>
+              <div class="hero-metric-val">SHA-256 Verified</div>
+              <div class="hero-metric-lbl">Official Releases &amp; Play IDs</div>
             </div>
           </div>
         </div>
@@ -1772,106 +1797,118 @@
         <!-- Card 1: EXOS Transceiver -->
         <div class="overview-card">
           <span class="order-badge">PLATFORM 01</span>
+          <span class="status-pill live">Available &bull; Android 7.0+ (v1.2.0)</span>
           <div class="card-pkg">com.ritym.exosgps</div>
           <h3 class="card-title">EXOS Transceiver</h3>
           <p class="card-desc">
-            Bluetooth GNSS/GPS transmitter, receiver bridge, and telemetry station. Streams raw NMEA sentences over Bluetooth SPP/BLE and injects satellite fixes into Android via Mock Location.
+            Bluetooth SPP/BLE NMEA 0183 GNSS transmitter, receiver bridge, and Android Mock Location provider for phones, Wi-Fi tablets, and external receivers.
           </p>
           <div class="card-links">
-            <a href="#transceiver" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="https://play.google.com/store/apps/details?id=com.ritym.exosgps" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play</a>
-            <a href="transceiver-guide.html" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; color:var(--primary); border-color:var(--primary);">User Guide &amp; Manual &rarr;</a>
-            <a href="station-guide.html" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:600;">Windows Station &darr;</a>
+            <a href="docs/transceiver/" class="btn btn-primary" style="font-size:0.84rem; padding:8px;">Product Docs &amp; Specs &rarr;</a>
+            <a href="https://play.google.com/store/apps/details?id=com.ritym.exosgps" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
+            <a href="transceiver-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
+            <a href="privacy/transceiver/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
           </div>
         </div>
 
         <!-- Card 2: EXOS Wayfinder -->
         <div class="overview-card">
           <span class="order-badge">PLATFORM 02</span>
+          <span class="status-pill live">Available &bull; Android 8.0+ (v1.2.9)</span>
           <div class="card-pkg">com.exos.wayfinder</div>
           <h3 class="card-title">EXOS Wayfinder</h3>
           <p class="card-desc">
-            Standalone backcountry navigation with offline vector topo maps, MGRS/UTM military grid references, trail breadcrumb recording, and reverse backtrack guidance.
+            Standalone offline backcountry navigation with magnetic/true-north compass, MGRS/UTM grids, trail breadcrumbs, cockpit HUD, and reverse backtrack.
           </p>
           <div class="card-links">
-            <a href="#wayfinder" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="https://play.google.com/store/apps/details?id=com.exos.wayfinder" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play Store</a>
-            <a href="wayfinder-guide.html" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; color:var(--primary); border-color:var(--primary);">User Guide &amp; Manual &rarr;</a>
+            <a href="docs/wayfinder/" class="btn btn-primary" style="font-size:0.84rem; padding:8px;">Product Docs &amp; Specs &rarr;</a>
+            <a href="https://play.google.com/store/apps/details?id=com.exos.wayfinder" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
+            <a href="wayfinder-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
+            <a href="privacy/wayfinder/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
           </div>
         </div>
 
         <!-- Card 3: EXOS Echo -->
         <div class="overview-card">
           <span class="order-badge">PLATFORM 03</span>
+          <span class="status-pill live">Available &bull; Android 8.0+ (v1.2.3)</span>
           <div class="card-pkg">com.exos.mesh</div>
           <h3 class="card-title">EXOS Echo</h3>
           <p class="card-desc">
-            Off-grid digital walkie-talkie connecting Android devices over Wi-Fi Direct and BLE mesh with low-latency push-to-talk voice, offline text chat, and distress beacons.
+            Off-grid 2.4 GHz Wi-Fi Direct peer-to-peer walkie-talkie and multi-hop mesh radio with 16 kHz IMA-ADPCM PTT voice, AES-256-GCM encryption, and free-forever CH 01 + SOS.
           </p>
           <div class="card-links">
-            <a href="#echo" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="https://play.google.com/store/apps/details?id=com.exos.mesh" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play Store</a>
-            <a href="echo-guide.html" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; color:var(--primary); border-color:var(--primary);">User Guide &amp; Manual &rarr;</a>
+            <a href="docs/echo/" class="btn btn-primary" style="font-size:0.84rem; padding:8px;">Product Docs &amp; Specs &rarr;</a>
+            <a href="https://play.google.com/store/apps/details?id=com.exos.mesh" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
+            <a href="echo-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
+            <a href="privacy/echo/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
           </div>
         </div>
 
         <!-- Card 4: EXOS GPS Station -->
         <div class="overview-card" style="border: 2px solid var(--primary); box-shadow: 0 4px 16px rgba(2, 132, 199, 0.12);">
           <span class="order-badge" style="background:#e0f2fe; color:#0369a1;">PLATFORM 04</span>
-          <div class="card-pkg">Windows Desktop (x64)</div>
+          <span class="status-pill live">Available &bull; Windows 10/11 x64 (v0.17)</span>
+          <div class="card-pkg">Windows Desktop (Python + C# Helper)</div>
           <h3 class="card-title">EXOS GPS Station</h3>
           <p class="card-desc">
-            Windows telemetry command center and native C# Sensor API driver bridge. Streams satellite telemetry, renders 3D compass horizons, and feeds live GPS fixes to Windows Maps.
+            Windows GNSS telemetry command center (Python + C# Windows Location Sensor helper) bridging Bluetooth SPP/BLE/COM NMEA 0183 streams to desktop GIS and browser maps.
           </p>
           <div class="card-links">
-            <a href="#station" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="downloads/EXOS-GPS-Station-Setup-v0.17.exe" class="btn btn-primary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; background-color:#0284c7;">Download .exe &darr;</a>
-            <a href="station-guide.html#windows" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; color:var(--primary); border-color:var(--primary);">User Guide &amp; Manual &rarr;</a>
+            <a href="docs/gps-station/" class="btn btn-primary" style="font-size:0.84rem; padding:8px;">Product Docs &amp; Specs &rarr;</a>
+            <a href="downloads.html" class="btn btn-dark" style="font-size:0.84rem; padding:8px; text-align:center;">Download &amp; SHA-256 &darr;</a>
+            <a href="station-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
+            <a href="privacy/gps-station/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
           </div>
         </div>
 
         <!-- Card 5: EXOS Watchout -->
         <div class="overview-card">
           <span class="order-badge">PLATFORM 05</span>
+          <span class="status-pill live">Available &bull; Wear OS 4/5 (WFF v1)</span>
           <div class="card-pkg">exos.ritym.watchout.watchface</div>
           <h3 class="card-title">EXOS Watchout</h3>
           <p class="card-desc">
-            Precision Wear OS analog chronograph watch face paired with an instant 3D tilt-compensated compass companion, dual color themes (Obsidian Teal &amp; Heritage Orange), and ultra-low-power AOD.
+            Declarative Wear OS Watch Face Format (WFF v1) analog chronograph (&lt;2.5% OPR AOD) paired with a 50 Hz tilt-compensated tactical compass &amp; bearing-lock HUD.
           </p>
           <div class="card-links">
-            <a href="#watchout" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play Store</a>
+            <a href="docs/watchout/" class="btn btn-primary" style="font-size:0.84rem; padding:8px;">Product Docs &amp; Specs &rarr;</a>
+            <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
+            <a href="privacy/watchout/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
           </div>
         </div>
 
-        <!-- Card 6: EXOS FM Radio Tuner -->
+        <!-- Card 6: EXOS FM Radio -->
         <div class="overview-card" style="border: 2px solid #f97316; box-shadow: 0 4px 16px rgba(249, 115, 22, 0.12);">
           <span class="order-badge" style="background:#ffedd5; color:#c2410c;">PLATFORM 06</span>
+          <span class="status-pill hybrid">Hybrid: Internet Stream + Optional FM HW (v1.1.5)</span>
           <div class="card-pkg">com.exos.fmradio</div>
-          <h3 class="card-title">EXOS FM Radio Tuner</h3>
+          <h3 class="card-title">EXOS FM Radio</h3>
           <p class="card-desc">
-            Retro-modern Hi-Fi radio deck with 200+ curated world stations, 80+ news channels, free podcasts, 1-tap recording, live track metadata, and optional EXOS USB-C / Bluetooth offline FM receiver support.
+            Worldwide internet radio &amp; podcasts (Media3 ExoPlayer), landscape bedside OLED alarm clock with fail-safe wake chime, live stereo LED bars, local recording, plus optional USB-C/BLE offline FM tuner support.
           </p>
           <div class="card-links">
-            <a href="#fmradio" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play Store</a>
-            <a href="fmradio-guide.html" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; color:#c2410c; border-color:#f97316;">User Guide &amp; Hardware &rarr;</a>
+            <a href="docs/exos-fm/" class="btn btn-primary" style="font-size:0.84rem; padding:8px; background:#ea580c;">Product Docs &amp; Specs &rarr;</a>
+            <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
+            <a href="fmradio-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
+            <a href="privacy/exos-fm/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
           </div>
         </div>
 
         <!-- Card 7: EXOS TIME2GO -->
         <div class="overview-card" style="border: 2px solid #10b981; box-shadow: 0 4px 16px rgba(16, 185, 129, 0.12);">
           <span class="order-badge" style="background:#dcfce7; color:#15803d;">PLATFORM 07</span>
+          <span class="status-pill cloud">Cloud Live Traffic &bull; Android 8.0+ (v1.0.3)</span>
           <div class="card-pkg">com.exos.time2go</div>
           <h3 class="card-title">EXOS TIME2GO</h3>
           <p class="card-desc">
-            Intelligent commute departure decision engine &mdash; &ldquo;Leave at the right time.&rdquo; Monitors live Google Traffic bottlenecks against your target travel time, sounds a 4-second GO NOW alert, and maps 30-day travel calendars.
+            Cloud-assisted commute departure engine monitoring live Google Routes traffic bottlenecks against your target travel time, with GO NOW alerts, credit wallet, and 3-month prepaid Ad-Free packs.
           </p>
           <div class="card-links">
-            <a href="#time2go" class="btn btn-secondary" style="font-size:0.84rem; padding:8px;">Deep Dive &rarr;</a>
-            <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play Store</a>
-            <a href="time2go-guide.html" class="btn btn-secondary" style="font-size:0.84rem; padding:8px; text-align:center; font-weight:700; color:#047857; border-color:#10b981;">User Guide &amp; Wallet &rarr;</a>
-            <a href="time2go/privacy.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center; font-weight:600;">TIME2GO Privacy &amp; Terms</a>
+            <a href="docs/time2go/" class="btn btn-primary" style="font-size:0.84rem; padding:8px; background:#059669;">Product Docs &amp; Specs &rarr;</a>
+            <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
+            <a href="time2go-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
+            <a href="privacy/time2go/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">TIME2GO Privacy</a>
           </div>
         </div>
       </div>
@@ -3153,325 +3190,162 @@
     </div>
   </section>
 
-<!-- ========================================================================= -->
-  <!-- PRIVACY & DATA SOVEREIGNTY SECTION (AUDIT-READY LIKE EXOSGPS.COM/PRIVACY) -->
   <!-- ========================================================================= -->
-  <section class="section" id="privacy">
+  <!-- TECHNOLOGY PHILOSOPHY & CORPORATE TRUST CENTRE                            -->
+  <!-- ========================================================================= -->
+  <section class="section section-slate" id="philosophy">
     <div class="container">
       <div class="section-header">
-        <span class="section-eyebrow" style="background-color:#dcfce7; color:#15803d; border:1px solid #86efac;">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:6px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Offline-First Data Sovereignty &bull; Audit Compliance
-        </span>
-        <h2 class="section-title">Privacy Architecture: Zero Telemetry &bull; Zero Cloud &bull; 100% Local Control</h2>
+        <span class="section-eyebrow">EXOS SYSTEMS &bull; Engineering Principles</span>
+        <h2 class="section-title">Technology Philosophy &amp; Verifiable Corporate Trust</h2>
         <p class="section-desc">
-          Unlike commercial navigation apps that harvest your GPS breadcrumbs and device metrics for advertising profiles, the entire EXOS ecosystem is engineered from the bare metal up for strict offline data sovereignty. All satellite fixes, sensor telemetry, voice packets, and waypoint logs execute 100% locally on your physical hardware.
+          We architect each application around the exact connectivity, sensor, and privacy trade-offs its workload demands&mdash;never applying one product&rsquo;s offline claims blindly across our entire portfolio.
         </p>
       </div>
 
-      <!-- Core Guarantee Box -->
-      <div style="background-color:#f0fdf4; border:2px solid #86efac; border-radius:14px; padding:28px; margin-bottom:24px; box-shadow:0 4px 6px -1px rgba(16,185,129,0.06);">
-        <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
-          <div style="width:36px; height:36px; border-radius:8px; background:#dcfce7; display:flex; align-items:center; justify-content:center; color:#15803d; font-size:1.2rem;">
-            &#x1F6E1;&#xFE0F;
-          </div>
-          <h3 style="font-size:1.25rem; font-weight:800; color:#166534; margin:0;">
-            Strict Offline-First Data Sovereignty Guarantee (Platforms 1&ndash;6)
-          </h3>
+      <div class="philosophy-grid">
+        <div class="overview-card" style="border-top:4px solid var(--primary);">
+          <h3 class="card-title" style="margin-top:0;">Right-Sized Architecture (Offline &amp; Cloud Clearly Separated)</h3>
+          <p class="card-desc">Field navigation and radio tools (Transceiver, Wayfinder, Echo, GPS Station, Watchout) execute GNSS, compass, and encrypted P2P voice locally without cloud servers. Online radio streaming (EXOS FM Radio) and real-time road traffic estimation (EXOS TIME2GO) transparently document every external API and service they rely on.</p>
         </div>
-        <p style="font-size:0.96rem; color:#15803d; line-height:1.7; margin-bottom:16px;">
-          EXOS GLOBAL PRIVATE LIMITED (EXOS GPS) operates our offline navigation, GNSS telemetry, mesh radio, Wear OS, and FM tuner platforms (Platforms 1&ndash;6) under a strict zero-knowledge architecture. All satellite coordinates, sensor calculations, NMEA sentences, digital voice frames, and trail logs execute entirely within physical device memory with zero cloud ingestion endpoints, zero account logins, and zero advertising SDKs.
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; font-size:0.88rem; color:#166534; font-weight:600;">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            100% On-Device Local Execution
-          </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Zero Account Registration Required
-          </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Zero Ad SDKs (Platforms 1&ndash;6)
-          </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Zero Analytics Trackers (No Firebase)
-          </div>
+        <div class="overview-card" style="border-top:4px solid var(--accent-emerald);">
+          <h3 class="card-title" style="margin-top:0;">Open Protocols &amp; Hardware Interoperability</h3>
+          <p class="card-desc">Built around open industry standards: NMEA 0183, Bluetooth Classic SPP/BLE, 2.4 GHz Wi-Fi Direct, Wear OS Watch Face Format (WFF v1), AndroidX Media3 ExoPlayer, USB-C OTG serial, and PCIe 4.0 OCuLink hardware interconnects at <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer" style="color:var(--primary-dark);font-weight:600;">exosglobal.in &nearr;</a>.</p>
+        </div>
+        <div class="overview-card" style="border-top:4px solid var(--accent-amber);">
+          <h3 class="card-title" style="margin-top:0;">Verifiable Authenticity &amp; Honest Limitations</h3>
+          <p class="card-desc">Every Windows installer publishes its exact SHA-256 hash and digital-signing status (<a href="downloads.html" style="color:var(--primary-dark);font-weight:600;">Downloads &amp; Verification</a>). Upcoming hardware devices (EXOS LINK S1/L1, EXOS FM Receiver) are clearly marked <em>In Development</em> with zero speculative certifications.</p>
+        </div>
+        <div class="overview-card" style="border-top:4px solid #6366f1;">
+          <h3 class="card-title" style="margin-top:0;">Transparent Corporate &amp; Legacy Identity</h3>
+          <p class="card-desc">Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (CIN: <code>U58200KA2026PTC229298</code>, GSTIN: <code>29AAKCE0450D1ZW</code>, Bengaluru). <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering namespace on earlier Play Store packages so existing users receive uninterrupted updates.</p>
         </div>
       </div>
 
-      <!-- Dedicated Notice for EXOS TIME2GO -->
-      <div style="background-color:#f0f9ff; border:2px solid #bae6fd; border-radius:14px; padding:22px 26px; margin-bottom:44px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
-        <div style="max-width:740px;">
-          <div style="font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0369a1; margin-bottom:4px;">Dedicated Policy for Platform 07 &bull; com.exos.time2go</div>
-          <p style="font-size:0.93rem; color:#0c4a6e; line-height:1.65; margin:0;">
-            <strong>EXOS TIME2GO</strong> keeps your saved routes and 30-day history strictly on-device, while using transient cloud Live Traffic queries, optional Google Play prepaid packs, and a light free-tier AdMob banner (removed for 3 months with any pack). View its dedicated Google Play Data Safety policy, credit terms, and account deletion portal:
-          </p>
+      <div class="trust-strip-grid" id="trust-centre">
+        <div class="trust-mini-card">
+          <h3>Knowledge Centre</h3>
+          <p>Searchable 18-part technical docs, compatibility matrices, and troubleshooting for all 7 platforms.</p>
+          <a href="docs/">Open /docs/ &rarr;</a>
         </div>
-        <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a href="time2go/privacy.html" class="btn btn-primary" style="background-color:#059669; font-size:0.84rem; padding:9px 16px;">TIME2GO Privacy &rarr;</a>
-          <a href="time2go/delete-account.html" class="btn btn-secondary" style="font-size:0.84rem; padding:9px 16px;">Delete Account</a>
+        <div class="trust-mini-card">
+          <h3>SHA-256 Downloads</h3>
+          <p>Verify Windows GPS Station v0.17 checksums and authentic Google Play package IDs.</p>
+          <a href="downloads.html">Open Downloads &rarr;</a>
         </div>
-      </div>
-
-      <!-- 4 Pillars Grid -->
-      <div class="overview-grid privacy-pillars-grid" style="margin-bottom: 48px; grid-template-columns: repeat(2, minmax(0, 1fr));">
-        <div class="overview-card" style="border-top: 4px solid #10b981;">
-          <div style="color:#059669; font-size:1.5rem; margin-bottom:8px;">&#x1F4E1;</div>
-          <h3 class="card-title" style="font-size:1.15rem; margin-top:0;">Zero Cloud Transmissions</h3>
-          <p class="card-desc" style="font-size:0.9rem;">
-            All GNSS calculations, NMEA sentences, coordinate conversions, and backtrack logs execute 100% locally in device memory or local SQLite databases.
-          </p>
+        <div class="trust-mini-card">
+          <h3>Hardware Roadmap</h3>
+          <p>Upcoming EXOS LINK S1/L1 &amp; FM Receiver status plus shipping EXOS GLOBAL OCuLink hardware.</p>
+          <a href="hardware/">View /hardware/ &rarr;</a>
         </div>
-
-        <div class="overview-card" style="border-top: 4px solid #10b981;">
-          <div style="color:#059669; font-size:1.5rem; margin-bottom:8px;">&#x1F6AB;</div>
-          <h3 class="card-title" style="font-size:1.15rem; margin-top:0;">Zero Ads & Trackers</h3>
-          <p class="card-desc" style="font-size:0.9rem;">
-            No commercial advertising SDKs, no Google Analytics/Firebase, and zero data brokers. We never track, profile, or monetize your movements.
-          </p>
-        </div>
-
-        <div class="overview-card" style="border-top: 4px solid #10b981;">
-          <div style="color:#059669; font-size:1.5rem; margin-bottom:8px;">&#x2764;&#xFE0F;</div>
-          <h3 class="card-title" style="font-size:1.15rem; margin-top:0;">Ephemeral Sensor Fusion</h3>
-          <p class="card-desc" style="font-size:0.9rem;">
-            Smartwatch heart rate readings on Watchout and real-time voice packets on ECHO are processed ephemerally in RAM and never written to flash storage.
-          </p>
-        </div>
-
-        <div class="overview-card" style="border-top: 4px solid #10b981;">
-          <div style="color:#059669; font-size:1.5rem; margin-bottom:8px;">&#x1F510;</div>
-          <h3 class="card-title" style="font-size:1.15rem; margin-top:0;">Complete User Sovereignty</h3>
-          <p class="card-desc" style="font-size:0.9rem;">
-            All saved waypoints and trail logs remain strictly in your device storage. Reset your local database at any time with a single tap in settings.
-          </p>
-        </div>
-      </div>
-
-      <!-- Covered Applications Matrix -->
-      <div style="margin-bottom: 48px;">
-        <h3 style="font-size:1.4rem; font-weight:800; color:var(--text-heading); margin-bottom:12px; display:flex; align-items:center; gap:8px;">
-          <span>Covered Applications & Privacy Profiles</span>
-        </h3>
-        <p style="font-size:0.94rem; color:var(--text-muted); margin-bottom:16px;">
-          Official package identifiers, execution targets, and verifiable zero-cloud transmission audit metrics for each application:
-        </p>
-        <div class="spec-table-wrap">
-          <table class="spec-table">
-            <thead>
-              <tr>
-                <th style="width:24%;">Application / System</th>
-                <th style="width:26%;">Package Identifier / Target</th>
-                <th style="width:16%;">Target OS</th>
-                <th style="width:18%;">Data Storage</th>
-                <th style="width:16%;">Cloud Transmission</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>1. EXOS GPS Transceiver</strong></td>
-                <td><code>com.ritym.exosgps</code></td>
-                <td>Android 8.0+</td>
-                <td>Local RAM & SQLite</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Bytes (None)</span></td>
-              </tr>
-              <tr>
-                <td><strong>2. EXOS Wayfinder</strong></td>
-                <td><code>com.exos.wayfinder</code></td>
-                <td>Android 8.0+</td>
-                <td>Local SQLite Only</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Bytes (None)</span></td>
-              </tr>
-              <tr>
-                <td><strong>3. EXOS Echo</strong></td>
-                <td><code>com.exos.mesh</code></td>
-                <td>Android 8.0+</td>
-                <td>Ephemeral RAM Buffer</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">P2P Radio Only (0 Cloud)</span></td>
-              </tr>
-              <tr>
-                <td><strong>4. EXOS Watchout (Watch Face)</strong></td>
-                <td><code>exos.ritym.watchout.watchface</code></td>
-                <td>Wear OS (WFF v1)</td>
-                <td>RAM Complication Only</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Bytes (None)</span></td>
-              </tr>
-              <tr>
-                <td><strong>5. EXOS Watchout (Companion)</strong></td>
-                <td><code>exos.ritym.watchout</code></td>
-                <td>Android & Wear OS</td>
-                <td>Local RAM Only</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Bytes (None)</span></td>
-              </tr>
-              <tr>
-                <td><strong>6. EXOS GPS Windows Bridge</strong></td>
-                <td>Desktop Virtual COM Bridge</td>
-                <td>Windows 10/11 (x64)</td>
-                <td>Local COM Buffer</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Bytes (None)</span></td>
-              </tr>
-              <tr>
-                <td><strong>7. EXOS FM Radio Tuner</strong></td>
-                <td><code>com.exos.fmradio</code></td>
-                <td>Android 8.0+</td>
-                <td>Local Recordings &amp; Prefs</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Tracking (Direct Streams)</span></td>
-              </tr>
-              <tr>
-                <td><strong>8. EXOS TIME2GO</strong></td>
-                <td><code>com.exos.time2go</code></td>
-                <td>Android 8.0+</td>
-                <td>Local Room DB + Wallet Ledger</td>
-                <td><a href="time2go/privacy.html" style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#e0f2fe; color:#0369a1; text-decoration:underline;">Transient Traffic (See Policy)</a></td>
-              </tr>
-              <tr>
-                <td><strong>9. EXOS Hardware Instruments</strong></td>
-                <td>EXOS Hardware Receivers &amp; Stations</td>
-                <td>Embedded Firmware</td>
-                <td>Ephemeral Hardware Bus</td>
-                <td><span style="display:inline-block; padding:3px 8px; border-radius:4px; font-weight:700; font-size:0.8rem; background:#dcfce7; color:#15803d;">0 Bytes (None)</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- Granular Permissions & Technical Necessity Table -->
-      <div style="margin-bottom: 48px;">
-        <h3 style="font-size:1.4rem; font-weight:800; color:var(--text-heading); margin-bottom:12px; display:flex; align-items:center; gap:8px;">
-          <span>Granular Permissions Disclosure & Technical Purpose</span>
-        </h3>
-        <p style="font-size:0.94rem; color:var(--text-muted); margin-bottom:16px;">
-          Compliant with Google Play Developer Program Policies and Microsoft Store Application Verification standards:
-        </p>
-        <div class="spec-table-wrap">
-          <table class="spec-table">
-            <thead>
-              <tr>
-                <th style="width:24%;">Permission Name</th>
-                <th style="width:20%;">Applicable App(s)</th>
-                <th style="width:30%;">Technical Necessity</th>
-                <th style="width:26%;">Data Retention & Handling</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>
-                  <code>ACCESS_FINE_LOCATION</code><br>
-                  <code>ACCESS_COARSE_LOCATION</code>
-                </td>
-                <td>Transceiver,<br>Wayfinder,<br>Watchout</td>
-                <td>Required to read on-device GNSS satellite fixes (latitude, longitude, altitude, speed, and heading) for NMEA sentence generation, coordinate projection, and trail plotting.</td>
-                <td>Processed strictly in RAM in real time. Never logged to external servers; never shared with third parties. Waypoints stored only in on-device SQLite.</td>
-              </tr>
-              <tr>
-                <td><code>ACCESS_MOCK_LOCATION</code></td>
-                <td>Transceiver</td>
-                <td>Enables Receiver Mode to feed high-precision satellite coordinates received via Bluetooth directly into Android's system location provider.</td>
-                <td>Injected solely into the local Android OS location subsystem so external mapping apps (ATAK, Google Maps, OpenCPN) can read external fixes. Zero cloud transmission.</td>
-              </tr>
-              <tr>
-                <td>
-                  <code>INTERNET</code><br>
-                  <code>ACCESS_NETWORK_STATE</code>
-                </td>
-                <td>EXOS FM Radio Tuner</td>
-                <td>Connects directly from your device to public live radio streams, podcast RSS feeds, station artwork, Radio-Browser directory, and Google Play In-App Updates.</td>
-                <td>Streams load directly from public third-party broadcasters. EXOS operates zero tracking servers and never logs listening history.</td>
-              </tr>
-              <tr>
-                <td>
-                  <code>BLUETOOTH</code><br>
-                  <code>BLUETOOTH_CONNECT</code><br>
-                  <code>BLUETOOTH_SCAN</code><br>
-                  <code>BLUETOOTH_ADVERTISE</code>
-                </td>
-                <td>Transceiver,<br>Wayfinder,<br>ECHO,<br>EXOS FM Radio Tuner</td>
-                <td>Establishes local point-to-point RFCOMM/SPP and BLE bridges with paired external GNSS hardware receivers, EXOS FM receivers (on demand only, declaring <code>neverForLocation</code>), marine plotters, and PC COM ports.</td>
-                <td>All data packets remain on local short-range radio connections. No data is stored externally or routed across internet infrastructure.</td>
-              </tr>
-              <tr>
-                <td><code>RECORD_AUDIO</code></td>
-                <td>ECHO <em>(NOT requested by EXOS FM Radio)</em></td>
-                <td>Captures half-duplex digital voice only when the user actively presses and holds the Push-to-Talk (PTT) interface.</td>
-                <td>Audio frames are encoded locally into real-time packets and streamed peer-to-peer over Wi-Fi Direct/BLE mesh. Audio is never recorded to disk, never transcribed, and never sent to any server.</td>
-              </tr>
-              <tr>
-                <td><code>BODY_SENSORS</code></td>
-                <td>Watchout (Wear OS)</td>
-                <td>Accesses the smartwatch photoplethysmogram (PPG) sensor to display current beats-per-minute (BPM) on the 3 o'clock subdial of the watch face.</td>
-                <td>Processed ephemerally in watch memory. Sensor data is never saved to flash memory, never synced to Google Fit or Health Connect, and never transmitted remotely.</td>
-              </tr>
-              <tr>
-                <td><code>FOREGROUND_SERVICE</code></td>
-                <td>Transceiver,<br>Wayfinder,<br>ECHO</td>
-                <td>Maintains continuous satellite streaming, trail breadcrumb recording, or mesh radio listening when the app is minimized, accompanied by a persistent notification in the Android status bar.</td>
-                <td>Executed purely to prevent Android OS process death during active outdoor navigation sessions.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- Wear OS & Health Data Compliance Highlight -->
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:24px; margin-bottom:48px;">
-        <div style="background:#ffffff; border:1px solid var(--border-light); border-radius:12px; padding:24px; box-shadow:var(--shadow-sm);">
-          <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
-            <div style="font-size:1.3rem;">&#x231A;</div>
-            <h4 style="font-size:1.1rem; font-weight:700; color:var(--text-heading); margin:0;">Wear OS Watch Face Format (WFF v1)</h4>
-          </div>
-          <p style="font-size:0.9rem; color:var(--text-muted); line-height:1.65; margin:0;">
-            EXOS Watchout strictly adopts Google's declarative Watch Face Format. The ambient Always-On Display (AOD) maintains an On-Pixel Ratio (OPR) below 2.5%, completely eliminating display burn-in and background battery drain while providing zero vector for unauthorized background code execution.
-          </p>
-        </div>
-
-        <div style="background:#ffffff; border:1px solid var(--border-light); border-radius:12px; padding:24px; box-shadow:var(--shadow-sm);">
-          <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
-            <div style="font-size:1.3rem;">&#x1F5D1;&#xFE0F;</div>
-            <h4 style="font-size:1.1rem; font-weight:700; color:var(--text-heading); margin:0;">Instant Data Deletion & Zero Accounts</h4>
-          </div>
-          <p style="font-size:0.9rem; color:var(--text-muted); line-height:1.65; margin:0;">
-            Because all waypoint markers and trail records reside exclusively in your device's private SQLite storage, you can purge everything at any time by tapping <em>Clear Local Database</em> or by uninstalling the application. No user account records exist on remote servers to delete.
-          </p>
-        </div>
-      </div>
-
-      <!-- Action & Full Policy Document Banner -->
-      <div class="privacy-cta-banner" style="background-color:#0f172a; color:#ffffff; border-radius:14px; padding:32px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px; box-shadow:var(--shadow-md);">
-        <div>
-          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
-            <span style="background:rgba(16,185,129,0.2); color:#86efac; border:1px solid rgba(16,185,129,0.4); border-radius:4px; padding:2px 8px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em;">
-              Audit-Ready Documentation
-            </span>
-            <span style="color:#94a3b8; font-size:0.85rem;">Revision 2.7 &bull; December 2026</span>
-          </div>
-          <h4 style="font-size:1.3rem; font-weight:800; color:#ffffff; margin-bottom:8px;">
-            Read Full Standalone Privacy Policy & Legal Disclosures
-          </h4>
-          <p style="font-size:0.92rem; color:#cbd5e1; margin:0; max-width:680px; line-height:1.6;">
-            Formatted specifically for compliance audits with Google Play Developer Program Policies, the Wear OS Health Policy, and Microsoft Application Developer standards.
-          </p>
-        </div>
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <a href="privacy.html" class="btn btn-primary" style="background-color:#10b981; border-color:#10b981; font-weight:700;">
-            Offline Apps Policy &rarr;
-          </a>
-          <a href="time2go/privacy.html" class="btn btn-primary" style="background-color:#0284c7; border-color:#0284c7; font-weight:700;">
-            TIME2GO Privacy Policy &rarr;
-          </a>
-          <a href="cookie-policy.html" class="btn btn-white-action">
-            Website Cookie Policy &rarr;
-          </a>
+        <div class="trust-mini-card">
+          <h3>Grievance &amp; Security</h3>
+          <p>Direct Grievance Officer contact, RFC 9116 security disclosure, warranty, and support desk.</p>
+          <a href="grievance.html">Grievance</a> &bull; <a href="security.html">Security &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================= -->
-  <!-- FOOTER                                                                    -->
+  <!-- SOURCE-AUDITED PORTFOLIO PRIVACY ARCHITECTURE                             -->
+  <!-- ========================================================================= -->
+  <section class="section" id="privacy">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow" style="background-color:#dcfce7; color:#15803d; border:1px solid #86efac;">
+          Per-Product Privacy Governance &bull; Source-Code Audited
+        </span>
+        <h2 class="section-title">Transparent Privacy Architecture Across Every Platform</h2>
+        <p class="section-desc">
+          Each EXOS GPS product has its own dedicated privacy policy reflecting verified permissions, third-party SDKs, and local vs. cloud processing&mdash;avoiding misleading blanket claims across different application types.
+        </p>
+      </div>
+
+      <div class="spec-table-wrap" style="margin-bottom:36px;">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th style="width:22%;">Platform &amp; Package</th>
+              <th style="width:22%;">Connectivity Profile</th>
+              <th style="width:40%;">Verified Local vs. External Processing</th>
+              <th style="width:16%;">Dedicated Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. EXOS Transceiver</strong><br><code>com.ritym.exosgps</code></td>
+              <td><span class="status-pill live" style="margin:0;">On-Device GNSS + Local BT</span></td>
+              <td>GNSS &amp; NMEA stay strictly on-device / local Bluetooth SPP/BLE. Optional Google Play Billing &amp; Blockstore license restore. Zero Ads, Zero Firebase.</td>
+              <td><a href="privacy/transceiver/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>2. EXOS Wayfinder</strong><br><code>com.exos.wayfinder</code></td>
+              <td><span class="status-pill live" style="margin:0;">Offline-First Navigation</span></td>
+              <td>Waypoints &amp; trails stored locally in SQLite. Optional pre-trip Esri map tiles, Play Billing/Updates, and manual SOS SMS. Zero Ads, Zero Firebase.</td>
+              <td><a href="privacy/wayfinder/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>3. EXOS Echo</strong><br><code>com.exos.mesh</code></td>
+              <td><span class="status-pill live" style="margin:0;">2.4 GHz Wi-Fi Direct P2P</span></td>
+              <td>PTT voice &amp; AES-256-GCM chat travel strictly peer-to-peer over local radio (zero cloud voice servers). Optional Play Billing &amp; pre-trip tiles. Zero Ads.</td>
+              <td><a href="privacy/echo/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>4. EXOS GPS Station</strong><br><code>Windows 10/11 (x64)</code></td>
+              <td><span class="status-pill live" style="margin:0;">100% Local Desktop PC</span></td>
+              <td>Local Python + C# Sensor helper NMEA processing over Bluetooth/COM/BLE + optional local browser bridge. Zero EXOS telemetry, Zero Ads.</td>
+              <td><a href="privacy/gps-station/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>5. EXOS Watchout</strong><br><code>exos.ritym.watchout.*</code></td>
+              <td><span class="status-pill live" style="margin:0;">On-Watch WFF v1 + IMU</span></td>
+              <td>Declarative WFF v1 watch face &amp; 50 Hz compass run strictly in watch RAM. Zero Health Connect/Google Fit export, Zero Ads, Zero Firebase.</td>
+              <td><a href="privacy/watchout/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>6. EXOS FM Radio</strong><br><code>com.exos.fmradio</code></td>
+              <td><span class="status-pill hybrid" style="margin:0;">Hybrid: Stream + Offline FM</span></td>
+              <td>Online radio/podcasts stream directly from public broadcasters &amp; Radio Browser API (broadcasters see device IP). Optional USB-C/BLE FM tuner is 100% offline. Zero Ads, Zero Mic.</td>
+              <td><a href="privacy/exos-fm/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>7. EXOS TIME2GO</strong><br><code>com.exos.time2go</code></td>
+              <td><span class="status-pill cloud" style="margin:0;">Cloud Live Traffic</span></td>
+              <td>Saved commutes &amp; 30-day history stay local. Live checks send trip coordinates transiently via EXOS Gateway to Google Routes API; wallet ledger, Play Billing 8.3, and free-tier AdMob/UMP.</td>
+              <td><a href="privacy/time2go/" style="color:var(--primary-dark);font-weight:700;">Policy &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>exosgps.com Website</strong><br><code>https://exosgps.com/</code></td>
+              <td><span class="status-pill hybrid" style="margin:0;">Static Site + GA4</span></td>
+              <td>Google Analytics 4 (<code>G-HNKE55GVQD</code>, IP anonymization enabled) for aggregate traffic &amp; download metrics; zero user logins or website ad banners.</td>
+              <td><a href="cookie-policy.html" style="color:var(--primary-dark);font-weight:700;">Cookies &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="privacy-cta-banner" style="background-color:#0f172a; color:#ffffff; border-radius:14px; padding:30px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; box-shadow:var(--shadow-md);">
+        <div>
+          <h3 style="font-size:1.25rem; font-weight:800; color:#ffffff; margin-bottom:6px;">
+            Explore the Full EXOS GPS Privacy Centre &amp; Data Controls
+          </h3>
+          <p style="font-size:0.92rem; color:#cbd5e1; margin:0; max-width:640px; line-height:1.6;">
+            Inspect individual application policies, request EXOS TIME2GO account/wallet deletion, or contact our Bengaluru Grievance Officer.
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="privacy/" class="btn btn-primary" style="background-color:#059669; border-color:#059669;">Open Privacy Centre &rarr;</a>
+          <a href="time2go/delete-account.html" class="btn btn-white-action">TIME2GO Account Deletion</a>
+          <a href="grievance.html" class="btn btn-white-action">Grievance Officer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- UNIFIED ENTERPRISE FOOTER                                                 -->
   <!-- ========================================================================= -->
   <footer class="footer">
     <div class="container">
@@ -3479,9 +3353,9 @@
         <div>
           <picture><source srcset="assets/webp/exos_logo_dark.webp" type="image/webp"><img src="assets/exos_logo_dark.png" alt="EXOS GPS — EXOS GLOBAL PRIVATE LIMITED" class="footer-logo" width="851" height="202" decoding="async" loading="lazy"></picture>
           <p class="footer-company-desc">
-            <strong>EXOS GPS</strong> is the navigation, GNSS telemetry, off-grid radio mesh, broadcast audio, and commute-timing division of <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, Karnataka, India).
+            <strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, India). <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.
           </p>
-          <div style="font-size: 0.80rem; color: #94a3b8; font-family: var(--font-mono); margin-bottom: 10px; line-height: 1.6;">
+          <div style="font-size: 0.78rem; color: #94a3b8; font-family: var(--font-mono); margin-bottom: 10px; line-height: 1.6;">
             CIN: U58200KA2026PTC229298<br>
             GSTIN: 29AAKCE0450D1ZW
           </div>
@@ -3491,31 +3365,30 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">Platforms &amp; Hardware</h4>
+          <h4 class="footer-col-title">Product Hubs</h4>
           <ul class="footer-links">
-            <li><a href="#transceiver">1. EXOS Transceiver</a></li>
-            <li><a href="#wayfinder">2. EXOS Wayfinder</a></li>
-            <li><a href="#echo">3. EXOS Echo</a></li>
-            <li><a href="#station">4. EXOS GPS Station</a></li>
-            <li><a href="#watchout">5. EXOS Watchout</a></li>
-            <li><a href="#fmradio" style="color:#fdba74; font-weight:600;">6. EXOS FM Radio Tuner</a></li>
-            <li><a href="#time2go" style="color:#6ee7b7; font-weight:600;">7. EXOS TIME2GO</a></li>
-            <li><a href="#exos-link">EXOS LINK S1 &amp; L1</a></li>
-            <li><a href="https://exosglobal.in/products/oculink-pcie-riser.html" target="_blank" rel="noopener noreferrer">OCuLink PCIe 4.0 Riser &nearr;</a></li>
+            <li><a href="docs/" style="color:#38bdf8; font-weight:600;">Knowledge Centre (/docs/)</a></li>
+            <li><a href="docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="docs/exos-fm/" style="color:#fdba74; font-weight:600;">6. EXOS FM Radio</a></li>
+            <li><a href="docs/time2go/" style="color:#6ee7b7; font-weight:600;">7. EXOS TIME2GO</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-col-title">Docs &amp; Field Manuals</h4>
+          <h4 class="footer-col-title">Privacy Centre</h4>
           <ul class="footer-links">
-            <li><a href="docs.html" style="color:#38bdf8; font-weight:600;">All Documentation &amp; Releases</a></li>
-            <li><a href="time2go-guide.html" style="color:#6ee7b7; font-weight:600;">EXOS TIME2GO Guide</a></li>
-            <li><a href="fmradio-guide.html" style="color:#fdba74; font-weight:600;">EXOS FM Radio Guide</a></li>
-            <li><a href="station-guide.html">EXOS GPS Station (Windows)</a></li>
-            <li><a href="transceiver-guide.html">EXOS Transceiver Manual</a></li>
-            <li><a href="wayfinder-guide.html">EXOS Wayfinder Manual</a></li>
-            <li><a href="echo-guide.html">EXOS Echo Walkie Manual</a></li>
-            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="privacy/" style="color:#6ee7b7; font-weight:600;">Privacy Centre (/privacy/)</a></li>
+            <li><a href="privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="privacy/echo/">Echo Privacy</a></li>
+            <li><a href="privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="privacy/time2go/">EXOS TIME2GO Privacy</a></li>
           </ul>
         </div>
 
@@ -3523,27 +3396,27 @@
           <h4 class="footer-col-title">Company &amp; Trust</h4>
           <ul class="footer-links">
             <li><a href="about.html" style="color:#ffffff; font-weight:600;">About EXOS GPS &amp; Company</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="support.html">Helpdesk &amp; Grievance Officer</a></li>
-            <li><a href="security.html">Security &amp; SHA-256 Verification</a></li>
-            <li><a href="https://exosglobal.in/about.html" target="_blank" rel="noopener noreferrer">EXOS Global Profile &nearr;</a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=com.ritym.exosgps" target="_blank" rel="noopener noreferrer">Google Play Store Apps &nearr;</a></li>
-            <li><a href="downloads/EXOS-GPS-Station-Setup-v0.17.exe">Windows Station v0.17 (.exe)</a></li>
+            <li><a href="downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="hardware/">Hardware Roadmap</a></li>
+            <li><a href="security.html">Security Disclosure</a></li>
+            <li><a href="grievance.html">Grievance Redressal</a></li>
+            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="https://exosglobal.in/products/oculink-pcie-riser.html" target="_blank" rel="noopener noreferrer">EXOS-X16OCLM2 Riser &nearr;</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-col-title">Policies &amp; Support</h4>
+          <h4 class="footer-col-title">Legal &amp; Support</h4>
           <ul class="footer-links">
-            <li><a href="privacy.html">Privacy Policy (Offline Apps)</a></li>
-            <li><a href="time2go/privacy.html" style="color:#6ee7b7; font-weight:600;">TIME2GO Privacy Policy</a></li>
+            <li><a href="support.html">Customer Support &amp; Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
+            <li><a href="warranty.html">Warranty Policy</a></li>
+            <li><a href="cookie-policy.html">Cookie &amp; Analytics Policy</a></li>
             <li><a href="time2go/terms.html">TIME2GO Terms &amp; Credits</a></li>
             <li><a href="time2go/delete-account.html">TIME2GO Account Deletion</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
-            <li><a href="cookie-policy.html">Cookie &amp; Analytics Policy</a></li>
             <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
-            <li><a href="mailto:support@exosglobal.in">support@exosglobal.in</a></li>
             <li><a href="tel:+917996753319">+91 79967 53319</a></li>
           </ul>
         </div>
@@ -3551,10 +3424,10 @@
 
       <div class="footer-bottom">
         <div>
-          &copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS. Registered Office: EPIP Zone, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.
+          &copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.
         </div>
         <div>
-          Offline-First App Architecture &bull; NMEA 0183 Compliant &bull; <a href="security.html" style="color:#38bdf8;">Security &amp; Checksums</a>
+          <a href="privacy/" style="color:#38bdf8;">Privacy Centre</a> &bull; <a href="downloads.html" style="color:#38bdf8;">SHA-256 Downloads</a> &bull; <a href="grievance.html" style="color:#38bdf8;">Grievance Officer</a>
         </div>
       </div>
     </div>

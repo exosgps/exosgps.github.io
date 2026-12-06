@@ -10,176 +10,192 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <title>Security Architecture, Download Verification &amp; Responsible Disclosure | EXOS GPS</title>
-  <meta name="description" content="Official security posture, SHA-256 checksum verification for EXOS GPS Station Windows installer, on-device cryptographic details, and responsible vulnerability disclosure policy for EXOS GLOBAL PRIVATE LIMITED.">
+  <title>Security & Responsible Disclosure | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED</title>
+  <meta name="description" content="Security architecture, RFC 9116 security.txt disclosure policy, SHA-256 download verification, and vulnerability reporting for EXOS GPS (exosgps.com).">
   <meta name="robots" content="index, follow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <link rel="canonical" href="https://exosgps.com/security.html">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://exosgps.com/security.html">
-  <meta property="og:title" content="Security &amp; Responsible Disclosure | EXOS GPS">
-  <meta property="og:description" content="Verify EXOS GPS Station installer SHA-256 checksums, review our offline-first security architecture, and report vulnerabilities responsibly.">
-
+  <meta property="og:title" content="Security & Responsible Disclosure | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:description" content="Security architecture, RFC 9116 security.txt disclosure policy, SHA-256 download verification, and vulnerability reporting for EXOS GPS (exosgps.com).">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Security & Responsible Disclosure | EXOS GPS — EXOS GLOBAL PRIVATE LIMITED">
+  <meta name="twitter:description" content="Security architecture, RFC 9116 security.txt disclosure policy, SHA-256 download verification, and vulnerability reporting for EXOS GPS (exosgps.com).">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/trust-pages.css">
-
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "url": "https://exosgps.com/security.html",
-        "name": "Security Architecture & Responsible Disclosure | EXOS GPS",
-        "dateModified": "2026-12-06",
-        "isPartOf": { "@id": "https://exosgps.com/#website" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/security.html#webpage",
+      "url": "https://exosgps.com/security.html",
+      "name": "Security & Responsible Disclosure | EXOS GPS \u2014 EXOS GLOBAL PRIVATE LIMITED",
+      "description": "Security architecture, RFC 9116 security.txt disclosure policy, SHA-256 download verification, and vulnerability reporting for EXOS GPS (exosgps.com).",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://exosgps.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Security & Disclosure", "item": "https://exosgps.com/security.html" }
-        ]
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Security & Disclosure",
+          "item": "https://exosgps.com/security.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
-</head>
-<body>
+</head><body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-
   <div class="top-bar">
     <div class="top-bar-inner">
-      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
-      <span><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
     </div>
   </div>
-
   <header class="header">
     <div class="header-container">
-      <a href="/"><img src="assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" decoding="async"></a>
+      <a href="index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="assets/webp/exos_logo_dark.webp" type="image/webp"><img src="assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="/">Home</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="docs/">Docs</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="hardware/">Hardware</a></li>
+          <li><a href="privacy/">Privacy Centre</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="docs.html">Docs &amp; Manuals</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="support.html">Support</a></li>
+          <li><a href="support.html" class="active">Support</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
-
   <section class="page-hero">
     <div class="page-hero-inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <span aria-current="page">Security &amp; Disclosure</span></nav>
-      <span class="eyebrow">Trust &amp; Software Integrity</span>
-      <h1>Security Architecture &amp; Responsible Disclosure</h1>
-      <p>Verifiable download integrity, transport encryption, on-device software security, and vulnerability reporting for EXOS GPS and EXOS GLOBAL PRIVATE LIMITED.</p>
-      <div class="meta-strip">
-        <span>Last Updated: December 6, 2026</span>
-        <span>RFC 9116: /.well-known/security.txt</span>
-      </div>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; <span aria-current="page">Security &amp; Responsible Disclosure</span></nav>
+      <span class="eyebrow">Cybersecurity &amp; Responsible Disclosure</span>
+      <h1>Security &amp; Responsible Disclosure</h1>
+      <p>How <strong>EXOS GLOBAL PRIVATE LIMITED</strong> secures <code>exosgps.com</code>, verifies downloadable installers, and handles coordinated vulnerability reports.</p>
     </div>
   </section>
 
   <main id="main-content" class="content-wrap">
-    <h2>1. Official Windows Installer Integrity (SHA-256 Checksum)</h2>
-    <p>Before installing <strong>EXOS GPS Station for Windows</strong>, verify that the downloaded binary matches our official published SHA-256 hash:</p>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>File Name</th>
-            <th>Size</th>
-            <th>SHA-256 Checksum</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><a href="downloads/EXOS-GPS-Station-Setup-v0.17.exe"><code>EXOS-GPS-Station-Setup-v0.17.exe</code></a></td>
-            <td>18,030,539 bytes (17.2 MB)</td>
-            <td><code>A0CD1FA3DC804909BBBC03547445FCD97E91F0BF5809333FF7434702855B9450</code></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p><strong>How to verify on Windows PowerShell:</strong><br>
-    <code>Get-FileHash .\EXOS-GPS-Station-Setup-v0.17.exe -Algorithm SHA256</code></p>
-
-    <h2>2. Platform &amp; Application Security Controls</h2>
+    <h2>1. Website &amp; Application Security Posture</h2>
     <ul>
-      <li><strong>Website Transport Security:</strong> <code>exosgps.com</code> enforces permanent HTTPS (TLS 1.3 via Let's Encrypt covering both apex <code>exosgps.com</code> and <code>www.exosgps.com</code>) and serves static assets with zero server-side credential databases or client-side API secrets.</li>
-      <li><strong>Offline-First Minimization (Platforms 1&ndash;6):</strong> Offline GNSS, mapping, desktop serial bridge, Wear OS, and FM apps eliminate remote cloud attack surfaces by keeping location fixes, waypoints, and recordings strictly local.</li>
-      <li><strong>Mesh Voice &amp; Messaging Encryption (EXOS Echo):</strong> Supports user-configured group passphrases derived via PBKDF2 to generate 256-bit AES encryption keys for peer-to-peer Wi-Fi Direct traffic.</li>
-      <li><strong>Encrypted Cloud Transport (EXOS TIME2GO):</strong> All Live Traffic Gateway requests and Google Play purchase verification calls execute over HTTPS/TLS with transient in-memory coordinate routing (no GPS trip logging).</li>
-      <li><strong>Official Distribution Channels:</strong> Android and Wear OS apps are distributed and cryptographically signed exclusively via the official Google Play Store.</li>
+      <li><strong>Static HTTPS Architecture:</strong> <code>exosgps.com</code> is served statically over HTTPS/TLS 1.3 via GitHub Pages with zero exposed server-side admin consoles, zero PHP/CMS databases, and zero embedded secrets in client-side JavaScript.</li>
+      <li><strong>Content Security Policy &amp; Referrer Controls:</strong> Pages declare restrictive <code>Content-Security-Policy</code> and <code>strict-origin-when-cross-origin</code> referrer headers, and enforce <code>rel="noopener noreferrer"</code> on external links.</li>
+      <li><strong>No Payment Credential Storage:</strong> All mobile payments execute exclusively through Google Play Billing; EXOS never receives or stores credit card, debit card, UPI, or bank credentials.</li>
+      <li><strong>Download Verification:</strong> Windows installer <code>EXOS-GPS-Station-Setup-v0.17.exe</code> publishes its verifiable SHA-256 checksum (<code>A0CD1FA3DC804909BBBC03547445FCD97E91F0BF5809333FF7434702855B9450</code>) on our <a href="downloads.html">Downloads &amp; Verification</a> page.</li>
     </ul>
 
-    <h2>3. Responsible Vulnerability Disclosure</h2>
-    <p>We welcome responsible reports from security researchers and users regarding vulnerabilities in <code>exosgps.com</code>, <code>exosglobal.in</code>, EXOS Android/Wear OS apps, EXOS GPS Station for Windows, or EXOS TIME2GO backend endpoints.</p>
-    <div class="callout-blue">
-      <strong>Security Reporting Contact:</strong><br>
-      Email: <a href="mailto:support@exosgps.com?subject=%5BSECURITY%5D%20Vulnerability%20Report">support@exosgps.com</a> (CC: <a href="mailto:support@exosglobal.in">support@exosglobal.in</a>) with subject prefix <code>[SECURITY]</code>.<br>
-      Machine-Readable File: <a href=".well-known/security.txt">https://exosgps.com/.well-known/security.txt</a>
-    </div>
+    <h2>2. Reporting a Security Vulnerability</h2>
+    <p>We welcome responsible reports from security researchers and users regarding <code>exosgps.com</code>, <code>exosglobal.in</code>, our Android/Wear OS/Windows applications, or the EXOS TIME2GO Gateway.</p>
     <ul>
-      <li><strong>Acknowledgement Target:</strong> Within <strong>3 business days</strong> of receipt.</li>
-      <li><strong>Guidelines:</strong> Provide clear reproduction steps and affected component/version, avoid accessing or modifying other users' data, avoid denial-of-service or automated brute-force testing, and allow reasonable remediation time before public disclosure.</li>
+      <li><strong>Security Contact:</strong> <a href="mailto:support@exosgps.com?subject=%5BSECURITY%5D%20Vulnerability%20Report">support@exosgps.com</a> (also published via RFC 9116 at <a href=".well-known/security.txt">/.well-known/security.txt</a>).</li>
+      <li><strong>Target Acknowledgement:</strong> Within <strong>2 business days</strong> (IST).</li>
+      <li><strong>Safe Harbor Expectations:</strong> Please avoid accessing or modifying other users' data, performing denial-of-service testing, or testing against third-party infrastructure (such as Google or GitHub) beyond EXOS-controlled endpoints.</li>
     </ul>
+
+    <div class="btn-row">
+      <a href="downloads.html" class="btn btn-primary">Verify Windows Installer SHA-256 &rarr;</a>
+      <a href=".well-known/security.txt" class="btn btn-secondary">View /.well-known/security.txt</a>
+      <a href="privacy/" class="btn btn-secondary">Privacy Centre</a>
+    </div>
   </main>
-
   <footer class="site-footer">
     <div class="site-footer-inner">
       <div class="footer-grid">
         <div>
-          <img src="assets/exos_logo_dark.png" alt="EXOS GPS" style="height:36px;width:auto;margin-bottom:12px;" width="851" height="202" loading="lazy" decoding="async">
-          <p style="margin:0;">EXOS GPS is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (Bengaluru, India).<br><span class="mono" style="font-size:0.74rem;color:#64748b;">CIN: U58200KA2026PTC229298 &bull; GSTIN: 29AAKCE0450D1ZW</span></p>
+          <picture><source srcset="assets/webp/exos_logo_dark.webp" type="image/webp"><img src="assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
         </div>
         <div>
-          <h4>Company &amp; Docs</h4>
+          <h4>Product Docs</h4>
           <ul>
-            <li><a href="/">EXOS GPS Home</a></li>
+            <li><a href="docs/">Knowledge Centre</a></li>
+            <li><a href="docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="privacy/">Privacy Centre Overview</a></li>
+            <li><a href="privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="privacy/echo/">Echo Privacy</a></li>
+            <li><a href="privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
             <li><a href="about.html">About EXOS GPS</a></li>
-            <li><a href="docs.html">Documentation &amp; Manuals</a></li>
+            <li><a href="downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="hardware/">Hardware Roadmap</a></li>
             <li><a href="faq.html">FAQ</a></li>
-            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Corporate &nearr;</a></li>
+            <li><a href="security.html">Security Disclosure</a></li>
+            <li><a href="grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
           </ul>
         </div>
         <div>
-          <h4>Trust &amp; Policies</h4>
+          <h4>Legal &amp; Support</h4>
           <ul>
-            <li><a href="privacy.html">Privacy Policy (Offline Apps)</a></li>
-            <li><a href="time2go/privacy.html">TIME2GO Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
-            <li><a href="cookie-policy.html">Cookie &amp; Analytics Policy</a></li>
-            <li><a href="security.html">Security &amp; Disclosure</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Contact &amp; Support</h4>
-          <ul>
+            <li><a href="support.html">Customer Support</a></li>
             <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="support.html">Helpdesk &amp; Grievance Officer</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="warranty.html">Warranty Policy</a></li>
+            <li><a href="cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="time2go/delete-account.html">TIME2GO Account Deletion</a></li>
             <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
-            <li><a href="mailto:support@exosglobal.in">support@exosglobal.in</a></li>
-            <li><a href="tel:+917996753319">+91 79967 53319</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS. All rights reserved.</span>
-        <span class="mono">exosgps.com &bull; exosglobal.in</span>
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="privacy/">Privacy Centre</a> &bull; <a href="security.html">Security</a> &bull; <a href="grievance.html">Grievance Officer</a></span>
       </div>
     </div>
   </footer>
+  <script src="js/site-common.js"></script>
 </body>
 </html>

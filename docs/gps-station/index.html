@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS GPS Station — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS GPS Station (Windows 10 / 11 (x64) — EXOS-GPS-Station-Setup-v0.17.exe): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/gps-station/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/gps-station/">
+  <meta property="og:title" content="EXOS GPS Station — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS GPS Station (Windows 10 / 11 (x64) — EXOS-GPS-Station-Setup-v0.17.exe): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS GPS Station — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS GPS Station (Windows 10 / 11 (x64) — EXOS-GPS-Station-Setup-v0.17.exe): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/gps-station/#webpage",
+      "url": "https://exosgps.com/docs/gps-station/",
+      "name": "EXOS GPS Station \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS GPS Station (Windows 10 / 11 (x64) \u2014 EXOS-GPS-Station-Setup-v0.17.exe): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://exosgps.com/docs/gps-station/#software",
+      "name": "EXOS GPS Station",
+      "operatingSystem": "Windows 10 & Windows 11 (64-bit x64)",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "v0.17",
+      "identifier": "Windows 10 / 11 (x64) \u2014 EXOS-GPS-Station-Setup-v0.17.exe",
+      "url": "https://exosgps.com/docs/gps-station/",
+      "downloadUrl": "https://exosgps.com/downloads/EXOS-GPS-Station-Setup-v0.17.exe",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Windows 10/11 GNSS Telemetry Command Center & Location Sensor Bridge"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does Windows SmartScreen show an unknown publisher warning on v0.17?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Installer v0.17 is not yet signed with a commercial Authenticode code-signing certificate (and retains legacy RITYM Technologies file metadata). Always verify the exact SHA-256 hash on our Downloads page before running."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does EXOS GPS Station require an internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Bluetooth/USB NMEA ingestion, telemetry displays, and local logging run completely offline. Internet is only needed if you load third-party web maps in a browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which external GPS receivers are compatible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any standard Bluetooth SPP/BLE or USB serial GPS receiver outputting standard NMEA 0183 sentences (GGA/RMC/GSV/GSA), as well as Android devices running EXOS GPS Transceiver."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS GPS Station",
+          "item": "https://exosgps.com/docs/gps-station/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS GPS Station</span></nav>
+      <span class="eyebrow">Platform 04 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS GPS Station</h1>
+      <p>Windows 10/11 GNSS Telemetry Command Center & Location Sensor Bridge &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: Windows 10 / 11 (x64) — EXOS-GPS-Station-Setup-v0.17.exe</span>
+        <span>Version: v0.17</span>
+        <span>OS: Windows 10 & Windows 11 (64-bit x64)</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available for Windows (Free)</span>
+      <span class="badge badge-offline">100% Local PC • Python + C# Sensor Helper</span>
+      <span class="badge badge-legacy">v0.17</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="../../downloads.html" class="btn btn-primary">Download & Verify SHA-256 →</a>
+      <a href="../../station-guide.html" class="btn btn-secondary">Open Windows Setup Manual →</a>
+      <a href="../../privacy/gps-station/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS GPS Station is a desktop GNSS telemetry console and Windows Location bridge for Windows 10 and Windows 11 (x64). It pairs with Android phones running EXOS Transceiver—or standard Bluetooth/USB NMEA 0183 receivers—to display live satellite constellations, horizon/compass telemetry, raw NMEA logs, and bridge coordinates into Windows Location and browser maps.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Most Windows laptops and rugged field tablets lack built-in GPS hardware, and configuring legacy Bluetooth virtual COM ports manually to feed Windows Maps, GIS apps, or browser navigation tools is error-prone.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>Field engineers, maritime/GIS operators running Windows laptops, vehicle PC builders, developers testing NMEA 0183 streams, and travelers sharing phone GPS to a Windows PC.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Multi-Transport GNSS Receiver Engine:</strong> Connects over Bluetooth Classic Serial COM (<code>pyserial</code>), Bluetooth Low Energy (<code>bleak</code>), and local network discovery (<code>zeroconf</code>).</li>
+      <li><strong>C# Windows Location Sensor Helper (<code>ExosWindowsSensor.cs</code>):</strong> Integrates parsed GNSS fixes locally into the Windows desktop environment alongside raw NMEA 0183 diagnostics.</li>
+      <li><strong>Optional Chrome / Edge Browser Bridge Extension:</strong> Bundled Manifest V3 browser bridge extension lets you feed your local Bluetooth GNSS stream directly into web maps (such as Google Maps) on your PC.</li>
+      <li><strong>Dual-Mode Standard User or Admin Installer:</strong> Inno Setup x64 installer supports per-user installation without requiring administrator elevation.</li>
+      <li><strong>Published SHA-256 Verification:</strong> Every release binary publishes an independently verifiable SHA-256 hash on <a href='../../downloads.html'>Downloads &amp; Verification</a>.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Installer File</th><td><code>EXOS-GPS-Station-Setup-v0.17.exe</code> (18,030,539 bytes / 17.2 MB)</td></tr>
+          <tr><th style='width:30%;'>SHA-256 Checksum</th><td><code>A0CD1FA3DC804909BBBC03547445FCD97E91F0BF5809333FF7434702855B9450</code></td></tr>
+          <tr><th style='width:30%;'>Supported Operating Systems</th><td>Windows 10 (64-bit) and Windows 11 (64-bit)</td></tr>
+          <tr><th style='width:30%;'>Implementation Architecture</th><td>Python desktop core (PyInstaller), C# Windows Sensor helper (<code>ExosWindowsSensor.cs</code>), <code>pyserial</code>, <code>bleak</code>, <code>zeroconf</code>, optional Chrome/Edge MV3 bridge</td></tr>
+          <tr><th style='width:30%;'>Supported Protocols</th><td>NMEA 0183 over Bluetooth SPP / Virtual COM Port / BLE / USB Serial</td></tr>
+          <tr><th style='width:30%;'>Code Signing &amp; Publisher Note</th><td>v0.17 is currently unsigned (Authenticode EV/OV certificate pending) and carries legacy <code>RITYM Technologies</code> installer metadata—see <a href='../../downloads.html'>Download Verification</a>.</td></tr>
+          <tr><th style='width:30%;'>Privacy Profile</th><td>100% local PC execution; zero cloud telemetry, zero user accounts, zero advertising</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Requires 64-bit Windows 10 or Windows 11 with built-in or USB Bluetooth adapter (or USB NMEA serial GPS receiver). Pairs directly with Android devices running EXOS GPS Transceiver in Transmitter Mode.</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p>EXOS GPS Station runs as a packaged Python GUI/telemetry application (PyInstaller) that ingests NMEA 0183 streams via <code>pyserial</code> (Bluetooth/USB COM) or <code>bleak</code> (BLE), renders live satellite/compass telemetry locally, and interfaces with Windows location services via its compiled C# helper (<code>ExosWindowsSensor.cs</code>) and an optional local Chrome/Edge bridge extension.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/station_windows_live.webp" alt="EXOS GPS Station — EXOS GPS Station v0.17 — Live Windows Telemetry & Satellite Console" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>EXOS GPS Station v0.17 — Live Windows Telemetry & Satellite Console</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> EXOS GPS Station executes 100% locally on your Windows PC and transmits zero telemetry to EXOS servers. The optional browser extension runs strictly locally between EXOS GPS Station and your active browser tab.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/gps-station/" class="btn btn-primary btn-sm">Read Full EXOS GPS Station Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Download <code>EXOS-GPS-Station-Setup-v0.17.exe</code> from the <a href='../../downloads.html'>Official Downloads &amp; SHA-256 Verification</a> page.</li>
+      <li>Verify the file hash in PowerShell using <code>Get-FileHash .\EXOS-GPS-Station-Setup-v0.17.exe -Algorithm SHA256</code> and confirm it matches the published checksum exactly.</li>
+      <li>Run the installer (SmartScreen may warn on unsigned v0.17 builds—verify SHA-256 first before clicking <em>More info &rarr; Run anyway</em>).</li>
+      <li>Pair your Android phone (running EXOS Transceiver Transmitter Mode) or external Bluetooth GPS in Windows Bluetooth Settings, launch EXOS GPS Station, and select your COM/BLE stream.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Why does Windows SmartScreen show an unknown publisher warning on v0.17?</summary>
+        <div class="faq-body"><p>Installer v0.17 is not yet signed with a commercial Authenticode code-signing certificate (and retains legacy RITYM Technologies file metadata). Always verify the exact SHA-256 hash on our Downloads page before running.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does EXOS GPS Station require an internet connection?</summary>
+        <div class="faq-body"><p>No. Bluetooth/USB NMEA ingestion, telemetry displays, and local logging run completely offline. Internet is only needed if you load third-party web maps in a browser.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Which external GPS receivers are compatible?</summary>
+        <div class="faq-body"><p>Any standard Bluetooth SPP/BLE or USB serial GPS receiver outputting standard NMEA 0183 sentences (GGA/RMC/GSV/GSA), as well as Android devices running EXOS GPS Transceiver.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>COM port not listed after Bluetooth pairing</th><td>Open Windows <em>More Bluetooth settings &rarr; COM Ports</em> and verify an Outgoing SPP COM port is assigned to your paired device, then click Refresh Ports.</td></tr>
+          <tr><th style='width:34%;'>Serial port shows 'Access Denied'</th><td>Close any other GIS or serial terminal program holding the same COM port exclusively.</td></tr>
+          <tr><th style='width:34%;'>Browser map does not update position</th><td>Confirm location access is permitted for that map tab in Chrome/Edge and verify live coordinates are actively updating inside EXOS GPS Station first.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>v0.17 (Current Release):</strong> x64 Inno Setup installer supporting lowest-privilege installation, Bluetooth SPP/BLE/COM auto-discovery, C# Windows Location Sensor helper, and live NMEA command center.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>

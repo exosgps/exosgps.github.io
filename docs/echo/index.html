@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS Echo — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS Echo (com.exos.mesh): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/echo/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/echo/">
+  <meta property="og:title" content="EXOS Echo — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS Echo (com.exos.mesh): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS Echo — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS Echo (com.exos.mesh): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/echo/#webpage",
+      "url": "https://exosgps.com/docs/echo/",
+      "name": "EXOS Echo \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS Echo (com.exos.mesh): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://exosgps.com/docs/echo/#software",
+      "name": "EXOS Echo",
+      "operatingSystem": "Android 8.0+ (Phones & Tablets)",
+      "applicationCategory": "CommunicationApplication",
+      "softwareVersion": "v1.2.1\u20131.2.3",
+      "identifier": "com.exos.mesh",
+      "url": "https://exosgps.com/docs/echo/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.mesh",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Off-Grid 2.4 GHz Wi-Fi Direct Walkie-Talkie & Encrypted Mesh Radio"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does EXOS Echo need a SIM card, mobile data, or Wi-Fi router?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. EXOS Echo creates direct peer-to-peer 2.4 GHz Wi-Fi Direct links between Android devices with zero cellular reception or internet access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the 1-Pro Sponsor rule mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Channel 1 PTT and Emergency SOS are free forever for everyone. If a team wants multi-channel operations (CH 02\u2013CH 10), only ONE team member needs a Pro Pass\u2014they automatically sponsor up to 4 guest teammates in their group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does EXOS Echo replace a satellite SOS beacon (PLB)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Wi-Fi Direct is a local short-range radio mesh. Always carry certified satellite emergency equipment for life-critical remote expeditions."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS Echo",
+          "item": "https://exosgps.com/docs/echo/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS Echo</span></nav>
+      <span class="eyebrow">Platform 03 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS Echo</h1>
+      <p>Off-Grid 2.4 GHz Wi-Fi Direct Walkie-Talkie & Encrypted Mesh Radio &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: com.exos.mesh</span>
+        <span>Version: v1.2.1–1.2.3</span>
+        <span>OS: Android 8.0+ (Phones & Tablets)</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available on Google Play</span>
+      <span class="badge badge-offline">Off-Grid Wi-Fi Direct P2P • AES-256-GCM</span>
+      <span class="badge badge-legacy">v1.2.1–1.2.3</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="https://play.google.com/store/apps/details?id=com.exos.mesh" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Google Play ↗</a>
+      <a href="../../echo-guide.html" class="btn btn-secondary">Open Illustrated Walkie Manual →</a>
+      <a href="../../privacy/echo/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS Echo turns Android smartphones and tablets into an off-grid, peer-to-peer digital walkie-talkie and multi-hop wilderness mesh transceiver using dedicated 2.4 GHz Wi-Fi Direct (802.11)—requiring zero cellular towers, internet routers, SIM cards, or cloud voice servers.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Conventional messaging and PTT apps fail completely when cellular networks drop in mountains, off-road trails, disaster zones, or large job sites—while consumer walkie-talkies lack encrypted channels, GPS SOS telemetry, text messaging, and multi-hop relaying.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>Backcountry hiking teams, off-road vehicle convoys, search-and-rescue crews, remote industrial/construction teams, event staff, and emergency preparedness groups.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Low-Latency Push-to-Talk (PTT) Voice:</strong> Half-duplex 16 kHz HD IMA-ADPCM speech compression (4:1 ratio) with sub-100 ms floor latency and clean 0 ms End-of-Transmission (EOT) squelch.</li>
+      <li><strong>10 Cryptographically Isolated Channels &amp; Dual-Watch:</strong> Separate teams across CH 01–CH 10 using AES-256-GCM peer-to-peer encryption while monitoring a secondary standby guard channel.</li>
+      <li><strong>Autonomous Multi-Hop Mesh Relay &amp; Outbox Buffer:</strong> Intermediate teammates transparently relay packets over ridges and obstacles; text messages and waypoints buffer in the Outbox and auto-deliver when RF contact resumes.</li>
+      <li><strong>Free-Forever Channel 1 &amp; SOS Distress Beacon:</strong> Channel 1 Simplex PTT and high-priority GPS SOS distress beaconing remain free forever. For multi-channel groups, the 1-Pro Sponsor rule allows one Pro Pass holder to unlock up to 4 guest teammates (5 total).</li>
+      <li><strong>Background Radio Service &amp; Lock-Screen Alerts:</strong> Persistent foreground radio service delivers incoming calls, audio chimes, and SOS alerts even when the phone is locked in a pocket.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Package Identifier</th><td><code>com.exos.mesh</code></td></tr>
+          <tr><th style='width:30%;'>Operating System</th><td>Android 8.0+ (Tested across phones and tablets including Galaxy S24, Z Flip5, Lenovo Tab P12)</td></tr>
+          <tr><th style='width:30%;'>Radio Transport</th><td>Dedicated 2.4 GHz Wi-Fi Direct P2P Mesh (802.11 b/g/n/ac/ax); zero cellular or router required</td></tr>
+          <tr><th style='width:30%;'>Audio Codec</th><td>16 kHz HD IMA-ADPCM (160-byte frames), half-duplex PTT</td></tr>
+          <tr><th style='width:30%;'>Encryption</th><td>AES-256-GCM end-to-end channel isolation (CH 01–CH 10)</td></tr>
+          <tr><th style='width:30%;'>Licensing Model</th><td>7-day full evaluation; CH 01 &amp; SOS free forever; optional Pro Monthly / Annual / Founders Lifetime Sponsor Pass via Google Play Billing</td></tr>
+          <tr><th style='width:30%;'>Privacy Profile</th><td>100% local peer-to-peer radio voice/chat; zero cloud recording; zero Ads / zero Firebase</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Requires Android 8.0+ devices supporting Wi-Fi Direct (802.11 P2P). Keep Wi-Fi enabled (no Wi-Fi router connection is needed). Note: Effective RF range depends on physical line-of-sight, terrain, foliage, and phone antenna design; EXOS Echo is a supplementary tool and does not replace certified satellite PLBs.</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p>EXOS Echo discovers nearby team nodes via autonomous local Wi-Fi Direct radar without manual IP setup. Voice frames captured during active PTT press are IMA-ADPCM encoded, encrypted with AES-256-GCM channel keys, and transmitted directly peer-to-peer (or transparently relayed across multi-hop team chains). Optional regional offline topo tiles can be cached pre-trip.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/echo_walkie.webp" alt="EXOS Echo — EXOS Echo — Push-to-Talk Tactical Transceiver" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>EXOS Echo — Push-to-Talk Tactical Transceiver</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/echo_msgs.webp" alt="EXOS Echo — Offline P2P Mesh Text, Outbox & Waypoint Sharing" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Offline P2P Mesh Text, Outbox & Waypoint Sharing</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> Microphone audio is captured strictly while pressing PTT, streamed live peer-to-peer over encrypted Wi-Fi Direct, and never recorded to cloud servers. Zero ad SDKs and zero analytics trackers. Internet is used only for optional pre-trip tile caching and Google Play Billing verification.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/echo/" class="btn btn-primary btn-sm">Read Full EXOS Echo Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Install <strong>EXOS Echo</strong> from Google Play (<code>com.exos.mesh</code>) on each team member's Android device.</li>
+      <li>Enable Wi-Fi (you do not need a Wi-Fi router) and grant Nearby Wi-Fi Devices, Location, Microphone, and Notification permissions.</li>
+      <li>Have the group leader tap <strong>Create Radio Group</strong> on a channel (e.g., CH 01) and teammates tap <strong>Join Group</strong> from the Nearby Radar.</li>
+      <li>Press and hold the PTT button to transmit voice, or switch to Messages/Map tabs for text and waypoint sharing.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Does EXOS Echo need a SIM card, mobile data, or Wi-Fi router?</summary>
+        <div class="faq-body"><p>No. EXOS Echo creates direct peer-to-peer 2.4 GHz Wi-Fi Direct links between Android devices with zero cellular reception or internet access.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What does the 1-Pro Sponsor rule mean?</summary>
+        <div class="faq-body"><p>Channel 1 PTT and Emergency SOS are free forever for everyone. If a team wants multi-channel operations (CH 02–CH 10), only ONE team member needs a Pro Pass—they automatically sponsor up to 4 guest teammates in their group.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does EXOS Echo replace a satellite SOS beacon (PLB)?</summary>
+        <div class="faq-body"><p>No. Wi-Fi Direct is a local short-range radio mesh. Always carry certified satellite emergency equipment for life-critical remote expeditions.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>Nearby devices are not appearing on Radar</th><td>Verify Wi-Fi is turned ON (not Airplane Mode with Wi-Fi disabled), Nearby Wi-Fi Devices &amp; Location permissions are granted, and devices are within direct radio range.</td></tr>
+          <tr><th style='width:34%;'>Audio cuts out when screen locks</th><td>Set EXOS Echo battery usage to <em>Unrestricted</em> in Android Settings so the OS does not throttle the foreground radio service.</td></tr>
+          <tr><th style='width:34%;'>Message stays in Outbox</th><td>This is expected when a teammate is temporarily out of radio range—EXOS Echo automatically delivers buffered messages once RF contact is restored.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>v1.2.1–v1.2.3 (Current):</strong> Zero-loss multi-hop P2P packet repeater across phone/tablet chains, dedicated 2.4 GHz Wi-Fi Direct mesh architecture without Bluetooth dependency, instant Wi-Fi off alerts, and universal layout stability.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS Wayfinder — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS Wayfinder (com.exos.wayfinder): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/wayfinder/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/wayfinder/">
+  <meta property="og:title" content="EXOS Wayfinder — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS Wayfinder (com.exos.wayfinder): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS Wayfinder — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS Wayfinder (com.exos.wayfinder): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/wayfinder/#webpage",
+      "url": "https://exosgps.com/docs/wayfinder/",
+      "name": "EXOS Wayfinder \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS Wayfinder (com.exos.wayfinder): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://exosgps.com/docs/wayfinder/#software",
+      "name": "EXOS Wayfinder",
+      "operatingSystem": "Android 8.0+ (minSdk 26, targetSdk 36)",
+      "applicationCategory": "NavigationApplication",
+      "softwareVersion": "v1.2.9",
+      "identifier": "com.exos.wayfinder",
+      "url": "https://exosgps.com/docs/wayfinder/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.wayfinder",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Standalone Offline Topographic Navigation, Compass & Backtrack"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between Magnetic North and True North in Wayfinder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magnetic North follows Earth's magnetic field lines sensed by your phone's magnetometer, while True North points toward the geographic North Pole using local geomagnetic declination calculated from your GNSS position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Wayfinder work with zero cellular signal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. GNSS satellite reception, compass heading, MGRS/UTM conversion, waypoint navigation, and backtrack recording work completely without cellular data or Wi-Fi (cache map tiles beforehand if you want visual map imagery offline)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Wayfinder request SEND_SMS permission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Strictly for the optional user-triggered Emergency SOS feature so you can send your exact coordinates via SMS when data is unavailable. Wayfinder never sends background SMS automatically."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS Wayfinder",
+          "item": "https://exosgps.com/docs/wayfinder/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS Wayfinder</span></nav>
+      <span class="eyebrow">Platform 02 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS Wayfinder</h1>
+      <p>Standalone Offline Topographic Navigation, Compass & Backtrack &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: com.exos.wayfinder</span>
+        <span>Version: v1.2.9</span>
+        <span>OS: Android 8.0+ (minSdk 26, targetSdk 36)</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available on Google Play</span>
+      <span class="badge badge-offline">Offline-First Navigation • Optional Tile Cache</span>
+      <span class="badge badge-legacy">v1.2.9</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="https://play.google.com/store/apps/details?id=com.exos.wayfinder" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Google Play ↗</a>
+      <a href="../../wayfinder-guide.html" class="btn btn-secondary">Open Illustrated Field Manual →</a>
+      <a href="../../privacy/wayfinder/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS Wayfinder is a standalone Android backcountry navigation instrument combining offline waypoint guidance, magnetic/true-north compass instrumentation, MGRS and UTM coordinate formats, breadcrumb trail recording, reverse backtrack routing, cockpit HUD view, and optional offline map tile caching.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Consumer turn-by-turn road navigation apps depend on cellular data, drop trail geometry off-road, and lack military grid coordinates (MGRS/UTM), stationary drift suppression, or reverse backtrack breadcrumbs when hiking or driving beyond network coverage.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>Hikers, mountaineers, overland drivers, field researchers, forestry/geology teams, and emergency preparedness users requiring deterministic offline navigation.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Precision Compass (Magnetic &amp; True North):</strong> High-sampling-rate inertial sensor fusion with bearing lock, course-over-ground indicators, and geomagnetic declination handling.</li>
+      <li><strong>MGRS, UTM &amp; Decimal Coordinate Formats:</strong> Instant switching between Military Grid Reference System (MGRS), UTM, DMS, and Decimal Degrees for rescue and survey coordination.</li>
+      <li><strong>Trail Breadcrumbs &amp; Reverse Backtrack:</strong> Records local trail logs with GNSS satellite lock validation and stationary drift suppression, plus reverse backtrack guidance to return safely.</li>
+      <li><strong>Cockpit HUD &amp; Sprint Speed Telemetry:</strong> High-contrast vehicle/trail HUD mode and athletic sprint speed tracking up to 45 km/h (added in v1.2.9).</li>
+      <li><strong>Geotagged Waypoints &amp; Emergency SOS SMS:</strong> Save local waypoints with optional camera photos and trigger manual cellular SOS SMS containing your coordinates when coverage exists.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Package Identifier</th><td><code>com.exos.wayfinder</code></td></tr>
+          <tr><th style='width:30%;'>Operating System</th><td>Android 8.0 (API 26) through Android 16 (targetSdk 36)</td></tr>
+          <tr><th style='width:30%;'>Current Version</th><td>v1.2.9 (Version Code 15, published 2026-11-12 per <code>version.json</code>)</td></tr>
+          <tr><th style='width:30%;'>Coordinate Systems</th><td>WGS84 Decimal Degrees, DMS, UTM, MGRS</td></tr>
+          <tr><th style='width:30%;'>Sensors &amp; GNSS</th><td>Play Services Fused/GNSS Location, High-Rate Magnetometer/Accelerometer/Gyroscope, Optional External Bluetooth GNSS</td></tr>
+          <tr><th style='width:30%;'>Offline Maps</th><td>Optional user-initiated regional tile caching (Esri ArcGIS) stored locally on-device</td></tr>
+          <tr><th style='width:30%;'>Privacy &amp; Billing</th><td>Local SQLite waypoint/trail storage; Google Play Billing 8.0.0 &amp; Play In-App Updates; Zero Ads / Zero Firebase</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Requires Android 8.0+ with GNSS receiver and magnetometer for full compass functionality. Compatible with external Bluetooth GNSS receivers (or EXOS Transceiver Receiver Mode) for enhanced accuracy.</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p>Wayfinder runs all coordinate projections, compass tilt compensation, drift filtering, and SQLite waypoint storage locally on Android. Before departing cell coverage, users may optionally download regional map tiles to local storage. During field expeditions, Wayfinder operates completely offline using GNSS satellite signals and internal inertial sensors.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/cockpit_hud.webp" alt="EXOS Wayfinder — Cockpit HUD — Heading, Speed & Telemetry" width="1376" height="768" loading="lazy" decoding="async">
+        <figcaption>Cockpit HUD — Heading, Speed & Telemetry</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/backtrack.webp" alt="EXOS Wayfinder — Reverse Backtrack & Breadcrumb Trail Navigation" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Reverse Backtrack & Breadcrumb Trail Navigation</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> Waypoints, trail breadcrumbs, and geotagged photos remain strictly on your device. EXOS operates zero cloud location tracking servers and embeds zero advertising or Firebase analytics SDKs. Optional network calls occur only for user-initiated map tile caching, static version checks (<code>exosgps.com/version.json</code>), Play Billing/Updates, or manual SOS SMS / sharing.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/wayfinder/" class="btn btn-primary btn-sm">Read Full EXOS Wayfinder Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Install <strong>EXOS Wayfinder</strong> from Google Play (<code>com.exos.wayfinder</code>).</li>
+      <li>Grant Precise Location permission for GNSS positioning; optional Camera and SMS permissions are needed only if you use geotagged photos or Emergency SOS SMS.</li>
+      <li>Calibrate your phone's magnetometer (figure-8 motion) away from vehicle magnets or speakers.</li>
+      <li>Before going off-grid, cache your expedition area map tiles over Wi-Fi and verify GNSS satellite lock outdoors before starting trail recording.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What is the difference between Magnetic North and True North in Wayfinder?</summary>
+        <div class="faq-body"><p>Magnetic North follows Earth's magnetic field lines sensed by your phone's magnetometer, while True North points toward the geographic North Pole using local geomagnetic declination calculated from your GNSS position.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does Wayfinder work with zero cellular signal?</summary>
+        <div class="faq-body"><p>Yes. GNSS satellite reception, compass heading, MGRS/UTM conversion, waypoint navigation, and backtrack recording work completely without cellular data or Wi-Fi (cache map tiles beforehand if you want visual map imagery offline).</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why does Wayfinder request SEND_SMS permission?</summary>
+        <div class="faq-body"><p>Strictly for the optional user-triggered Emergency SOS feature so you can send your exact coordinates via SMS when data is unavailable. Wayfinder never sends background SMS automatically.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>Compass needle fluctuates or points off-heading</th><td>Perform a figure-8 calibration away from magnetic phone cases, metal dashboards, or power banks.</td></tr>
+          <tr><th style='width:34%;'>Expedition start waits for satellite lock</th><td>Version 1.2.9 validates genuine GNSS fix quality before logging breadcrumbs to prevent initial location jumps—stand outdoors with an unobstructed sky view for 10–30 seconds.</td></tr>
+          <tr><th style='width:34%;'>Offline map appears blank without internet</th><td>Map imagery must be cached while connected to Wi-Fi/mobile data before entering offline terrain; vector compass, coordinates, and backtrack lines always work offline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>v1.2.9 (2026-11-12):</strong> In-app Google Play update detector, athletic sprint speed tracking up to 45 km/h, GNSS satellite lock validation for expedition start, and stationary drift suppression.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>

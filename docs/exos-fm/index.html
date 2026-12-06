@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS FM Radio — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS FM Radio (com.exos.fmradio): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/exos-fm/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/exos-fm/">
+  <meta property="og:title" content="EXOS FM Radio — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS FM Radio (com.exos.fmradio): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS FM Radio — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS FM Radio (com.exos.fmradio): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/exos-fm/#webpage",
+      "url": "https://exosgps.com/docs/exos-fm/",
+      "name": "EXOS FM Radio \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS FM Radio (com.exos.fmradio): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://exosgps.com/docs/exos-fm/#software",
+      "name": "EXOS FM Radio",
+      "operatingSystem": "Android 8.0+ (minSdk 26, targetSdk 36)",
+      "applicationCategory": "MultimediaApplication",
+      "softwareVersion": "v1.1.5",
+      "identifier": "com.exos.fmradio",
+      "url": "https://exosgps.com/docs/exos-fm/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.exos.fmradio",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Worldwide Internet Radio, Bedside OLED Alarm Clock & Optional Offline FM Tuner"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can EXOS FM Radio receive offline analog FM radio without external hardware?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No smartphone can receive analog 87.5\u2013108.0 MHz FM broadcasts without FM tuner hardware. EXOS FM Radio provides full worldwide internet radio, podcasts, and alarm clock features out of the box over Wi-Fi/5G, and adds offline analog FM reception when paired with an optional external EXOS USB-C or Bluetooth FM receiver."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my Wi-Fi drops before my wake-up alarm goes off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EXOS FM Radio includes an automatic Fail-Safe Wake Guarantee: if the chosen internet stream is unreachable or FM hardware is unplugged at wake time, it automatically escalates to a fallback stream or built-in wake chime + vibration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does EXOS FM Radio not ask for Microphone permission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Broadcast recording captures the internal digital audio stream directly rather than recording through your phone's microphone, protecting your privacy."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS FM Radio",
+          "item": "https://exosgps.com/docs/exos-fm/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS FM Radio</span></nav>
+      <span class="eyebrow">Platform 06 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS FM Radio</h1>
+      <p>Worldwide Internet Radio, Bedside OLED Alarm Clock & Optional Offline FM Tuner &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: com.exos.fmradio</span>
+        <span>Version: v1.1.5</span>
+        <span>OS: Android 8.0+ (minSdk 26, targetSdk 36)</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available on Google Play</span>
+      <span class="badge badge-hybrid">Hybrid: Internet Streaming + Optional Offline FM Hardware</span>
+      <span class="badge badge-legacy">v1.1.5</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Google Play ↗</a>
+      <a href="../../fmradio-guide.html" class="btn btn-secondary">Open Radio Console & Hardware Guide →</a>
+      <a href="../../privacy/exos-fm/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS FM Radio combines a studio-grade Hi-Fi radio console, modern landscape bedside OLED alarm clock, and global internet radio &amp; podcast player—plus optional plug-and-play control for an external EXOS USB-C OTG / Bluetooth FM hardware receiver for genuine offline broadcast FM reception.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Modern Android phones have largely dropped internal FM tuner chips and headphone jacks, while typical streaming radio apps clutter the screen with pop-up ads, demand accounts, lack real wake-up fail-safes, or cannot integrate with external USB-C/BLE broadcast FM hardware.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>International news and music listeners, bedside clock-radio users wanting reliable dual-source wake alarms, audiophiles who enjoy real-time stereo level meters, and off-grid/emergency listeners using external USB-C or BLE FM tuners.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Two Clearly Separated Listening Modes:</strong> (1) <em>Internet Streaming &amp; Podcasts</em> (works out of the box over Wi-Fi/5G via Media3 ExoPlayer &amp; Radio Browser directory — 50,000+ global stations, 200+ curated world channels, 80+ news channels); (2) <em>Optional External EXOS Hardware FM Tuner</em> (USB-C OTG or BLE for true offline 87.5–108.0 MHz analog FM reception).</li>
+      <li><strong>Dual-Source Wake-Up Alarm with Fail-Safe Chime:</strong> Wake up to a favorite Internet stream OR an analog FM frequency with full-screen lock-screen wake overlay, 5-minute snooze, and automatic escalation to a built-in wake chime + vibration if the stream is offline or tuner unplugged.</li>
+      <li><strong>Landscape Bedside &amp; Desk OLED Table Clock:</strong> Large room-readable upright numerals, centered blinking colons, AM/PM indicator, wake-alarm badge, and live custom Sleep Timer countdown (1 min – 12 hr).</li>
+      <li><strong>Real-Time Audio-Synced Halo LED Spectrum Bars:</strong> Stereo L/R LED level meters synced directly to actual audio transients across luxury console themes (EXOS Hi-Fi Dark, Royal Walnut, Brushed Aluminum, Classic Midnight).</li>
+      <li><strong>1-Tap Local Broadcast Recording (Zero Mic Permission):</strong> Record live streams directly to your on-device Recordings Library with zero microphone (<code>RECORD_AUDIO</code>) access and zero account sign-up.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Package Identifier</th><td><code>com.exos.fmradio</code></td></tr>
+          <tr><th style='width:30%;'>Operating System</th><td>Android 8.0 (API 26) through Android 16 (targetSdk 36)</td></tr>
+          <tr><th style='width:30%;'>Current Version</th><td>v1.1.5</td></tr>
+          <tr><th style='width:30%;'>Internet Streaming Engine</th><td>AndroidX Media3 ExoPlayer 1.5.1 (HLS / Icecast / Shoutcast / MP3 / AAC / Podcast RSS) + Radio Browser Directory</td></tr>
+          <tr><th style='width:30%;'>Hardware FM Mode (Optional)</th><td>External EXOS USB-C OTG (<code>usb-serial-for-android:3.8.0</code>) or Bluetooth LE FM Receiver (87.5–108.0 MHz — 100% offline RF)</td></tr>
+          <tr><th style='width:30%;'>Alarm &amp; Clock</th><td><code>SCHEDULE_EXACT_ALARM</code> + <code>USE_FULL_SCREEN_INTENT</code> lock-screen wake overlay + automatic fail-safe chime; Sleep Timer 1 min–12 hr</td></tr>
+          <tr><th style='width:30%;'>Privacy Profile</th><td>Direct device-to-broadcaster streams (no EXOS tracking proxy); Zero Ads, Zero Firebase, Zero Accounts, Zero Microphone Permission</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Works immediately on Android 8.0+ over Wi-Fi or mobile data for worldwide internet radio, podcasts, bedside clock, and wake alarms—no external hardware is required. Offline analog broadcast FM requires a compatible external EXOS USB-C OTG (with USB OTG support) or Bluetooth FM hardware receiver (phones cannot receive analog FM without RF tuner hardware).</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p><strong>Internet Mode</strong> queries public station metadata from the community Radio Browser API and streams audio directly from public third-party broadcasters using Media3 ExoPlayer, computing live stereo spectrum envelopes locally on-device. <strong>Hardware FM Mode</strong> communicates directly over local USB-C serial or BLE with an external EXOS FM tuner module (in development / companion hardware) for offline broadcast FM reception without internet.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/fmradio_console_live.webp" alt="EXOS FM Radio — Hi-Fi Console with Live Audio-Synced Halo LED Bars" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Hi-Fi Console with Live Audio-Synced Halo LED Bars</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/fmradio_world_grid.webp" alt="EXOS FM Radio — Global Radio Directory & Curated Channels" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Global Radio Directory & Curated Channels</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/fmradio_world_news.webp" alt="EXOS FM Radio — Worldwide News & On-Demand Podcasts" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Worldwide News & On-Demand Podcasts</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/fmradio_recordings.webp" alt="EXOS FM Radio — Local Recordings Library & Playback" width="1080" height="2340" loading="lazy" decoding="async">
+        <figcaption>Local Recordings Library & Playback</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> EXOS FM Radio requires no account and embeds zero advertising or analytics SDKs. When playing online radio or podcasts, your device connects directly to third-party public broadcasters (which observe your device IP address). Favorites, alarms, and recordings stay strictly on-device, and the app does not request microphone permission.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/exos-fm/" class="btn btn-primary btn-sm">Read Full EXOS FM Radio Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Install <strong>EXOS FM Radio</strong> from Google Play (<code>com.exos.fmradio</code>).</li>
+      <li>Browse curated World Stations, News, Podcasts, or search 50,000+ stations immediately over Wi-Fi/5G.</li>
+      <li>Rotate your phone to Landscape for the Bedside OLED Table Clock, and configure Wake Alarm or Sleep Timer (grant Alarms &amp; Reminders / Notification permissions if setting wake alarms).</li>
+      <li><em>Optional Offline FM:</em> Plug in an external EXOS USB-C FM receiver or pair via BLE inside Hardware Tuner settings when available.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Can EXOS FM Radio receive offline analog FM radio without external hardware?</summary>
+        <div class="faq-body"><p>No smartphone can receive analog 87.5–108.0 MHz FM broadcasts without FM tuner hardware. EXOS FM Radio provides full worldwide internet radio, podcasts, and alarm clock features out of the box over Wi-Fi/5G, and adds offline analog FM reception when paired with an optional external EXOS USB-C or Bluetooth FM receiver.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What happens if my Wi-Fi drops before my wake-up alarm goes off?</summary>
+        <div class="faq-body"><p>EXOS FM Radio includes an automatic Fail-Safe Wake Guarantee: if the chosen internet stream is unreachable or FM hardware is unplugged at wake time, it automatically escalates to a fallback stream or built-in wake chime + vibration.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why does EXOS FM Radio not ask for Microphone permission?</summary>
+        <div class="faq-body"><p>Broadcast recording captures the internal digital audio stream directly rather than recording through your phone's microphone, protecting your privacy.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>Wake-up alarm did not fire on time on Android 12+</th><td>In Android Settings &rarr; Apps &rarr; EXOS FM Radio, allow <em>Alarms &amp; reminders</em>, enable Notifications, and set Battery usage to <em>Unrestricted</em>.</td></tr>
+          <tr><th style='width:34%;'>A specific internet radio station buffers or fails to connect</th><td>Public third-party radio streams occasionally go offline or geo-restrict listeners; try another station in the directory or check Wi-Fi/5G connectivity.</td></tr>
+          <tr><th style='width:34%;'>USB-C FM tuner is not detected</th><td>Verify your Android device has USB OTG enabled in system settings and accept the Android USB device prompt when plugging in the receiver.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>v1.1.5 (Current):</strong> Modern Landscape Bedside OLED Table Clock, real-time audio-synced stereo Halo LED spectrum bars, Dual-Source Wake-Up Alarm with fail-safe chime, and custom 1 min–12 hr Sleep Timer with live active editing.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNKE55GVQD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HNKE55GVQD', { 'anonymize_ip': true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>EXOS Watchout — Product Overview, Technical Specs & Documentation | EXOS GPS</title>
+  <meta name="description" content="Official EXOS GPS product documentation for EXOS Watchout (exos.ritym.watchout.watchface & exos.ritym.watchout): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f172a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <link rel="canonical" href="https://exosgps.com/docs/watchout/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXOS GPS | EXOS GLOBAL PRIVATE LIMITED">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://exosgps.com/docs/watchout/">
+  <meta property="og:title" content="EXOS Watchout — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta property="og:description" content="Official EXOS GPS product documentation for EXOS Watchout (exos.ritym.watchout.watchface & exos.ritym.watchout): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <meta property="og:image" content="https://exosgps.com/assets/feature_graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXOS Watchout — Product Overview, Technical Specs & Documentation | EXOS GPS">
+  <meta name="twitter:description" content="Official EXOS GPS product documentation for EXOS Watchout (exos.ritym.watchout.watchface & exos.ritym.watchout): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.">
+  <link rel="icon" type="image/png" href="../../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/trust-pages.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://exosgps.com/docs/watchout/#webpage",
+      "url": "https://exosgps.com/docs/watchout/",
+      "name": "EXOS Watchout \u2014 Product Overview, Technical Specs & Documentation | EXOS GPS",
+      "description": "Official EXOS GPS product documentation for EXOS Watchout (exos.ritym.watchout.watchface & exos.ritym.watchout): features, technical specs, architecture, compatibility, privacy disclosures, setup, troubleshooting, and downloads.",
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://exosgps.com/#website"
+      },
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://exosgps.com/docs/watchout/#software",
+      "name": "EXOS Watchout",
+      "operatingSystem": "Wear OS 4 / Wear OS 5 & Android 8.0+ Companion",
+      "applicationCategory": "NavigationApplication",
+      "softwareVersion": "Watch Face v1.0.0 (WFF v1) / Compass v1.1.0",
+      "identifier": "exos.ritym.watchout.watchface & exos.ritym.watchout",
+      "url": "https://exosgps.com/docs/watchout/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface",
+      "publisher": {
+        "@id": "https://exosgps.com/#organization"
+      },
+      "description": "Wear OS WFF v1 Chronograph Watch Face & 50 Hz Tactical Compass"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why are there two EXOS Watchout listings on Google Play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Play distributes declarative Watch Face Format (WFF v1) dials separately (<code>exos.ritym.watchout.watchface</code>) from interactive Wear OS compass/navigation apps (<code>exos.ritym.watchout</code>) for better battery governance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does EXOS Watchout upload my heart rate or step data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Any BPM or step subdial shown on the watch face is supplied locally by Wear OS system complications. EXOS never reads, stores, or transmits health or biometric records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does EXOS publish exact battery-hour ratings for Watchout?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No\u2014real-world smartwatch battery life depends heavily on watch model, LTE/GPS usage, screen brightness, and complications. Watchout uses declarative WFF v1 and a sub-2.5% OPR ambient design to minimize watch-face overhead."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://exosgps.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Centre",
+          "item": "https://exosgps.com/docs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EXOS Watchout",
+          "item": "https://exosgps.com/docs/watchout/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head><body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>Operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> &bull; Division: <strong>EXOS SYSTEMS</strong> &bull; CIN: <span class="mono">U58200KA2026PTC229298</span></span>
+      <span><a href="../../downloads.html">SHA-256 Downloads</a> &bull; <a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">Corporate Portal: exosglobal.in &nearr;</a></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header-container">
+      <a href="../../index.html" aria-label="EXOS GPS Home">
+        <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS — Operated by EXOS GLOBAL PRIVATE LIMITED" width="851" height="202" decoding="async"></picture>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../docs/" class="active">Docs</a></li>
+          <li><a href="../../downloads.html">Downloads</a></li>
+          <li><a href="../../hardware/">Hardware</a></li>
+          <li><a href="../../privacy/">Privacy Centre</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../support.html">Support</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &nbsp;/&nbsp; <a href="../">Knowledge Centre</a> &nbsp;/&nbsp; <span aria-current="page">EXOS Watchout</span></nav>
+      <span class="eyebrow">Platform 05 &bull; EXOS SYSTEMS Documentation</span>
+      <h1>EXOS Watchout</h1>
+      <p>Wear OS WFF v1 Chronograph Watch Face & 50 Hz Tactical Compass &mdash; operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong> (EXOS GPS).</p>
+      <div class="meta-strip">
+        <span>Package / Target: exos.ritym.watchout.watchface & exos.ritym.watchout</span>
+        <span>Version: Watch Face v1.0.0 (WFF v1) / Compass v1.1.0</span>
+        <span>OS: Wear OS 4 / Wear OS 5 & Android 8.0+ Companion</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="content-wrap">
+    <div class="badge-row">
+      <span class="badge badge-live">Available on Google Play</span>
+      <span class="badge badge-offline">Declarative WFF v1 • On-Watch Sensors</span>
+      <span class="badge badge-legacy">Watch Face v1.0.0 (WFF v1) / Compass v1.1.0</span>
+    </div>
+
+    <div class="btn-row">
+      <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Watch Face on Google Play ↗</a>
+      
+      <a href="../../privacy/watchout/" class="btn btn-emerald">Dedicated Privacy Policy &rarr;</a>
+      <a href="../../support.html" class="btn btn-secondary">Technical Support</a>
+    </div>
+
+    <div class="toc-strip" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#releases">Releases</a>
+    </div>
+
+    <h2 id="overview">1. Product Introduction, Problem Solved &amp; Intended Users</h2>
+    <p>EXOS Watchout is a precision Wear OS instrumentation pair consisting of: (1) an official declarative Watch Face Format (WFF v1) analog chronograph dial (<code>exos.ritym.watchout.watchface</code>) with dual Obsidian Teal and Heritage Orange themes, and (2) the standalone Wear OS Tactical Compass &amp; Bearing-Lock companion (<code>exos.ritym.watchout</code>) featuring 50 Hz tilt-compensated heading and Night Vision HUD.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Problem It Solves</h3>
+        <p>Many legacy Wear OS watch faces run unoptimized background Java/Kotlin loops that drain smartwatch batteries and risk OLED burn-in, while generic compass apps lack tilt compensation, bearing-lock reference rings, or red night-vision readability during outdoor use.</p>
+      </div>
+      <div class="card">
+        <h3>Intended Users</h3>
+        <p>Wear OS 4 and Wear OS 5 smartwatch owners, outdoor hikers, pilots/boaters needing wrist-mounted bearing lock, and users seeking clean, low-OPR analog instrumentation without trackers.</p>
+      </div>
+    </div>
+
+    <h2 id="features">2. Main Capabilities</h2>
+    <ul>
+      <li><strong>Declarative Watch Face Format (WFF v1):</strong> Built strictly on Google's modern XML Watch Face Format—rendered natively by Wear OS with zero executable background code on the watch face itself.</li>
+      <li><strong>Ultra-Low-OPR Always-On Display (AOD):</strong> Engineered to maintain an Ambient On-Pixel Ratio (OPR) below 2.5% to help reduce OLED burn-in and standby power draw (exact runtime varies by watch model and brightness).</li>
+      <li><strong>Dual Signature Colorways:</strong> Switch cleanly between <em>Obsidian Teal</em> and <em>Heritage Orange</em> instrument dials with configurable system complications.</li>
+      <li><strong>50 Hz Tilt-Compensated Tactical Compass (<code>exos.ritym.watchout</code>):</strong> Standalone Wear OS compass app with Bearing Lock dial, GNSS coordinate readout, and high-contrast Night Vision HUD.</li>
+      <li><strong>Lightweight Android Companion:</strong> Detects paired Wear OS devices via Google Play Services Wearable Data Layer for quick store installation—zero ads and zero remote telemetry.</li>
+    </ul>
+
+    <h2 id="specs">3. Technical Specifications &amp; Compatibility</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th style='width:30%;'>Watch Face Package ID</th><td><code>exos.ritym.watchout.watchface</code> (v1.0.0 — Wear OS WFF v1; Legacy RITYM namespace preserved)</td></tr>
+          <tr><th style='width:30%;'>Tactical Compass Package ID</th><td><code>exos.ritym.watchout</code> (v1.1.0 — Wear OS &amp; Android Companion)</td></tr>
+          <tr><th style='width:30%;'>WFF Companion Package ID</th><td><code>exos.ritym.watchout.watchface.companion</code> (Android 8.0+, targetSdk 35)</td></tr>
+          <tr><th style='width:30%;'>Supported Watch Platforms</th><td>Wear OS 4 and Wear OS 5 round smartwatches (e.g., Samsung Galaxy Watch, Google Pixel Watch)</td></tr>
+          <tr><th style='width:30%;'>Ambient Display Design</th><td>WFF v1 declarative AOD targeting &lt;2.5% On-Pixel Ratio (OPR)</td></tr>
+          <tr><th style='width:30%;'>Compass Capabilities</th><td>50 Hz tilt-compensated inertial fusion, Bearing Lock bezel, GNSS readout, Night Vision red HUD</td></tr>
+          <tr><th style='width:30%;'>Privacy Profile</th><td>100% on-watch RAM execution; zero Google Fit / Health Connect export; zero Ads / zero Firebase</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Compatibility &amp; Supported Devices:</strong> Compatible with round Wear OS 4 and Wear OS 5 smartwatches (such as Samsung Galaxy Watch 4/5/6/7/Ultra and Google Pixel Watch series) paired with Android 8.0+ phones. Compass bearing requires an on-watch magnetometer sensor.</p>
+
+    <h2 id="architecture">4. Architecture &amp; Connectivity Overview</h2>
+    <p>EXOS Watchout separates watch-face rendering from active compass instrumentation. The chronograph watch face uses Google's declarative Watch Face Format (WFF v1) so the Wear OS system compositor renders hands and system complications without third-party background services. When active navigation is needed, users launch the standalone EXOS Watchout Compass app directly on the watch for 50 Hz magnetometer/IMU tilt compensation and bearing lock.</p>
+
+    <h2 id="screenshots">5. Verified Application Screenshots</h2>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/wayfinder_watch_teal.webp" alt="EXOS Watchout — WFF v1 Chronograph — Obsidian Teal" width="450" height="450" loading="lazy" decoding="async">
+        <figcaption>WFF v1 Chronograph — Obsidian Teal</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/wayfinder_watch_orange.webp" alt="EXOS Watchout — WFF v1 Chronograph — Heritage Orange" width="450" height="450" loading="lazy" decoding="async">
+        <figcaption>WFF v1 Chronograph — Heritage Orange</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/watchout_compass_gps.webp" alt="EXOS Watchout — Wear OS Tactical Compass & GPS Readout" width="512" height="512" loading="lazy" decoding="async">
+        <figcaption>Wear OS Tactical Compass & GPS Readout</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/watchout_bearing_lock.webp" alt="EXOS Watchout — Wear OS Bearing Lock Dial" width="512" height="512" loading="lazy" decoding="async">
+        <figcaption>Wear OS Bearing Lock Dial</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/watchout_night_hud.webp" alt="EXOS Watchout — Night Vision Red Tactical HUD" width="512" height="512" loading="lazy" decoding="async">
+        <figcaption>Night Vision Red Tactical HUD</figcaption>
+      </figure>
+      <figure class="screenshot-card">
+        <img src="../../assets/webp/watchout_companion_dash.webp" alt="EXOS Watchout — Android Companion Dashboard" width="720" height="1280" loading="lazy" decoding="async">
+        <figcaption>Android Companion Dashboard</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="privacy">6. Privacy &amp; Data Handling Characteristics</h2>
+    <div class="callout-blue">
+      <strong>Product-Specific Privacy Summary:</strong> Watch-face complications are rendered directly by Wear OS without EXOS harvesting or storing health/heart-rate data. Compass and GNSS readings stay strictly in volatile watch memory. Zero advertising SDKs and zero analytics trackers.
+      <div class="btn-row" style="margin-bottom:0;margin-top:12px;">
+        <a href="../../privacy/watchout/" class="btn btn-primary btn-sm">Read Full EXOS Watchout Privacy Policy &rarr;</a>
+        <a href="../../privacy/" class="btn btn-secondary btn-sm">Compare All 7 EXOS Apps</a>
+      </div>
+    </div>
+
+    <h2 id="install">7. Installation &amp; Quick Configuration</h2>
+    <ol>
+      <li>Open Google Play directly on your Wear OS watch (or via the Android companion) and install <strong>EXOS Watchout Watch Face</strong> (<code>exos.ritym.watchout.watchface</code>) and/or <strong>EXOS Watchout Compass</strong> (<a href='https://play.google.com/store/apps/details?id=exos.ritym.watchout' target='_blank' rel='noopener noreferrer'><code>exos.ritym.watchout</code> ↗</a>).</li>
+      <li>Long-press your watch home screen, scroll to <em>Add watch face</em>, select <strong>EXOS Watchout</strong>, and tap <em>Customize</em> to choose Obsidian Teal or Heritage Orange and assign complications.</li>
+      <li>To use the tactical compass, launch EXOS Watchout from your watch app drawer, perform a quick figure-8 wrist calibration, and tap the dial to lock a target bearing.</li>
+    </ol>
+
+    <h2 id="faq">8. Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Why are there two EXOS Watchout listings on Google Play?</summary>
+        <div class="faq-body"><p>Google Play distributes declarative Watch Face Format (WFF v1) dials separately (<code>exos.ritym.watchout.watchface</code>) from interactive Wear OS compass/navigation apps (<code>exos.ritym.watchout</code>) for better battery governance.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does EXOS Watchout upload my heart rate or step data?</summary>
+        <div class="faq-body"><p>No. Any BPM or step subdial shown on the watch face is supplied locally by Wear OS system complications. EXOS never reads, stores, or transmits health or biometric records.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does EXOS publish exact battery-hour ratings for Watchout?</summary>
+        <div class="faq-body"><p>No—real-world smartwatch battery life depends heavily on watch model, LTE/GPS usage, screen brightness, and complications. Watchout uses declarative WFF v1 and a sub-2.5% OPR ambient design to minimize watch-face overhead.</p></div>
+      </details>
+    </div>
+
+    <h2 id="troubleshooting">9. Troubleshooting Guide</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Symptom / Issue</th><th>Recommended Resolution</th></tr></thead>
+        <tbody>
+          <tr><th style='width:34%;'>Watch face does not appear on watch after phone install</th><td>Open Google Play directly on your Wear OS watch, search <em>EXOS Watchout</em>, and tap Install on Watch—or use the Android companion's <em>Install on Watch</em> handoff button.</td></tr>
+          <tr><th style='width:34%;'>Compass heading drifts near metal straps</th><td>Magnetic Milanese/steel watch bands interfere with wrist magnetometers; calibrate with a figure-8 wrist motion or switch to a non-magnetic silicone/nylon band for critical bearings.</td></tr>
+          <tr><th style='width:34%;'>GPS coordinates take time to acquire on watch</th><td>Ensure watch Location is enabled and stand outdoors; watches without tethered phone GPS require 20–45 seconds for standalone cold GNSS lock.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="releases">10. Release History &amp; Support</h2>
+    <ul>
+      <li><strong>Watch Face v1.0.0 &amp; Compass v1.1.0 (Current):</strong> Official Wear OS WFF v1 chronograph (Obsidian Teal &amp; Heritage Orange, &lt;2.5% OPR AOD) paired with standalone Wear OS 50 Hz tactical compass, bearing lock, and night vision HUD.</li>
+    </ul>
+    <div class="card" style="margin-top:20px;">
+      <h3>Need Help or Want to Share Product Feedback?</h3>
+      <p>Contact the EXOS GPS engineering desk (operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru) at <a href="mailto:support@exosgps.com">support@exosgps.com</a> or <a href="tel:+917996753319">+91 79967 53319</a> (Mon&ndash;Sat, 10:00 AM &ndash; 6:00 PM IST).</p>
+      <div class="btn-row" style="margin-bottom:0;">
+        <a href="../../support.html" class="btn btn-primary btn-sm">Customer Support &amp; Feedback</a>
+        <a href="../../downloads.html" class="btn btn-secondary btn-sm">Official Downloads &amp; Verification</a>
+        <a href="../" class="btn btn-secondary btn-sm">&larr; All Documentation</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-grid">
+        <div>
+          <picture><source srcset="../../assets/webp/exos_logo_dark.webp" type="image/webp"><img src="../../assets/exos_logo_dark.png" alt="EXOS GPS" width="851" height="202" style="height:36px;width:auto;margin-bottom:12px;" loading="lazy" decoding="async"></picture>
+          <p style="margin:0 0 10px;line-height:1.6;"><strong>EXOS GPS</strong> (Technology Division: <strong>EXOS SYSTEMS</strong>) is operated by <strong>EXOS GLOBAL PRIVATE LIMITED</strong>, Bengaluru, Karnataka, India. <em>RITYM TECHNOLOGIES</em> is preserved strictly as a legacy engineering identity on early package identifiers.</p>
+          <div class="mono" style="font-size:0.75rem;color:#64748b;line-height:1.6;">CIN: U58200KA2026PTC229298<br>GSTIN: 29AAKCE0450D1ZW</div>
+        </div>
+        <div>
+          <h4>Product Docs</h4>
+          <ul>
+            <li><a href="../../docs/">Knowledge Centre</a></li>
+            <li><a href="../../docs/transceiver/">1. EXOS Transceiver</a></li>
+            <li><a href="../../docs/wayfinder/">2. EXOS Wayfinder</a></li>
+            <li><a href="../../docs/echo/">3. EXOS Echo</a></li>
+            <li><a href="../../docs/gps-station/">4. EXOS GPS Station</a></li>
+            <li><a href="../../docs/watchout/">5. EXOS Watchout</a></li>
+            <li><a href="../../docs/exos-fm/">6. EXOS FM Radio</a></li>
+            <li><a href="../../docs/time2go/">7. EXOS TIME2GO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Privacy Centre</h4>
+          <ul>
+            <li><a href="../../privacy/">Privacy Centre Overview</a></li>
+            <li><a href="../../privacy/transceiver/">Transceiver Privacy</a></li>
+            <li><a href="../../privacy/wayfinder/">Wayfinder Privacy</a></li>
+            <li><a href="../../privacy/echo/">Echo Privacy</a></li>
+            <li><a href="../../privacy/gps-station/">GPS Station Privacy</a></li>
+            <li><a href="../../privacy/watchout/">Watchout Privacy</a></li>
+            <li><a href="../../privacy/exos-fm/">EXOS FM Radio Privacy</a></li>
+            <li><a href="../../privacy/time2go/">EXOS TIME2GO Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company &amp; Trust</h4>
+          <ul>
+            <li><a href="../../about.html">About EXOS GPS</a></li>
+            <li><a href="../../downloads.html">Downloads &amp; SHA-256</a></li>
+            <li><a href="../../hardware/">Hardware Roadmap</a></li>
+            <li><a href="../../faq.html">FAQ</a></li>
+            <li><a href="../../security.html">Security Disclosure</a></li>
+            <li><a href="../../grievance.html">Grievance Redressal</a></li>
+            <li><a href="https://exosglobal.in/" target="_blank" rel="noopener noreferrer">EXOS Global Portal &nearr;</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Support</h4>
+          <ul>
+            <li><a href="../../support.html">Customer Support</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../refund.html">Refund Policy</a></li>
+            <li><a href="../../warranty.html">Warranty Policy</a></li>
+            <li><a href="../../cookie-policy.html">Cookie &amp; Analytics</a></li>
+            <li><a href="../../time2go/delete-account.html">TIME2GO Account Deletion</a></li>
+            <li><a href="mailto:support@exosgps.com">support@exosgps.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EXOS GLOBAL PRIVATE LIMITED &bull; EXOS GPS / EXOS SYSTEMS. Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru &ndash; 560048, Karnataka, India.</span>
+        <span><a href="../../privacy/">Privacy Centre</a> &bull; <a href="../../security.html">Security</a> &bull; <a href="../../grievance.html">Grievance Officer</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/site-common.js"></script>
+</body>
+</html>
