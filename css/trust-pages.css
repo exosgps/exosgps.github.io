@@ -3,8 +3,8 @@
    Operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India)
    ========================================================================== */
 :root {
-  --primary: #0284c7;
-  --primary-dark: #0369a1;
+  --primary: #0369a1;
+  --primary-dark: #075985;
   --primary-light: #e0f2fe;
   --sky: #38bdf8;
   --navy: #0f172a;
@@ -35,6 +35,10 @@ body {
 }
 a { color: var(--primary-dark); text-decoration: none; }
 a:hover { text-decoration: underline; }
+.content-wrap p a:not(.btn), .content-wrap li a:not(.btn), .content-wrap td a:not(.btn), .callout-blue a:not(.btn), .callout-amber a:not(.btn), .callout-green a:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
   outline: 2px solid var(--sky);
   outline-offset: 2px;
@@ -336,8 +340,8 @@ code {
 .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
 .btn-dark { background: var(--navy); color: #fff; }
 .btn-dark:hover { background: #1e293b; }
-.btn-emerald { background: #059669; color: #fff; }
-.btn-emerald:hover { background: #047857; }
+.btn-emerald { background: #047857; color: #fff; }
+.btn-emerald:hover { background: #065f46; }
 .btn-sm { padding: 7px 13px; font-size: 0.82rem; }
 
 .docs-search-bar {
@@ -435,7 +439,8 @@ code {
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .site-footer a { color: #cbd5e1; }
 .site-footer a:hover { color: var(--sky); }
-.footer-bottom { padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; color: #64748b; }
+.footer-bottom { padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; color: #94a3b8; }
+.site-footer .mono { color: #cbd5e1 !important; }
 
 @media (max-width: 1024px) {
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

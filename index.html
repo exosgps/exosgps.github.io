@@ -47,16 +47,16 @@
 
   <style>
     :root {
-      --primary: #0284c7;
-      --primary-dark: #0369a1;
+      --primary: #0369a1;
+      --primary-dark: #075985;
       --primary-light: #e0f2fe;
       --navy: #0f172a;
       --navy-dark: #090d16;
       --navy-card: #1e293b;
       --accent-blue: #2563eb;
       --accent-amber: #d97706;
-      --accent-emerald: #059669;
-      --accent-teal: #0d9488;
+      --accent-emerald: #047857;
+      --accent-teal: #0f766e;
       --bg-white: #ffffff;
       --bg-slate: #f8fafc;
       --bg-slate-alt: #f1f5f9;
@@ -245,7 +245,7 @@
     }
     .btn-white-action:hover {
       background-color: #f1f5f9;
-      color: #0284c7;
+      color: #0369a1;
       border-color: #cbd5e1;
       transform: translateY(-1px);
       box-shadow: 0 4px 10px rgba(0,0,0,0.18);
@@ -318,7 +318,7 @@
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
       gap: 56px;
-      align-items: center;
+      align-items: start;
     }
     .hero-badge {
       display: inline-flex;
@@ -785,7 +785,7 @@
       justify-content: space-between;
       align-items: center;
       font-size: 0.82rem;
-      color: #64748b;
+      color: #94a3b8;
     }
 
     /* ========================================================================= */
@@ -1240,7 +1240,7 @@
     .video-badge-tag .pulse-dot {
       width: 7px;
       height: 7px;
-      background: #ef4444;
+      background: #b91c1c;
       border-radius: 50%;
       display: inline-block;
       box-shadow: 0 0 8px #ef4444;
@@ -1308,7 +1308,7 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      background: #ef4444;
+      background: #b91c1c;
       color: #ffffff;
       padding: 12px 22px;
       border-radius: 8px;
@@ -1319,14 +1319,14 @@
       transition: all 0.15s ease;
     }
     .btn-yt-shorts:hover {
-      background: #dc2626;
+      background: #991b1b;
       transform: translateY(-1px);
     }
     .btn-play-store {
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      background: #0284c7;
+      background: #0369a1;
       color: #ffffff;
       padding: 12px 22px;
       border-radius: 8px;
@@ -1405,7 +1405,7 @@
       background: #000;
     }
   
-    .skip-link { position: absolute; left: -9999px; top: 0; background: #0284c7; color: #fff; padding: 10px 16px; font-weight: 700; z-index: 2000; }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: #0369a1; color: #fff; padding: 10px 16px; font-weight: 700; z-index: 2000; }
     .skip-link:focus { left: 0; }
     a:focus-visible, button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
     .status-pill { display:inline-block; font-family:var(--font-mono); font-size:0.70rem; font-weight:700; padding:3px 8px; border-radius:999px; margin-bottom:8px; }
@@ -1419,6 +1419,8 @@
     .trust-mini-card p { font-size:0.86rem; color:var(--text-muted); margin-bottom:12px; line-height:1.55; }
     .trust-mini-card a { font-size:0.84rem; font-weight:700; color:var(--primary-dark); }
     @media (max-width: 960px) { .philosophy-grid, .trust-strip-grid { grid-template-columns: 1fr; } }
+      .showcase-devices-row .watch-label { color: #334155 !important; }
+    .footer-bottom { color: #94a3b8 !important; }
   </style>
   <link rel="stylesheet" href="css/exos-link.css">
 <!-- EXOS-SEO-START -->
@@ -1888,7 +1890,7 @@
             Worldwide internet radio &amp; podcasts (Media3 ExoPlayer), landscape bedside OLED alarm clock with fail-safe wake chime, live stereo LED bars, local recording, plus optional USB-C/BLE offline FM tuner support.
           </p>
           <div class="card-links">
-            <a href="docs/exos-fm/" class="btn btn-primary" style="font-size:0.84rem; padding:8px; background:#ea580c;">Product Docs &amp; Specs &rarr;</a>
+            <a href="docs/exos-fm/" class="btn btn-primary" style="font-size:0.84rem; padding:8px; background:#c2410c;">Product Docs &amp; Specs &rarr;</a>
             <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
             <a href="fmradio-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
             <a href="privacy/exos-fm/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Privacy Policy</a>
@@ -1905,7 +1907,7 @@
             Cloud-assisted commute departure engine monitoring live Google Routes traffic bottlenecks against your target travel time, with GO NOW alerts, credit wallet, and 3-month prepaid Ad-Free packs.
           </p>
           <div class="card-links">
-            <a href="docs/time2go/" class="btn btn-primary" style="font-size:0.84rem; padding:8px; background:#059669;">Product Docs &amp; Specs &rarr;</a>
+            <a href="docs/time2go/" class="btn btn-primary" style="font-size:0.84rem; padding:8px; background:#047857;">Product Docs &amp; Specs &rarr;</a>
             <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="text-align:center;">Google Play &nearr;</a>
             <a href="time2go-guide.html" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">Visual Manual</a>
             <a href="privacy/time2go/" class="btn btn-secondary" style="font-size:0.82rem; padding:7px; text-align:center;">TIME2GO Privacy</a>
@@ -2055,7 +2057,7 @@
           </div>
 
           <div class="video-cta-group">
-            <a href="https://play.google.com/store/apps/details?id=com.ritym.exosgps" target="_blank" rel="noopener noreferrer" class="btn-play-store" style="background:#0284c7;">
+            <a href="https://play.google.com/store/apps/details?id=com.ritym.exosgps" target="_blank" rel="noopener noreferrer" class="btn-play-store" style="background:#0369a1;">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186c-.378-.328-.61-.83-.61-1.42V3.234c0-.59.232-1.092.61-1.42zm11.235 11.234l2.585 2.585-12.08 6.945 9.495-9.53zm0-2.096L5.348 1.422l12.08 6.946-2.584 2.584zm1.485 1.485l3.87 2.222c.983.565.983 1.488 0 2.052l-3.87 2.223-2.223-2.223 2.223-2.274z"/></svg>
               Get EXOS Transceiver on Google Play &rarr;
             </a>
@@ -2224,7 +2226,7 @@
           </ul>
 
           <div class="showcase-actions">
-            <a href="https://play.google.com/store/apps/details?id=com.exos.mesh" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#0284c7; font-weight:700;">
+            <a href="https://play.google.com/store/apps/details?id=com.exos.mesh" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#0369a1; font-weight:700;">
               Get on Google Play &rarr;
             </a>
             <a href="#exos-link" class="btn btn-secondary">Radio expanders &bull; Coming shortly &rarr;</a>
@@ -2437,7 +2439,7 @@
           </ul>
 
           <div class="showcase-actions">
-            <a href="downloads/EXOS-GPS-Station-Setup-v0.17.exe" class="btn btn-primary" style="background-color:#0284c7; font-weight:700;">
+            <a href="downloads/EXOS-GPS-Station-Setup-v0.17.exe" class="btn btn-primary" style="background-color:#0369a1; font-weight:700;">
               Download Windows Setup &darr; (17.2 MB)
             </a>
             <a href="station-guide.html#windows" class="btn btn-secondary">
@@ -2452,7 +2454,7 @@
               <div style="display:flex; gap:6px;">
                 <span style="width:10px; height:10px; border-radius:50%; background:#ef4444; display:inline-block;"></span>
                 <span style="width:10px; height:10px; border-radius:50%; background:#f59e0b; display:inline-block;"></span>
-                <span style="width:10px; height:10px; border-radius:50%; background:#10b981; display:inline-block;"></span>
+                <span style="width:10px; height:10px; border-radius:50%; background:#047857; display:inline-block;"></span>
               </div>
               <span style="font-family:var(--font-mono); font-size:0.75rem; color:#94a3b8; font-weight:600;">EXOS GPS Station v0.17 &bull; Windows x64</span>
               <span style="font-size:0.68rem; font-weight:700; color:#38bdf8; background:rgba(56,189,248,0.12); padding:2px 8px; border-radius:10px; border:1px solid rgba(56,189,248,0.3);">LIVE FIX</span>
@@ -2530,7 +2532,7 @@
           </ul>
 
           <div class="showcase-actions">
-            <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color: #0d9488;">
+            <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color: #0f766e;">
               Get Watch Face on Google Play
             </a>
             <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
@@ -2633,7 +2635,7 @@
           </ul>
 
           <div class="showcase-actions">
-            <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#ea580c;">
+            <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#c2410c;">
               Get EXOS FM Radio on Google Play
             </a>
             <a href="fmradio-guide.html" class="btn btn-secondary" style="font-weight:700; color:#c2410c; border-color:#f97316;">
@@ -2733,7 +2735,7 @@
           </div>
 
           <div class="video-cta-group">
-            <a href="mailto:support@exosgps.com?subject=EXOS%20FM%20Receiver%20Hardware%20Enquiry" class="btn btn-primary" style="background-color:#ea580c;">
+            <a href="mailto:support@exosgps.com?subject=EXOS%20FM%20Receiver%20Hardware%20Enquiry" class="btn btn-primary" style="background-color:#c2410c;">
               Enquire About EXOS FM Hardware &rarr;
             </a>
             <a href="fmradio-guide.html#hardware" class="btn btn-white-action">
@@ -2809,7 +2811,7 @@
           </ul>
 
           <div class="showcase-actions">
-            <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#059669;">
+            <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#047857;">
               Get EXOS TIME2GO on Google Play
             </a>
             <a href="time2go-guide.html" class="btn btn-secondary" style="font-weight:700; color:#047857; border-color:#10b981;">
@@ -2912,7 +2914,7 @@
           </div>
 
           <div class="video-cta-group">
-            <a href="time2go/terms.html" class="btn btn-primary" style="background-color:#059669;">
+            <a href="time2go/terms.html" class="btn btn-primary" style="background-color:#047857;">
               Credit &amp; Pack Policy &rarr;
             </a>
             <a href="time2go/privacy.html" class="btn btn-white-action">
@@ -3139,7 +3141,7 @@
             Install the official Watch Face Format (WFF v1) chronograph dial and 3D compass companion on your Wear OS watch.
           </p>
           <div style="display:flex; flex-direction:column; gap:8px;">
-            <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#0d9488; font-size:0.86rem;">
+            <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout.watchface" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#0f766e; font-size:0.86rem;">
               Watch Face on Play Store &rarr;
             </a>
             <a href="https://play.google.com/store/apps/details?id=exos.ritym.watchout" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size:0.82rem;">
@@ -3150,14 +3152,14 @@
 
         <!-- EXOS FM Radio Play Card -->
         <div class="step-card" style="border: 2px solid #f97316; box-shadow: 0 4px 16px rgba(249, 115, 22, 0.12);">
-          <div class="step-num" style="background-color: #ea580c; color: #ffffff;">06</div>
+          <div class="step-num" style="background-color: #c2410c; color: #ffffff;">06</div>
           <span style="display:inline-block; font-size:0.75rem; font-weight:700; color:#c2410c; background:#ffedd5; padding:3px 8px; border-radius:4px; margin-bottom:12px; width:fit-content; letter-spacing:0.04em;">ANDROID &bull; OPTIONAL FM RECEIVER</span>
           <h3 class="step-title">EXOS FM Radio Tuner</h3>
           <p class="step-desc">
             Stream 200+ world stations, 80+ news feeds, and free podcasts with 1-tap recording, or pair an EXOS FM hardware unit for true offline FM reception.
           </p>
           <div style="display:flex; flex-direction:column; gap:8px;">
-            <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#ea580c; font-size:0.86rem;">
+            <a href="https://play.google.com/store/apps/details?id=com.exos.fmradio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#c2410c; font-size:0.86rem;">
               Google Play Store &rarr;
             </a>
             <a href="fmradio-guide.html" class="btn btn-secondary" style="font-size:0.82rem; font-weight:700; color:#c2410c; border-color:#f97316;">
@@ -3168,14 +3170,14 @@
 
         <!-- EXOS TIME2GO Play Card -->
         <div class="step-card" style="border: 2px solid #10b981; box-shadow: 0 4px 16px rgba(16, 185, 129, 0.12);">
-          <div class="step-num" style="background-color: #059669; color: #ffffff;">07</div>
+          <div class="step-num" style="background-color: #047857; color: #ffffff;">07</div>
           <span style="display:inline-block; font-size:0.75rem; font-weight:700; color:#15803d; background:#dcfce7; padding:3px 8px; border-radius:4px; margin-bottom:12px; width:fit-content; letter-spacing:0.04em;">ANDROID &bull; LIVE TRAFFIC COMMUTE ENGINE</span>
           <h3 class="step-title">EXOS TIME2GO</h3>
           <p class="step-desc">
             Leave at the right time. Monitor live traffic bottlenecks against your desired travel time, view 30-day commute calendars, and manage prepaid 3-month Ad-Free Live Traffic packs.
           </p>
           <div style="display:flex; flex-direction:column; gap:8px;">
-            <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#059669; font-size:0.86rem;">
+            <a href="https://play.google.com/store/apps/details?id=com.exos.time2go" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color:#047857; font-size:0.86rem;">
               Google Play Store &rarr;
             </a>
             <a href="time2go-guide.html" class="btn btn-secondary" style="font-size:0.82rem; font-weight:700; color:#047857; border-color:#10b981;">
@@ -3335,7 +3337,7 @@
           </p>
         </div>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a href="privacy/" class="btn btn-primary" style="background-color:#059669; border-color:#059669;">Open Privacy Centre &rarr;</a>
+          <a href="privacy/" class="btn btn-primary" style="background-color:#047857; border-color:#047857;">Open Privacy Centre &rarr;</a>
           <a href="time2go/delete-account.html" class="btn btn-white-action">TIME2GO Account Deletion</a>
           <a href="grievance.html" class="btn btn-white-action">Grievance Officer</a>
         </div>
